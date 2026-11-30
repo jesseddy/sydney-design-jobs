@@ -27,8 +27,25 @@ def get(
     # Workable boards) don't hit it all at once. Different sites still run in parallel.
     site = _site_key(urllib.parse.urlsplit(url).hostname or "")
     with _host_lock(site):
+        if site in _refused:
+            raise RefusedThisRun(f"{site} refused requests earlier in this run; skipped until next run")
         _pace(site)
-        return _fetch(req, retries, timeout)
+        try:
+            return _fetch(req, retries, timeout)
+        except urllib.error.HTTPError as e:
+            # A shared site that still says "too many requests" after the retries: stop asking it
+            # for the rest of this run (its other companies fail fast and keep their roles), rather
+            # than retrying every company in turn. It's tried again next run.
+            if e.code == 429 and site in SHARED_SITES:
+                _refused.add(site)
+            raise
+
+
+class RefusedThisRun(Exception):
+    """A shared job system said "too many requests" earlier in this run, so it isn't asked again."""
+
+
+_refused: set = set()
 
 
 # Job systems where each company has its own address but they all run on the same servers,

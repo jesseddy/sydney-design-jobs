@@ -23,7 +23,7 @@ env:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20 # a safety stop; a normal run takes about 5 minutes
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
