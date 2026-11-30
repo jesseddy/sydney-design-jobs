@@ -1457,7 +1457,7 @@
         const across = `across ${nCompanies} compan${nCompanies === 1 ? "y" : "ies"}`;
         heading.textContent = search.q
           ? (found.length ? `${roles} ${across} matching “${search.q}”` : `No roles matching “${search.q}”`)
-          : `${roles} ${across}`;
+          : `${roles} ${across} · sites checked each hour`;
         const counts = { all: found.length };
         for (const j of found) counts[levelOf(j.title)] = (counts[levelOf(j.title)] || 0) + 1;
         for (const b of chips.querySelectorAll(".chip")) {
