@@ -1457,7 +1457,7 @@
         const across = `across ${nCompanies} compan${nCompanies === 1 ? "y" : "ies"}`;
         heading.textContent = search.q
           ? (found.length ? `${roles} ${across} matching “${search.q}”` : `No roles matching “${search.q}”`)
-          : `${roles} ${across} · sites checked each hour`;
+          : `${roles} ${across}`;
         const counts = { all: found.length };
         for (const j of found) counts[levelOf(j.title)] = (counts[levelOf(j.title)] || 0) + 1;
         for (const b of chips.querySelectorAll(".chip")) {
@@ -1939,7 +1939,7 @@
       const data = window.JOBS_DATA;
       if (data.checked_at) {
         document.getElementById("checked").textContent =
-          `Last checked ${timeFmt.format(new Date(data.checked_at))} (${ago(data.checked_at)}).`;
+          `Checked hourly. Last checked ${timeFmt.format(new Date(data.checked_at))} (${ago(data.checked_at)}).`;
       }
       // Start from ?q= in the address, so a searched view can be shared or bookmarked.
       search.q = (new URLSearchParams(location.search).get("q") || "").trim();
