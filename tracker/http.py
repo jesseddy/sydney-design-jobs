@@ -25,8 +25,37 @@ def get(
     req = urllib.request.Request(url, data=data, headers=headers)  # POST when data is given
     # One request at a time per site, so companies sharing a job system (many Ashby, Lever or
     # Workable boards) don't hit it all at once. Different sites still run in parallel.
-    with _host_lock(urllib.parse.urlsplit(url).hostname or ""):
+    site = _site_key(urllib.parse.urlsplit(url).hostname or "")
+    with _host_lock(site):
+        _pace(site)
         return _fetch(req, retries, timeout)
+
+
+# Job systems where each company has its own address but they all run on the same servers,
+# so they're treated as one site: one request at a time across all their companies, with a
+# pause between requests. From GitHub's servers, Workday answered "too many requests" when
+# several companies were checked at once (1 Dec 2026).
+SHARED_SITES = {"myworkdayjobs.com": 1.5}  # seconds between requests
+
+
+def _site_key(host: str) -> str:
+    for shared in SHARED_SITES:
+        if host == shared or host.endswith("." + shared):
+            return shared
+    return host
+
+
+_last_request: dict = {}
+
+
+def _pace(site: str) -> None:
+    """Wait out the pause since the last request to a shared site. Called holding its lock."""
+    gap = SHARED_SITES.get(site)
+    if gap:
+        wait = _last_request.get(site, 0) + gap - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_request[site] = time.monotonic()
 
 
 _locks: dict = {}
