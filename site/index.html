@@ -1960,5 +1960,17 @@
     }
   </script>
 
+  <!-- Cloudflare Web Analytics: visits, referrers and countries, with no cookies (so no cookie
+       banner). Only loads on the live site, so local previews aren't counted. The token is
+       meant to be public. -->
+  <script>
+    if (location.hostname === "jesseddy.github.io") {
+      const beacon = document.createElement("script");
+      beacon.defer = true;
+      beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      beacon.dataset.cfBeacon = JSON.stringify({ token: "7c2965df7bb8456bbbf3944c67aac863" });
+      document.body.append(beacon);
+    }
+  </script>
 </body>
 </html>
