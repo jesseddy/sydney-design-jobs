@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 schedule/tracker.log
+
+# Jess’s private checklist: kept on this Mac only, never published
+TODO.md
