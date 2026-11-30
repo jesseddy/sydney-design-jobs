@@ -1,0 +1,5 @@
+date,checked_at,source,open_design_roles,open_design_lead,open_design_staff,open_design_senior,open_design_designer,new_design_roles,closed_design_roles,companies_hiring_designers,median_days_design_open,all_sydney_roles,companies_with_sydney_count,design_share_of_sydney_pct,median_days_to_first_seen,companies_tracked,companies_paused,companies_failing
+2026-11-28,,backfilled,23,6,3,8,6,0,0,14,36,,,,,43,,
+2026-11-29,,backfilled,39,9,3,13,14,0,0,24,19,,,,,82,,
+2026-11-30,2026-11-30T09:17:05Z,live,37,11,3,11,12,0,4,24,20,1170,82,3.08,,87,3,0
+2026-12-01,2026-11-30T19:39:12Z,live,37,11,3,11,12,0,0,24,21,1147,82,3.14,,87,3,0

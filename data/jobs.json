@@ -1,0 +1,892 @@
+{
+  "companies": {
+    "greenhouse:block": {
+      "name": "Block (Afterpay / Square)",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "greenhouse:cultureamp": {
+      "name": "Culture Amp",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "greenhouse:eucalyptus": {
+      "name": "Eucalyptus",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "greenhouse:hipagesgroup": {
+      "name": "hipages",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "greenhouse:stripe": {
+      "name": "Stripe",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "lever:immutable": {
+      "name": "Immutable",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "lever:megaport": {
+      "name": "Megaport",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "lever:pexa": {
+      "name": "PEXA",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "lever:deputy": {
+      "name": "Deputy",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "ashby:airwallex": {
+      "name": "Airwallex",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "ashby:siteminder": {
+      "name": "SiteMinder",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "ashby:xero": {
+      "name": "Xero",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "ashby:thoughtworks": {
+      "name": "Thoughtworks",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "ashby:lightspeedhq": {
+      "name": "Lightspeed",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "smartrecruiters:canva": {
+      "name": "Canva",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "smartrecruiters:judobank": {
+      "name": "Judo Bank",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "workable:rokt": {
+      "name": "Rokt",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "teamtailor:careers.nuix.com": {
+      "name": "Nuix",
+      "first_checked": "2026-11-27T23:09:39Z"
+    },
+    "smartrecruiters:seek": {
+      "name": "SEEK",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "teamtailor:careers.tyro.com": {
+      "name": "Tyro",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
+      "name": "Commonwealth Bank",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
+      "name": "Zendesk",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "workday:mecca.wd3.myworkdayjobs.com/careers": {
+      "name": "MECCA",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
+      "name": "Accenture (AU)",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
+      "name": "Salesforce",
+      "first_checked": "2026-11-28T04:39:47Z"
+    },
+    "lever:mable": {
+      "name": "Mable",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "lever:blinq": {
+      "name": "Blinq",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "lever:coatesgroup": {
+      "name": "Coates Group",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "smartrecruiters:qantasgroup": {
+      "name": "Qantas",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "oracle:ebuu.fa.ap1.oraclecloud.com/CX": {
+      "name": "Westpac",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "atlassian:atlassian": {
+      "name": "Atlassian",
+      "first_checked": "2026-11-28T05:19:30Z"
+    },
+    "successfactors:careers.anz.com": {
+      "name": "ANZ",
+      "first_checked": "2026-11-28T05:31:44Z"
+    },
+    "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
+      "name": "Woolworths Group",
+      "first_checked": "2026-11-28T05:31:44Z"
+    },
+    "avature:recruitment.macquarie.com/en_US/careers": {
+      "name": "Macquarie",
+      "first_checked": "2026-11-28T05:31:44Z"
+    },
+    "gem:linktree": {
+      "name": "Linktree",
+      "first_checked": "2026-11-28T05:31:44Z"
+    },
+    "workable:leap-legal-software": {
+      "name": "LEAP Legal Software",
+      "first_checked": "2026-11-28T05:31:44Z"
+    },
+    "greenhouse:zipcolimited": {
+      "name": "Zip Co",
+      "first_checked": "2026-11-28T06:43:43Z"
+    },
+    "ashby:Harrison.ai": {
+      "name": "Harrison.ai",
+      "first_checked": "2026-11-28T06:43:43Z"
+    },
+    "oracle:fa-evew-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+      "name": "Suncorp",
+      "first_checked": "2026-11-28T06:43:43Z"
+    },
+    "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
+      "name": "Employment Hero",
+      "first_checked": "2026-11-28T06:43:43Z"
+    },
+    "attrax:endeavourgroupcareers.com.au": {
+      "name": "Endeavour Group",
+      "first_checked": "2026-11-28T06:43:43Z"
+    },
+    "sitemap:careers.nab.com.au": {
+      "name": "NAB",
+      "first_checked": "2026-11-28T06:56:19Z"
+    },
+    "phenom:careers.iag.com.au/global/en": {
+      "name": "IAG",
+      "first_checked": "2026-11-28T06:56:19Z"
+    },
+    "teamtailor:safewill.teamtailor.com": {
+      "name": "Safewill",
+      "first_checked": "2026-11-28T21:05:43Z"
+    },
+    "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {
+      "name": "HCF",
+      "first_checked": "2026-11-28T21:05:43Z"
+    },
+    "ashby:dovetail": {
+      "name": "Dovetail",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "lever:brighte": {
+      "name": "Brighte",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "lever:q-ctrl": {
+      "name": "Q-CTRL",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:sitemate": {
+      "name": "Sitemate",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "smartrecruiters:LuxuryEscapes": {
+      "name": "Luxury Escapes",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "lever:myob-2": {
+      "name": "MYOB",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:bjakcareer": {
+      "name": "BJAK",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:airtasker": {
+      "name": "Airtasker",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:neara": {
+      "name": "Neara",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:Checkbox-AI": {
+      "name": "Checkbox",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:heidihealth.com.au": {
+      "name": "Heidi Health",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "greenhouse:karbon": {
+      "name": "Karbon",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "lever:procreate": {
+      "name": "Procreate",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:skip-loans": {
+      "name": "Skip Loans",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "greenhouse:sonderaustralia": {
+      "name": "Sonder",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "greenhouse:theiconic": {
+      "name": "THE ICONIC",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "teamtailor:jobs.moneyme.com.au": {
+      "name": "MONEYME",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "ashby:mitti": {
+      "name": "SafetyCulture (Mitti)",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
+      "name": "Domain (CoStar)",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
+      "name": "ResMed",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "workday:aia.wd3.myworkdayjobs.com/external": {
+      "name": "AIA Australia",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "workday:iress.wd3.myworkdayjobs.com/iress_external": {
+      "name": "Iress",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
+      "name": "REA Group",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "sitemap:careers.abc.net.au": {
+      "name": "ABC",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "successfactors:groupcareers.singtel.com": {
+      "name": "Optus & amaysim (Singtel)",
+      "first_checked": "2026-11-28T21:14:54Z"
+    },
+    "breezy:stake": {
+      "name": "Stake",
+      "first_checked": "2026-11-28T21:47:03Z"
+    },
+    "bamboohr:shippit": {
+      "name": "Shippit",
+      "first_checked": "2026-11-28T21:47:03Z"
+    },
+    "teamtailor:weel-1739407808.teamtailor.com": {
+      "name": "Weel",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "lever:cxnpl": {
+      "name": "Constantinople",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "smartrecruiters:Nearmap": {
+      "name": "Nearmap",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "greenhouse:riotgames": {
+      "name": "Riot Games",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "sitemap:ninecareers.com.au": {
+      "name": "Nine",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "lever:envato-2": {
+      "name": "Envato",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "greenhouse:go1au": {
+      "name": "Go1",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+      "name": "Colonial First State",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "ehjobs:cg7x81q355": {
+      "name": "Betashares",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "ehjobs:fitness-passport": {
+      "name": "Fitness Passport",
+      "first_checked": "2026-11-28T22:02:22Z"
+    },
+    "successfactors:www.careers.zurich.com": {
+      "name": "Zurich",
+      "first_checked": "2026-11-29T19:52:20Z"
+    },
+    "google:Sydney": {
+      "name": "Google (Sydney)",
+      "first_checked": "2026-11-29T19:57:03Z"
+    },
+    "careerspage:sqc.com/careers": {
+      "name": "Silicon Quantum Computing",
+      "first_checked": "2026-11-30T02:12:46Z"
+    },
+    "manatal:workyard": {
+      "name": "Workyard",
+      "first_checked": "2026-11-30T05:08:36Z"
+    }
+  },
+  "jobs": [
+    {
+      "id": "gem:linktree:am9icG9zdDo11t85byNkvpDWz6HNiucB",
+      "company": "Linktree",
+      "title": "Staff Product Designer",
+      "location": "Melbourne, Australia; Melbourne, VIC; United States | Remote; San Francisco, CA; Los Angeles, CA; Remote, Australia",
+      "url": "https://jobs.gem.com/linktree/am9icG9zdDo11t85byNkvpDWz6HNiucB",
+      "posted_at": "2026-08-06T21:07:28.608Z",
+      "updated_at": null,
+      "first_seen": "2026-11-30T20:02:04Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "gem"
+    },
+    {
+      "id": "manatal:workyard:cb55bcc6-3d18-4e57-80e0-18954cef3290",
+      "company": "Workyard",
+      "title": "Product Design Lead",
+      "location": "Sydney, Australia",
+      "url": "https://workyard.careers-page.com/jobs/cb55bcc6-3d18-4e57-80e0-18954cef3290",
+      "posted_at": null,
+      "first_seen": "2026-11-30T05:08:36Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "manatal",
+      "updated_at": null
+    },
+    {
+      "id": "successfactors:www.careers.zurich.com:https://www.careers.zurich.com/job/North-Sydney-Digital-Design-Lead-NSW/1377332757/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "company": "Zurich",
+      "title": "Digital Design Lead",
+      "location": "North Sydney, NSW, AU",
+      "url": "https://www.careers.zurich.com/job/North-Sydney-Digital-Design-Lead-NSW/1377332757/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "posted_at": "2026-11-12T00:00:00+00:00",
+      "first_seen": "2026-11-29T19:52:20Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "successfactors",
+      "updated_at": null
+    },
+    {
+      "id": "teamtailor:weel-1739407808.teamtailor.com:8b924f4b-a27d-40f9-b526-3c7fa4be2d17",
+      "company": "Weel",
+      "title": "Product Designer",
+      "location": "Sydney",
+      "url": "https://weel-1739407808.teamtailor.com/jobs/8785254-product-designer",
+      "posted_at": "2026-11-24T15:49:45+11:00",
+      "first_seen": "2026-11-28T22:02:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "teamtailor",
+      "updated_at": null
+    },
+    {
+      "id": "greenhouse:riotgames:8187637",
+      "company": "Riot Games",
+      "title": "Senior UX Designer  –  Unpublished R&D Product",
+      "location": "Sydney, Australia",
+      "url": "https://www.riotgames.com/en/work-with-us/job/8187637?gh_jid=8187637",
+      "posted_at": "2026-09-14T14:13:45-04:00",
+      "first_seen": "2026-11-28T22:02:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "greenhouse",
+      "updated_at": null
+    },
+    {
+      "id": "ehjobs:fitness-passport:bd94b892-8e3f-4a7c-824e-ed1a47bb1322",
+      "company": "Fitness Passport",
+      "title": "Product Designer",
+      "location": "Sydney, New South Wales 2000",
+      "url": "https://jobs.employmenthero.com/jobs/bd94b892-8e3f-4a7c-824e-ed1a47bb1322",
+      "posted_at": "2026-10-22",
+      "first_seen": "2026-11-28T22:02:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ehjobs",
+      "updated_at": null
+    },
+    {
+      "id": "lever:envato-2:c9a30dd0-d820-4510-bf91-9dea1d3e3c4e",
+      "company": "Envato",
+      "title": "Senior Product Designer - Visual Craft & AI",
+      "location": "Australia & New Zealand",
+      "url": "https://jobs.lever.co/envato-2/c9a30dd0-d820-4510-bf91-9dea1d3e3c4e",
+      "posted_at": "2026-10-05T18:24:23+00:00",
+      "first_seen": "2026-11-28T22:02:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "lever:envato-2:8a43d593-8341-4bb8-ab61-6c03a12ca1fe",
+      "company": "Envato",
+      "title": "Product Designer - Visual Craft & AI",
+      "location": "Australia & New Zealand",
+      "url": "https://jobs.lever.co/envato-2/8a43d593-8341-4bb8-ab61-6c03a12ca1fe",
+      "posted_at": "2026-10-05T18:29:35+00:00",
+      "first_seen": "2026-11-28T22:02:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "lever:procreate:a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+      "company": "Procreate",
+      "title": "Product Designer",
+      "location": "Hobart; Sydney",
+      "url": "https://jobs.lever.co/procreate/a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+      "posted_at": "2021-01-25T04:03:47+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "lever:myob-2:d6132415-3184-4771-b4bd-25142b0ba52a",
+      "company": "MYOB",
+      "title": "Senior Product Designer",
+      "location": "Melbourne, Australia; Sydney, Australia",
+      "url": "https://jobs.lever.co/myob-2/d6132415-3184-4771-b4bd-25142b0ba52a",
+      "posted_at": "2026-11-22T23:20:01+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "lever:myob-2:1c98b24f-ca0b-475d-879c-805f8219db11",
+      "company": "MYOB",
+      "title": "Principal AI Experience Designer",
+      "location": "Sydney, Australia",
+      "url": "https://jobs.lever.co/myob-2/1c98b24f-ca0b-475d-879c-805f8219db11",
+      "posted_at": "2026-03-13T00:18:37+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "workday:iress.wd3.myworkdayjobs.com/iress_external:/job/Sydney/Senior-Product-Designer_V-10397-2",
+      "company": "Iress",
+      "title": "Senior Product Designer",
+      "location": "Sydney; Melbourne",
+      "url": "https://iress.wd3.myworkdayjobs.com/IRESS_EXTERNAL/job/Sydney/Senior-Product-Designer_V-10397-2",
+      "posted_at": "2026-11-10",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "workday",
+      "updated_at": null
+    },
+    {
+      "id": "workday:iress.wd3.myworkdayjobs.com/iress_external:/job/Melbourne/Product-Designer_V-10398-1",
+      "company": "Iress",
+      "title": "Product Designer",
+      "location": "Melbourne; Sydney",
+      "url": "https://iress.wd3.myworkdayjobs.com/IRESS_EXTERNAL/job/Melbourne/Product-Designer_V-10398-1",
+      "posted_at": "2026-11-10",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "workday",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:bjakcareer:45a9a9d3-ae35-493d-a1e0-7984aa21c028",
+      "company": "BJAK",
+      "title": "UI Designer - AI Neobank App",
+      "location": "Sydney, Australia",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/45a9a9d3-ae35-493d-a1e0-7984aa21c028",
+      "posted_at": "2026-11-23T09:10:30.747+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:bjakcareer:b6571bf3-df0c-45b9-8a73-b03a61e25294",
+      "company": "BJAK",
+      "title": "Product Designer (UI/UX)",
+      "location": "Sydney, Australia",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/b6571bf3-df0c-45b9-8a73-b03a61e25294",
+      "posted_at": "2026-11-23T09:10:14.870+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:bjakcareer:67ebd2d3-b8e6-4b47-a4b6-dfb57cf304f1",
+      "company": "BJAK",
+      "title": "Motions Design Lead",
+      "location": "Sydney, Australia",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/67ebd2d3-b8e6-4b47-a4b6-dfb57cf304f1",
+      "posted_at": "2026-11-23T09:03:39.207+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:bjakcareer:53403e44-7982-42cb-9b1b-cc81f3665a6e",
+      "company": "BJAK",
+      "title": "Mobile UI Designer",
+      "location": "Sydney, Australia",
+      "url": "https://jobs.ashbyhq.com/bjakcareer/53403e44-7982-42cb-9b1b-cc81f3665a6e",
+      "posted_at": "2026-11-23T09:07:58.609+00:00",
+      "first_seen": "2026-11-28T21:14:54Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "teamtailor:safewill.teamtailor.com:79a0369e-c7bd-4c51-862b-e363f3c66ec3",
+      "company": "Safewill",
+      "title": "Lead Product Designer",
+      "location": "Sydney HQ",
+      "url": "https://careers.safewill.com/jobs/8724101-lead-product-designer",
+      "posted_at": "2026-11-13T15:55:39+11:00",
+      "first_seen": "2026-11-28T21:05:43Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "teamtailor",
+      "updated_at": null
+    },
+    {
+      "id": "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site:/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
+      "company": "HCF",
+      "title": "Senior Digital Product Designer",
+      "location": "Sydney CBD",
+      "url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
+      "posted_at": "2026-11-20",
+      "first_seen": "2026-11-28T21:05:43Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "workday",
+      "updated_at": null
+    },
+    {
+      "id": "attrax:endeavourgroupcareers.com.au:14115",
+      "company": "Endeavour Group",
+      "title": "Senior UX Designer / Design Technologist",
+      "location": "Sydney, NSW, 2000",
+      "url": "https://endeavourgroupcareers.com.au/job/senior-ux-designer-design-technologist-in-sydney-nsw-2000-jid-14115",
+      "posted_at": "2026-10-21T08:36:18+00:00",
+      "first_seen": "2026-11-28T06:43:43Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "attrax",
+      "updated_at": null
+    },
+    {
+      "id": "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b:6e9e3ae1-c742-413f-ae69-5f1e206bdcbc",
+      "company": "Employment Hero",
+      "title": "Conversion Designer (CRO) - Remote",
+      "location": "Sydney, New South Wales 2000",
+      "url": "https://jobs.employmenthero.com/jobs/6e9e3ae1-c742-413f-ae69-5f1e206bdcbc",
+      "posted_at": "2026-10-23T07:14:02Z",
+      "first_seen": "2026-11-28T06:43:43Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "employmenthero",
+      "updated_at": null
+    },
+    {
+      "id": "avature:careers.woolworthsgroup.com.au/en_GB/apply:121431",
+      "company": "Woolworths Group",
+      "title": "Assistant Designer",
+      "location": "Australia, NSW, Bella Vista",
+      "url": "https://careers.woolworthsgroup.com.au/en_GB/apply/JobDetail/Assistant-Designer/121431",
+      "posted_at": null,
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": "2026-11-30T02:17:05Z",
+      "seeded": true,
+      "system": "avature"
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24455",
+      "company": "Macquarie",
+      "title": "Senior Product Designer (12 month contract)",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24455",
+      "posted_at": "2026-10-15",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24875",
+      "company": "Macquarie",
+      "title": "Senior Product Designer",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24875",
+      "posted_at": "2026-11-16",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:19642",
+      "company": "Macquarie",
+      "title": "Senior Product Designer",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=19642",
+      "posted_at": "2026-08-20",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": "2026-11-30T05:17:04Z",
+      "seeded": true,
+      "system": "avature"
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24877",
+      "company": "Macquarie",
+      "title": "Product Designer",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24877",
+      "posted_at": "2026-11-16",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:23356",
+      "company": "Macquarie",
+      "title": "Principal UI Designer",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=23356",
+      "posted_at": "2026-10-02",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24818",
+      "company": "Macquarie",
+      "title": "Director of Product Design",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24818",
+      "posted_at": "2026-11-10",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:23355",
+      "company": "Macquarie",
+      "title": "Design Systems Principal",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=23355",
+      "posted_at": "2026-10-01",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "avature",
+      "updated_at": null
+    },
+    {
+      "id": "workable:leap-legal-software:FC497894E0",
+      "company": "LEAP Legal Software",
+      "title": "Visual Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/FC497894E0",
+      "posted_at": "2026-10-14",
+      "first_seen": "2026-11-28T05:31:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "workable"
+    },
+    {
+      "id": "oracle:ebuu.fa.ap1.oraclecloud.com/CX:74070",
+      "company": "Westpac",
+      "title": "Service Design Lead",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/74070",
+      "posted_at": "2026-11-19",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "oracle",
+      "updated_at": null
+    },
+    {
+      "id": "oracle:ebuu.fa.ap1.oraclecloud.com/CX:74156",
+      "company": "Westpac",
+      "title": "Senior Experience Designer, Design System",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/74156",
+      "posted_at": "2026-11-24",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": "2026-11-30T07:17:05Z",
+      "seeded": true,
+      "system": "oracle",
+      "updated_at": null
+    },
+    {
+      "id": "smartrecruiters:qantasgroup:6000000001607847",
+      "company": "Qantas",
+      "title": "Senior Service Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001607847",
+      "posted_at": "2026-11-25T22:30:33.984Z",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "smartrecruiters",
+      "updated_at": null
+    },
+    {
+      "id": "lever:mable:1422a32e-d28b-4ab4-9b6f-b9659e700045",
+      "company": "Mable",
+      "title": "Senior Product Designer",
+      "location": "Sydney; Brisbane; Melbourne",
+      "url": "https://jobs.lever.co/mable/1422a32e-d28b-4ab4-9b6f-b9659e700045",
+      "posted_at": "2026-04-02T05:01:48+00:00",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "lever:coatesgroup:fc4dde06-58e0-49a7-b256-bb977940af01",
+      "company": "Coates Group",
+      "title": "Experience Designer, Future Experience",
+      "location": "Sydney",
+      "url": "https://jobs.lever.co/coatesgroup/fc4dde06-58e0-49a7-b256-bb977940af01",
+      "posted_at": "2026-10-19T05:14:41+00:00",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": "2026-11-30T00:17:04Z",
+      "seeded": true,
+      "system": "lever"
+    },
+    {
+      "id": "lever:blinq:5907ed9d-5642-42af-aea7-a7aa528680b6",
+      "company": "Blinq",
+      "title": "Staff Product Designer",
+      "location": "Melbourne, Victoria; Sydney, New South Wales",
+      "url": "https://jobs.lever.co/blinq/5907ed9d-5642-42af-aea7-a7aa528680b6",
+      "posted_at": "2026-04-20T06:27:41+00:00",
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "lever",
+      "updated_at": null
+    },
+    {
+      "id": "atlassian:atlassian:27779",
+      "company": "Atlassian",
+      "title": "Senior Product Designer, Administration",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/27779",
+      "posted_at": null,
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "atlassian",
+      "updated_at": "2026-11-06"
+    },
+    {
+      "id": "atlassian:atlassian:28236",
+      "company": "Atlassian",
+      "title": "Design Lead",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/28236",
+      "posted_at": null,
+      "first_seen": "2026-11-28T05:19:30Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "atlassian",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": "ashby:siteminder:e97edf32-9db8-4792-9aa3-201a551f6f87",
+      "company": "SiteMinder",
+      "title": "Lead Product Designer",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/SiteMinder/e97edf32-9db8-4792-9aa3-201a551f6f87",
+      "posted_at": "2026-11-11T14:23:06.481+00:00",
+      "first_seen": "2026-11-27T23:09:39Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "greenhouse:eucalyptus:4755905005",
+      "company": "Eucalyptus",
+      "title": "Product Designer",
+      "location": "AU - HQ - NSW",
+      "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4755905005",
+      "posted_at": "2026-11-18T17:42:16-05:00",
+      "first_seen": "2026-11-27T23:09:39Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "greenhouse",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:airwallex:5c2b3a16-52d3-4c3e-b3b1-c6deab07911f",
+      "company": "Airwallex",
+      "title": "Staff Product Designer, Design Systems",
+      "location": "AU - Melbourne; SG - Singapore; AU - Sydney",
+      "url": "https://jobs.ashbyhq.com/airwallex/5c2b3a16-52d3-4c3e-b3b1-c6deab07911f",
+      "posted_at": "2026-10-08T04:01:58.847+00:00",
+      "first_seen": "2026-11-27T23:09:39Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    },
+    {
+      "id": "ashby:airwallex:04c3ceaf-0c1a-4f66-bdbb-f8e3cd0c1f85",
+      "company": "Airwallex",
+      "title": "Staff Product Designer",
+      "location": "AU - Melbourne; SG - Singapore; AU - Sydney",
+      "url": "https://jobs.ashbyhq.com/airwallex/04c3ceaf-0c1a-4f66-bdbb-f8e3cd0c1f85",
+      "posted_at": "2026-03-01T22:18:59.842+00:00",
+      "first_seen": "2026-11-27T23:09:39Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "ashby",
+      "updated_at": null
+    }
+  ]
+}

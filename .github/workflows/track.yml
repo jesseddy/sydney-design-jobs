@@ -1,0 +1,65 @@
+name: Check job feeds
+
+on:
+  schedule:
+    # Every hour at :17. GitHub delays runs at :00 the most, and can still run late.
+    - cron: "17 * * * *"
+  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write # lets the job commit data/ and the page's data files back to the repo
+  pages: write # lets it publish the site
+  id-token: write
+
+concurrency:
+  group: track
+  cancel-in-progress: false
+
+env:
+  # The site's public address, used for links in site/feed.xml and site/new.json.
+  # Set it under Settings > Secrets and variables > Actions > Variables (name: SITE_URL).
+  SITE_URL: ${{ vars.SITE_URL }}
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check feeds
+        id: track
+        continue-on-error: true # still save and publish results if some feeds are broken
+        run: python3 -m tracker
+
+      - name: Save results to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
+          git add data/ site/data.js site/new.json site/feed.xml
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Job feed update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
+
+      # Publish the site folder to GitHub Pages. (Commits made by this workflow don't start
+      # publish.yml, so it publishes here.)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish the site
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Fail if a feed keeps failing
+        if: steps.track.outcome == 'failure'
+        run: |
+          echo "A feed has failed 3+ runs in a row. See data/status.json for the error."
+          exit 1

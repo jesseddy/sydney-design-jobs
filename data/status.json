@@ -1,0 +1,695 @@
+{
+  "ashby:Checkbox-AI": {
+    "name": "Checkbox",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:Harrison.ai": {
+    "name": "Harrison.ai",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:airtasker": {
+    "name": "Airtasker",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 4,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:airwallex": {
+    "name": "Airwallex",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 31,
+    "design_jobs": 2,
+    "sydney_jobs_min": false
+  },
+  "ashby:bjakcareer": {
+    "name": "BJAK",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 54,
+    "sydney_jobs_min": false,
+    "design_jobs": 4
+  },
+  "ashby:dovetail": {
+    "name": "Dovetail",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:heidihealth.com.au": {
+    "name": "Heidi Health",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:lightspeedhq": {
+    "name": "Lightspeed",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "ashby:mitti": {
+    "name": "SafetyCulture (Mitti)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:neara": {
+    "name": "Neara",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 12,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:sitemate": {
+    "name": "Sitemate",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:siteminder": {
+    "name": "SiteMinder",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 4,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "ashby:skip-loans": {
+    "name": "Skip Loans",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 4,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ashby:thoughtworks": {
+    "name": "Thoughtworks",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "ashby:xero": {
+    "name": "Xero",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 36,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "atlassian:atlassian": {
+    "name": "Atlassian",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "design_jobs": 2,
+    "sydney_jobs_min": true
+  },
+  "attrax:endeavourgroupcareers.com.au": {
+    "name": "Endeavour Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 125,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
+    "name": "Woolworths Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "avature:recruitment.macquarie.com/en_US/careers": {
+    "name": "Macquarie",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 24,
+    "design_jobs": 6,
+    "sydney_jobs_min": false
+  },
+  "bamboohr:shippit": {
+    "name": "Shippit",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "breezy:stake": {
+    "name": "Stake",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 3,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "careerspage:sqc.com/careers": {
+    "name": "Silicon Quantum Computing",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 8,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ehjobs:cg7x81q355": {
+    "name": "Betashares",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 9,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "ehjobs:fitness-passport": {
+    "name": "Fitness Passport",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 3,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
+    "name": "Employment Hero",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 28,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "gem:linktree": {
+    "name": "Linktree",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 8,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "google:Sydney": {
+    "name": "Google (Sydney)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 30,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "greenhouse:block": {
+    "name": "Block (Afterpay / Square)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 16,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "greenhouse:cultureamp": {
+    "name": "Culture Amp",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "greenhouse:eucalyptus": {
+    "name": "Eucalyptus",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 26,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "greenhouse:go1au": {
+    "name": "Go1",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "greenhouse:hipagesgroup": {
+    "name": "hipages",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 4,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "greenhouse:karbon": {
+    "name": "Karbon",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "greenhouse:riotgames": {
+    "name": "Riot Games",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "greenhouse:sonderaustralia": {
+    "name": "Sonder",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "greenhouse:stripe": {
+    "name": "Stripe",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 17,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "greenhouse:theiconic": {
+    "name": "THE ICONIC",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 9,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "greenhouse:zipcolimited": {
+    "name": "Zip Co",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 11,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "lever:blinq": {
+    "name": "Blinq",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "lever:brighte": {
+    "name": "Brighte",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "lever:coatesgroup": {
+    "name": "Coates Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 6,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "lever:cxnpl": {
+    "name": "Constantinople",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 9,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "lever:deputy": {
+    "name": "Deputy",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "lever:envato-2": {
+    "name": "Envato",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 6,
+    "sydney_jobs_min": false,
+    "design_jobs": 2
+  },
+  "lever:immutable": {
+    "name": "Immutable",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "lever:mable": {
+    "name": "Mable",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 16,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "lever:megaport": {
+    "name": "Megaport",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 5,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "lever:myob-2": {
+    "name": "MYOB",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 15,
+    "sydney_jobs_min": false,
+    "design_jobs": 2
+  },
+  "lever:pexa": {
+    "name": "PEXA",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 0,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "lever:procreate": {
+    "name": "Procreate",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 6,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "lever:q-ctrl": {
+    "name": "Q-CTRL",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "manatal:workyard": {
+    "name": "Workyard",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "oracle:ebuu.fa.ap1.oraclecloud.com/CX": {
+    "name": "Westpac",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 125,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+    "name": "Colonial First State",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 6,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "oracle:fa-evew-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+    "name": "Suncorp",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 20,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "phenom:careers.iag.com.au/global/en": {
+    "name": "IAG",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 15,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "sitemap:careers.abc.net.au": {
+    "name": "ABC",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 13,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "sitemap:careers.nab.com.au": {
+    "name": "NAB",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 17,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "sitemap:ninecareers.com.au": {
+    "name": "Nine",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 15,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "smartrecruiters:LuxuryEscapes": {
+    "name": "Luxury Escapes",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 3,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "smartrecruiters:Nearmap": {
+    "name": "Nearmap",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "smartrecruiters:canva": {
+    "name": "Canva",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 8,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "smartrecruiters:judobank": {
+    "name": "Judo Bank",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 5,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "smartrecruiters:qantasgroup": {
+    "name": "Qantas",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 24,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "smartrecruiters:seek": {
+    "name": "SEEK",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "successfactors:careers.anz.com": {
+    "name": "ANZ",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "successfactors:groupcareers.singtel.com": {
+    "name": "Optus & amaysim (Singtel)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 28,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "successfactors:www.careers.zurich.com": {
+    "name": "Zurich",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 18,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "teamtailor:careers.nuix.com": {
+    "name": "Nuix",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 13,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "teamtailor:careers.tyro.com": {
+    "name": "Tyro",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 6,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "teamtailor:jobs.moneyme.com.au": {
+    "name": "MONEYME",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 3,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "teamtailor:safewill.teamtailor.com": {
+    "name": "Safewill",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 13,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "teamtailor:weel-1739407808.teamtailor.com": {
+    "name": "Weel",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 5,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
+  "workable:leap-legal-software": {
+    "name": "LEAP Legal Software",
+    "consecutive_failures": 5,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "sydney_jobs": 4,
+    "design_jobs": 1,
+    "sydney_jobs_min": false
+  },
+  "workable:propeller": {
+    "name": "Propeller Aero",
+    "consecutive_failures": 5,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "workable:rokt": {
+    "name": "Rokt",
+    "consecutive_failures": 5,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "sydney_jobs": 1,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
+    "name": "Accenture (AU)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": null,
+    "design_jobs": 0,
+    "sydney_jobs_min": false
+  },
+  "workday:aia.wd3.myworkdayjobs.com/external": {
+    "name": "AIA Australia",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": null,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
+    "name": "Commonwealth Bank",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 66,
+    "design_jobs": 0,
+    "sydney_jobs_min": true
+  },
+  "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
+    "name": "Domain (CoStar)",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
+  "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {
+    "name": "HCF",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 11,
+    "sydney_jobs_min": true,
+    "design_jobs": 1
+  },
+  "workday:iress.wd3.myworkdayjobs.com/iress_external": {
+    "name": "Iress",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 4,
+    "sydney_jobs_min": true,
+    "design_jobs": 2
+  },
+  "workday:mecca.wd3.myworkdayjobs.com/careers": {
+    "name": "MECCA",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 18,
+    "design_jobs": 0,
+    "sydney_jobs_min": true
+  },
+  "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
+    "name": "REA Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
+    "sydney_jobs_min": true,
+    "design_jobs": 0
+  },
+  "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
+    "name": "ResMed",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 26,
+    "sydney_jobs_min": true,
+    "design_jobs": 0
+  },
+  "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
+    "name": "Salesforce",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 18,
+    "design_jobs": 0,
+    "sydney_jobs_min": true
+  },
+  "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
+    "name": "Zendesk",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 2,
+    "design_jobs": 0,
+    "sydney_jobs_min": true
+  }
+}

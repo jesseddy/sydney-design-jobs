@@ -1,0 +1,1962 @@
+<!doctype html>
+<!-- The page's look is a base layer plus the framed look scoped to html.style-frame (near the end
+     of the styles). The class is always on; the base rules underneath are what it builds on. -->
+<html lang="en" class="style-frame">
+<head>
+  <script>
+    // Theme: light or dark, set before the page draws so it never flashes the wrong one. A choice
+    // made with the switch in the top bar is remembered; otherwise the page follows the system
+    // setting (and keeps following it if that changes). All dark styles key off data-theme="dark".
+    (function () {
+      const root = document.documentElement;
+      const system = matchMedia("(prefers-color-scheme: dark)");
+      let chosen = null;
+      try { chosen = localStorage.getItem("theme"); } catch (e) {}
+      if (chosen !== "light" && chosen !== "dark") chosen = null;
+      const apply = () => { root.dataset.theme = chosen || (system.matches ? "dark" : "light"); };
+      apply();
+      system.addEventListener?.("change", apply);
+      window.toggleTheme = () => {
+        chosen = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("theme", chosen); } catch (e) {}
+        apply();
+      };
+    })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sydney Product Design Jobs</title>
+  <meta name="description" content="Discover the latest UX and product design roles in Sydney, sourced directly from company careers pages.">
+  <!-- Tab icon (the mark) and the home-screen icon. -->
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- Link previews (LinkedIn, Slack, iMessage, X). The image is images/og.png (1200x630).
+       Once the site has its address, make og:image an absolute URL and add og:url. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sydney Product Design Jobs">
+  <meta property="og:title" content="Sydney Product Design Jobs">
+  <meta property="og:description" content="New UX and product design roles in Sydney, straight from company careers pages. Checked every hour.">
+  <meta property="og:image" content="images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The purple mark beside “Sydney product design jobs”: new UX and product design roles in Sydney, straight from company careers pages.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.0.6/css/pico.min.css">
+  <!-- Switzer, Satoshi and General Sans by Indian Type Foundry, from Fontshare (free for commercial use).
+       Variable fonts; a browser only downloads the one the page uses. -->
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@1&f[]=satoshi@1&f[]=general-sans@1&display=swap">
+  <!-- Inter (Rasmus Andersson, SIL Open Font License) from Google Fonts: variable, weights 100–900. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap">
+  <style>
+    /* Allo by Josh Puckett (SIL Open Font License 1.1; licence and copyright are embedded in the
+       font file). One variable file covers every weight; optical size adjusts automatically. */
+    @font-face {
+      font-family: "Allo";
+      src: url("fonts/AlloVariable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    /* ---- Design values ----
+       These are the values the tuning panel changes (open the page with ?tune at the end of
+       the address). When you're happy with new values, copy them in here. */
+    :root {
+      /* Brand: the purple of the marks (#b48dff). That's too light for text on white (2.56:1), so
+         light mode uses a deeper shade of the same hue; dark mode uses the mark purple itself. */
+      --brand: #7542d7;            /* mark purple, deepened: links, titles, selected chip, design tags (5.97:1) */
+      --brand-dark-tint: #b48dff;  /* the mark purple: the brand colour for text in dark mode (7.0:1) */
+      --brand-mark: #b48dff;       /* the mark purple itself: the marks and the About button */
+      --section-title-weight: 400; /* "Hiring designers now", "Companies hiring now" etc. */
+      --font-scale: 0.76;          /* 1 = Pico's default size */
+      --card-radius: 4px;
+      --card-gap: 1.55rem;         /* space between the role cards */
+      --row-pad-y: 0.95rem;       /* top/bottom padding of each role row */
+      --chip-pad-y: 0.425rem;
+      --chip-pad-x: 1rem;
+      --chip-radius: 4px;         /* 24px or more = fully rounded */
+      --chip-font: 0.8rem;
+      /* Role card headers ("Posted this week" / "0–7 days · 2"). Colours apply in light mode;
+         dark mode keeps Pico's dark colours. */
+      --group-header-bg: #f8f9fb;    /* a light Slate 50 tint */
+      --row-hover-bg: #eff1f4;       /* Pico Slate 50: role row background on hover (light mode) */
+      --page-title-weight: 460;      /* "Sydney product design jobs" */
+      --page-font: "Inter";          /* "Switzer", "Inter", "Satoshi", "General Sans" or "Allo" (roundness and optical size only apply to Allo) */
+      --hero-space-above-title: 1.25rem;  /* space between the top links and the title */
+      --intro-size: 0.925rem;           /* the intro sentence and "Last checked" line under the title */
+      /* Companies column boxes ("Companies hiring now" / "Other companies we track") */
+      --companies-box-pad-y: 1.25rem;  /* space inside the top and bottom of each box */
+      --company-row-pad-y: 0.425rem;     /* above and below each company in "Companies hiring now" */
+      --other-row-pad-y: 0.5rem;       /* above and below each company in "Other companies we track" */
+      /* "Proceed with caution" badge beside a role's date (colours: light mode) */
+      --caution-badge-bg: #f3f4f8;
+      --caution-badge-text: #75819b;
+      --caution-badge-icon: #75819b;
+      --caution-badge-size: 0.75rem;
+      --caution-badge-pad-y: 0.125rem;
+      --caution-badge-pad-x: 0.5rem;
+      --caution-badge-radius: 4px;
+      --caution-badge-border-width: 0px;
+      --caution-badge-border-color: #dfe3eb;
+      --caution-badge-weight: 450;
+      --line-color: #2026323b;      /* card outlines, row dividers, chip and search borders: #202632 at 23% (light mode) */
+      --control-radius: 4px;        /* tags, the search box and the "About the site" sheet */
+      /* Allo's variable axes */
+      --font-rond: 0;               /* roundness: 0 sharp, 100 fully rounded (Allo's default is 50) */
+      --font-opsz: auto;             /* optical size: auto (follows text size) or a fixed 9–32 */
+      --body-weight: 360;            /* regular text; headings keep their own weights */
+      --role-title-weight: 430;      /* role titles, e.g. "Senior Product Designer" */
+      --company-name-weight: 400;    /* names in "Companies hiring now" */
+      --other-company-weight: 390;   /* names in "Other companies we track" */
+      --company-name-size: 0.9rem; /* names in "Companies hiring now" */
+      --chip-weight: 430;            /* level filter chips */
+      --chip-count-weight: 470;
+      --chip-count-color: #667596;   /* counts in the chips: a light Slate (light mode); 4.6:1 on white */      /* the counts inside the chips */
+      --tag-weight: 450;             /* "New" and "X design" tags */
+      --group-title-size: 1rem;
+      --group-title-weight: 400;
+      --group-title-color: #3d475c;  /* Pico Slate 700 */
+      --group-note-size: 0.925rem;
+      --group-note-weight: 400;
+      --group-note-color: #5d6b89;   /* Pico Slate 550 */
+    }
+
+    /* Allo's axes. Optical size stays automatic unless --font-opsz is a number, in which case
+       the page script adds .opsz-fixed (adding "opsz" to font-variation-settings would
+       otherwise switch automatic optical sizing off). */
+    body { font-variation-settings: "ROND" var(--font-rond); }
+    html.opsz-fixed body { font-variation-settings: "ROND" var(--font-rond), "opsz" var(--font-opsz); }
+    :root { --pico-font-weight: var(--body-weight); }
+
+    :root {
+      --pico-font-family-sans-serif: var(--page-font), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --pico-font-family: var(--pico-font-family-sans-serif);
+      --gutter: calc(var(--pico-spacing) * 1.25);
+      /* Pico scales the base size up on wider screens; --font-scale shrinks or grows all of it. */
+      font-size: calc(var(--pico-font-size) * var(--font-scale));
+    }
+
+    /* Brand colour. Light mode uses it as is. (Selectors match Pico's so these win.) */
+    :root:not([data-theme=dark]), [data-theme=light] {
+      --pico-primary: var(--brand);
+      --pico-primary-background: var(--brand);
+      --pico-primary-border: var(--brand);
+      --pico-primary-underline: color-mix(in srgb, var(--brand) 50%, transparent);
+      --pico-primary-hover: color-mix(in srgb, var(--brand) 80%, black);
+      --pico-primary-hover-background: color-mix(in srgb, var(--brand) 80%, black);
+      --pico-primary-hover-border: color-mix(in srgb, var(--brand) 80%, black);
+      --pico-primary-hover-underline: color-mix(in srgb, var(--brand) 80%, black);
+      --pico-primary-focus: color-mix(in srgb, var(--brand) 12%, transparent);
+      --pico-primary-inverse: #fff;
+    }
+    /* Neutral greys: Pico's Slate palette instead of its default Zinc, step for step
+       (e.g. body text Zinc 750 -> Slate 750, muted text Zinc 550 -> Slate 550).
+       Borders and dark-mode backgrounds are already Slate in Pico, so they're unchanged. */
+    :root:not([data-theme=dark]), [data-theme=light] {
+      --pico-color: #333c4e;        /* Slate 750 */
+      --pico-h1-color: #2a3140;     /* Slate 800 */
+      --pico-h2-color: #333c4e;     /* Slate 750 */
+      --pico-h3-color: #3d475c;     /* Slate 700 */
+      --pico-h4-color: #48536b;     /* Slate 650 */
+      --pico-h5-color: #525f7a;     /* Slate 600 */
+      --pico-h6-color: #5d6b89;     /* Slate 550 */
+      --pico-muted-color: #5d6b89;  /* Slate 550 */
+      --pico-card-sectioning-background-color: #f8f9fb;
+    }
+    :root[data-theme=dark] {
+      /* Dark versions of the tunable colours. The framed look's dark design values block
+         (html.style-frame[data-theme=dark], near the end) overrides these; the tuner edits that one. */
+      --chip-count-color: #7385a9;  /* Slate 450, same as the muted text */
+      --line-color: #5d6b893b;      /* lines in dark mode: Slate 550 at 23%, matching light mode */
+      --group-header-bg: #1c212c;   /* a step lighter than the page */
+      --group-title-color: #bfc7d9; /* Slate 200 */
+      --group-note-color: #8191b5;  /* Slate 400: 5.1:1 on the header */
+      --caution-badge-bg: #212733;  /* a step lighter than the page */
+      --caution-badge-text: #8191b5;
+      --caution-badge-icon: #8191b5;
+      --caution-badge-border-color: #333c4e;
+      /* Light-mode greys above have dark versions here, so headers and hovers stay dark. */
+      --pico-card-sectioning-background-color: #1c212c;  /* card headers: a step lighter than the card */
+      --row-hover-bg: #1c212c;                           /* row, chip and button hover */
+      --pico-color: #bfc7d9;        /* Slate 200 */
+      --pico-h1-color: #eff1f4;     /* Slate 50 */
+      --pico-h2-color: #dfe3eb;     /* Slate 100 */
+      --pico-h3-color: #bfc7d9;     /* Slate 200 */
+      --pico-h4-color: #b0b9d0;     /* Slate 250 */
+      --pico-h5-color: #a0acc7;     /* Slate 300 */
+      --pico-h6-color: #8191b5;     /* Slate 400 */
+      --pico-muted-color: #7385a9;  /* Slate 450 */
+    }
+
+    /* Dark mode: the brand blue is too dark to read as text on a dark background, so text and
+       links use a lighter tint; filled backgrounds (the selected chip) keep the brand blue. */
+    :root[data-theme=dark] {
+      --pico-primary: var(--brand-dark-tint);
+      --pico-primary-underline: color-mix(in srgb, var(--brand-dark-tint) 50%, transparent);
+      --pico-primary-hover: color-mix(in srgb, var(--brand-dark-tint) 75%, white);
+      --pico-primary-hover-underline: color-mix(in srgb, var(--brand-dark-tint) 75%, white);
+      --pico-primary-background: var(--brand);
+      --pico-primary-hover-background: color-mix(in srgb, var(--brand) 85%, white);
+      --pico-primary-focus: color-mix(in srgb, var(--brand-dark-tint) 18%, transparent);
+    }
+
+    /* Pico does most of the styling. These rules lay out the roles card and the companies column. */
+    .page-header { padding-block: 2.5rem 1rem; }
+    .page-header h1 { margin-bottom: 0.25rem; font-weight: var(--page-title-weight); }
+    .page-header p { color: var(--pico-muted-color); margin-bottom: 0; font-size: var(--intro-size); }
+
+    /* Below 1280px, Pico's .container jumps in steps (700px wide in a 940px window), which
+       squeezed the companies column, so the page uses the window width with side margins.
+       From 1280px Pico's own widths apply (1200px, then 1450px from 1536px). */
+    @media (max-width: 1279.98px) {
+      .container { max-width: none; padding-inline: 16px; }
+    }
+    @media (min-width: 768px) and (max-width: 1279.98px) {
+      .container { padding-inline: 32px; }
+    }
+
+    .layout {
+      display: grid;
+      gap: calc(var(--pico-spacing) * 2);
+      grid-template-columns: 1fr;
+      align-items: start;
+    }
+    @media (min-width: 900px) {
+      /* The companies column never gets narrower than 18rem (about 256px). */
+      .layout { grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr); column-gap: calc(var(--pico-spacing) * 2.25); }
+    }
+
+    /* Wide screens: the roles run full height and scroll with the page. The roles heading and
+       level filters stick to the top of the window. The companies column sticks beside them,
+       runs to the bottom of the window and scrolls on its own. Phones scroll as one page. */
+    @media (min-width: 900px) {
+      .roles-sticky {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: var(--pico-background-color);
+        padding-top: var(--pico-spacing);
+        margin-top: calc(var(--pico-spacing) * -1);
+      }
+      .roles-sticky .chips { margin-bottom: 0; padding-bottom: calc(var(--pico-spacing) * 1.25); }
+      .companies {
+        /* Lines up with the top of the first role card, and when it sticks, sits just below the
+           pinned search and level chips. Both are measured by fitCompaniesColumn(). */
+        position: sticky;
+        top: var(--companies-sticky-top, 0px);
+        margin-top: var(--companies-align, 0px);
+        /* Only as tall as the window below the column's top edge (less a small gap), so its
+           bottom border is always on screen. --companies-offset is set by fitCompaniesColumn(). */
+        max-height: calc(100vh - var(--companies-offset, 0px) - var(--pico-spacing));
+        max-height: calc(100dvh - var(--companies-offset, 0px) - var(--pico-spacing));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+      }
+      .companies:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
+    }
+
+    /* ---- Roles card ---- */
+    /* Cards: a thin border instead of Pico's drop shadow. */
+    .panel {
+      padding: 0;
+      overflow: hidden;
+      margin: 0;
+      border-radius: var(--card-radius);
+      box-shadow: none;
+      border: 1px solid var(--line-color);
+    }
+    /* Dark solid lines: a line under each card header, and the search box border. */
+    #jobs .panel > header { border-bottom: 1px solid var(--line-color); }
+    .search input[type="search"] { --pico-form-element-border-color: var(--line-color); border-radius: var(--control-radius); }
+
+    .panel > header {
+      margin: 0;
+      padding: var(--pico-spacing) var(--gutter);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .panel > header h2 { font-size: 1.125rem; margin: 0; }
+    .panel > header small { color: var(--pico-muted-color); }
+
+    .roles-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.125rem;  /* space between the heading and the level chips */
+    }
+    .roles-header h2 { font-size: 1.125rem; margin: 0; font-weight: var(--section-title-weight); }
+    .roles-header .heading-count { margin: 0; }
+    /* "(34 open roles)" beside the heading: lighter and muted so the heading still leads */
+    .heading-count { color: var(--pico-muted-color); font-weight: var(--body-weight); }
+    .role-groups { display: grid; gap: var(--card-gap); }
+
+    /* ---- Search (filters both columns as you type) ---- */
+    .search { position: relative; margin-bottom: 2.75rem; }
+    .search input[type="search"] {
+      margin: 0;
+      padding-right: 3rem;
+      font-size: 0.95rem;
+    }
+    /* We draw our own clear button, so hide the browser's built-in one. */
+    .search input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+    .search-clear, .search-key {
+      position: absolute;
+      top: 50%;
+      right: 0.75rem;
+      transform: translateY(-50%);
+    }
+    .search-clear {
+      all: unset;
+      position: absolute;
+      top: 50%;
+      right: 0.6rem;
+      transform: translateY(-50%);
+      box-sizing: border-box;
+      width: 1.6rem;
+      height: 1.6rem;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      line-height: 1;
+      color: var(--pico-muted-color);
+      transition: background-color var(--duration-quick) var(--ease-smooth-out);
+    }
+    .search-clear[hidden] { display: none; }
+    .search-clear:hover { background: var(--row-hover-bg); color: var(--pico-color); }
+    .search-clear:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 1px; }
+    /* "/" hint: shows when the box is empty and not focused; hidden on touch screens. */
+    .search-key {
+      font: inherit;
+      font-size: 0.75rem;
+      line-height: 1.4;
+      padding: 0 0.4rem;
+      border: 1px solid var(--pico-muted-border-color);
+      border-radius: var(--control-radius);
+      background: none;
+      color: var(--pico-muted-color);
+      pointer-events: none;
+    }
+    .search input:focus ~ .search-key, .search.has-value .search-key { display: none; }
+    /* Touch devices: no "/" hint, and 16px text so iPhones don't zoom in when the box is tapped. */
+    @media (hover: none) { .search-key { display: none; } .search input[type="search"] { font-size: 16px; } }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: calc(var(--pico-spacing) * 1.25);
+    }
+    .chip {
+      all: unset;
+      box-sizing: border-box;
+      cursor: pointer;
+      font-size: var(--chip-font);
+      font-weight: var(--chip-weight);
+      /* Some fonts sit off-centre in their line box. --chip-text-nudge moves the text down without
+         changing the chip's height. Inter centres its capitals on its own (measured: 0.1px off),
+         so it needs none; Allo needs about 0.08em, Switzer 0.06em. */
+      --chip-text-nudge: 0em;
+      padding: calc(var(--chip-pad-y) + var(--chip-text-nudge)) var(--chip-pad-x) calc(var(--chip-pad-y) - var(--chip-text-nudge));
+      border-radius: var(--chip-radius);
+      border: 1px solid var(--line-color);
+      /* Pico redefines --pico-background-color and --pico-color inside buttons, so use other tokens. */
+      background: var(--pico-card-background-color);
+      color: var(--pico-h4-color);
+      white-space: nowrap;
+    }
+    .chip .n { font-weight: var(--chip-count-weight); color: var(--chip-count-color); margin-left: 0.25rem; transition: color var(--tabs-dur) var(--tabs-ease); }
+    /* Hover: a light Slate background (not on the selected chip, so the green pill stays clear). */
+    .chips .chip:not([aria-pressed="true"]):not(:disabled):hover { background: var(--row-hover-bg); }
+    .chip:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
+    .chip[aria-pressed="true"] { background: var(--pico-primary-background); border-color: var(--pico-primary-background); color: var(--pico-primary-inverse); }
+    .chip[aria-pressed="true"] .n { color: inherit; opacity: 0.85; }
+    .chip:disabled { opacity: 0.45; cursor: default; }
+
+    /* ---- Motion (from transitions.dev; values match its motion tokens) ---- */
+    :root {
+      /* Shared motion tokens (transitions.dev scale) */
+      --duration-quick: 150ms;
+      --duration-fast: 250ms;
+      --duration-medium: 350ms;
+      --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --arrow-nudge: 2px;                           /* how far the ↗ arrow moves on row hover */
+      --arrow-size: 1.2em;                          /* ↗ arrow size, relative to the text beside it */
+
+      --tabs-dur: 250ms;                            /* sliding pill on the level chips */
+      --tabs-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --resize-dur: 300ms;                          /* roles list height change on filter */
+      --resize-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --stagger-dur: 500ms;                         /* role rows rising in on filter */
+      --stagger-distance: 12px;
+      --stagger-stagger: 40ms;
+      --stagger-blur: 3px;
+      --stagger-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Tabs sliding: one pill sits behind the chips and slides to the selected one. Adapted from
+       transitions.dev's "Tabs sliding": the chips wrap onto two lines on phones, so the pill
+       moves in x and y and takes the chip's height too. Once the pill is placed (.has-pill),
+       the selected chip itself goes transparent so the pill shows through. */
+    .chips { position: relative; }
+    .chips-pill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      background: var(--pico-primary-background);
+      border-radius: var(--chip-radius);
+      transform: translate(0, 0);
+      transition:
+        transform var(--tabs-dur) var(--tabs-ease),
+        width     var(--tabs-dur) var(--tabs-ease),
+        height    var(--tabs-dur) var(--tabs-ease);
+      will-change: transform, width;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .chips .chip {
+      position: relative;
+      z-index: 1;
+      transition:
+        color            var(--tabs-dur) var(--tabs-ease),
+        background-color var(--duration-quick) var(--ease-smooth-out);
+    }
+    .chips.has-pill .chip { background: transparent; }  /* so the pill shows through as it slides past */
+    .chips.has-pill .chip[aria-pressed="true"] { border-color: transparent; }
+
+    /* Card resize: the roles list tweens between its old and new height when a filter changes. */
+    .t-resize {
+      transition:
+        width  var(--resize-dur) var(--resize-ease),
+        height var(--resize-dur) var(--resize-ease);
+      will-change: width, height;
+    }
+    .role-groups.is-resizing { overflow: clip; overflow-clip-margin: 24px; }
+
+    /* Texts reveal (staggered): role rows rise in with a soft blur after a filter change.
+       Each row's delay is set inline (40ms apart, capped at 10 rows). */
+    .t-stagger-line {
+      opacity: 0;
+      transform: translateY(var(--stagger-distance));
+      filter: blur(var(--stagger-blur));
+      transition:
+        opacity   var(--stagger-dur) var(--stagger-ease),
+        transform var(--stagger-dur) var(--stagger-ease),
+        filter    var(--stagger-dur) var(--stagger-ease);
+      will-change: transform, opacity, filter;
+    }
+    .t-stagger.is-shown .t-stagger-line {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .chips-pill, .chips .chip, .chip .n { transition: none !important; }
+      .t-resize { transition: none !important; }
+      .t-stagger-line { transition: none !important; }
+    }
+
+    .rows { list-style: none; margin: 0; padding: 0; }
+    .rows li { list-style: none; margin: 0; padding: 0; }
+    .rows li + li { border-top: 1px solid var(--line-color); }
+    .rows a {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: var(--row-pad-y) var(--gutter);
+      text-decoration: none;
+      color: inherit;
+      /* Hover out is a little slower than hover in, so the row settles rather than snaps. */
+      transition: background-color var(--duration-medium) var(--ease-smooth-out),
+                  box-shadow var(--duration-medium) var(--ease-smooth-out);
+    }
+    .rows a:hover { transition-duration: var(--duration-quick); }
+    /* Row hover grey (--row-hover-bg has a light and a dark value). */
+    :root { --row-hover-fill: var(--row-hover-bg); }
+    /* Rows land on fractional pixels, so the fill's bottom edge and the next row's line can share a
+       half-covered pixel and let a thin white line through. A 1px shadow of the same grey fills it. */
+    .rows a:hover { background: var(--row-hover-fill); box-shadow: 0 1px 0 var(--row-hover-fill); }
+    .rows a:focus-visible { outline-offset: -3px; }
+
+    .row-main { flex: 1; min-width: 0; }
+    .row-title { display: block; font-weight: var(--role-title-weight); color: var(--pico-primary); }
+    .row-sub { display: block; font-size: 0.875rem; color: var(--pico-muted-color); }
+    .row-meta {
+      flex-shrink: 0;
+      font-size: 0.875rem;
+      color: var(--pico-muted-color);
+      text-align: right;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    /* The ↗ arrow nudges up-right (the way it points) and turns brand colour on hover. */
+    .arrow {
+      display: inline-block;
+      font-size: var(--arrow-size);
+      line-height: 1;
+      color: var(--pico-muted-color);
+      transition:
+        transform var(--duration-medium) var(--ease-smooth-out),
+        color     var(--duration-medium) var(--ease-smooth-out);
+    }
+    .rows a:hover .arrow,
+    .rows a:focus-visible .arrow {
+      transform: translate(var(--arrow-nudge), calc(var(--arrow-nudge) * -1));
+      color: var(--pico-primary);
+      transition-duration: var(--duration-fast);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rows a, .arrow { transition: none !important; }
+      .rows a:hover .arrow, .rows a:focus-visible .arrow { transform: none; }
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: var(--tag-weight);
+      padding: 0.125rem 0.5rem;
+      border-radius: var(--control-radius);
+      white-space: nowrap;
+      background: var(--pico-muted-border-color);
+      color: var(--pico-muted-color);
+    }
+    .tag.new { background: var(--pico-primary-background); color: var(--pico-primary-inverse); }
+    .tag.design { background: var(--pico-primary-focus); color: var(--pico-primary); }
+
+    /* Each age group is its own card with a header */
+    #jobs .panel > header { background-color: var(--group-header-bg); }
+    .panel > header h3 {
+      margin: 0;
+      font-size: var(--group-title-size);
+      font-weight: var(--group-title-weight);
+      color: var(--group-title-color);
+    }
+    .panel > header .group-note {
+      font-size: var(--group-note-size);
+      font-weight: var(--group-note-weight);
+      color: var(--group-note-color);
+    }
+    /* "0–7 days" then the role count in a small grey chip (same style as the other tags) */
+    .panel > header .group-meta { display: inline-flex; align-items: center; gap: 0.5rem; }
+    .panel > header .group-count { min-width: 1.6em; text-align: center; }
+
+    .empty { padding: var(--gutter); color: var(--pico-muted-color); margin: 0; }
+
+    /* ---- Companies column (no card) ---- */
+    /* A gap between the "Companies hiring now" and "Other companies we track" boxes. */
+    .companies section + section { margin-top: var(--card-gap); }  /* same gap as between role cards */
+    .companies header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.85rem;  /* space between the heading's note and the list (rows add their own padding) */
+      padding-inline: var(--gutter);  /* the box has no side padding, so lines run edge to edge */
+    }
+    .companies h2 { font-size: 1.125rem; margin: 0; font-weight: var(--section-title-weight); }
+    .companies header small { color: var(--pico-muted-color); text-align: right; }
+    .companies .rows li + li { border-top: 1px solid var(--line-color); }  /* a line between companies */
+    .companies .rows a { padding: var(--company-row-pad-y) var(--gutter); gap: 0.25rem 0.75rem; flex-wrap: wrap; }
+    /* The name keeps at least 8rem; when a row is tighter than that, the counts move under it. */
+    .companies .row-main { flex: 1 1 8rem; }
+
+    /* "Companies hiring now" switches layout by the column's own width (not the window's):
+       wide, the Sydney job count sits beside the design tag; narrow (under 360px), it moves under
+       the name so rows don't wrap unevenly. */
+    .companies { container-type: inline-size; container-name: companies; }
+    /* "Companies hiring now" and "Other companies we track" are separate bordered boxes, like
+       the role cards. The column around them only handles sticking and scrolling. */
+    .companies > section {
+      border: 1px solid var(--line-color);
+      border-radius: var(--card-radius);
+      /* Top only: the last row's own padding is the space at the bottom. No side padding either:
+         rows and headings carry it, so lines reach the border. */
+      padding: var(--companies-box-pad-y) 0 0;
+      background: var(--pico-background-color);
+    }
+    .count-narrow { display: none; white-space: nowrap; }  /* "· 6 Sydney jobs" never splits */
+    @container companies (max-width: 360px) {
+      #hiring .count-narrow { display: inline; }
+      #hiring .count-wide { display: none; }
+    }
+    /* Company rows: no hover background or underline (the arrow still nudges on hover). */
+    .companies .rows a:hover { background: none; box-shadow: none; }  /* no fill, so no seam cover either */
+    /* Hover: the row's contents fade a little instead (quick in, a touch slower out, like role rows). */
+    .companies .rows a > * { transition: opacity var(--duration-medium) var(--ease-smooth-out); }
+    .companies .rows a:hover > * { opacity: 0.6; transition-duration: var(--duration-quick); }
+    .companies .row-title { color: var(--pico-h4-color); font-size: var(--company-name-size); font-weight: var(--company-name-weight); }
+    /* "Other companies we track": names only, smaller and tighter */
+    .companies .row-compact a { padding: var(--other-row-pad-y) var(--gutter); }
+    .companies .row-compact .row-title { font-size: 0.9rem; font-weight: var(--other-company-weight); }
+    .companies .row-compact .meta-text { font-size: 0.8125rem; }
+
+    /* "14 companies with open design roles" under the "Companies hiring now" title */
+    .companies header.stacked { display: block; }
+    .companies header.stacked small { display: block; text-align: left; margin-top: 0.125rem; }
+    .page-footer p { margin: 0; }
+    .page-footer p + p { margin-top: 0.25rem; }
+    /* The title again at the foot of the page, large and faint. fitFrameTitle() sizes it to the
+       frame's width. */
+    .footer-title { font-weight: var(--page-title-weight); color: color-mix(in srgb, var(--pico-h1-color) 12%, transparent); }
+    html.style-frame .footer-title {
+      font-size: 6rem; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap; margin: 0;
+    }
+
+    /* Small screens: put the date and tag under the title instead of beside it. */
+    @media (max-width: 480px) {
+      .layout .panel .rows a { flex-wrap: wrap; row-gap: 0.25rem; }
+      .layout .panel .row-main { flex-basis: 100%; }
+      .layout .panel .row-meta { text-align: left; }
+      .layout .panel .arrow { display: none; }
+    }
+
+    /* "Show 20 more" under Other companies we track: a quiet text button, not a Pico button. */
+    .companies button.show-more {
+      display: inline-block;
+      width: auto;
+      margin: 0.25rem var(--gutter) 0.5rem;  /* bottom: room above the box's border */
+      padding: 0.375rem 0;
+      background: none;
+      border: 0;
+      box-shadow: none;
+      color: var(--pico-primary);
+      font-size: 0.875rem;
+      font-weight: var(--chip-weight);
+      cursor: pointer;
+    }
+    .companies button.show-more:hover { text-decoration: underline; }
+    .companies button.show-more:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; border-radius: 4px; }
+
+    /* ---- "Proceed with caution" flags ---- */
+    :root { --caution-color: #f56b3d; }  /* flag and text (3:1 on white; #c8461f would reach 4.8:1) */
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    /* The flag sits beside the posted date. Inside the row's link an invisible copy holds its space;
+       the real button is in .caution-over, laid out like the date line, so it lands on that space. */
+    .rows li.has-caution { position: relative; }
+    /* Badge size and spacing (shared with its invisible placeholder beside the date). */
+    .caution-space, .rows button.caution-flag, .caution-badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      padding: var(--caution-badge-pad-y) var(--caution-badge-pad-x); border-radius: var(--caution-badge-radius);
+      border: var(--caution-badge-border-width) solid var(--caution-badge-border-color);
+      font-size: var(--caution-badge-size); font-weight: var(--caution-badge-weight); line-height: 1.4; white-space: nowrap;
+    }
+    .caution-space { visibility: hidden; }
+    .caution-over {
+      position: absolute; top: 0; bottom: 0; right: var(--gutter);
+      pointer-events: none;  /* clicks pass through to the row's link, except on the flag */
+    }
+    .caution-ghost { visibility: hidden; }
+    /* A light grey badge with a grey flag; colours, size and spacing are design values (DialKit:
+       "Caution badge"). Hover darkens the background a touch. */
+    .rows button.caution-flag {
+      pointer-events: auto; width: auto; margin: 0;
+      box-shadow: none; cursor: pointer;
+      background: var(--caution-badge-bg); color: var(--caution-badge-text);
+      transition: background-color var(--duration-quick) var(--ease-smooth-out), color var(--duration-quick) var(--ease-smooth-out);
+    }
+    .rows button.caution-flag:hover { background: color-mix(in srgb, var(--caution-badge-bg) 88%, var(--caution-badge-text)); }
+    .rows button.caution-flag .caution-icon { color: var(--caution-badge-icon); }
+    /* The same badge at the top of the "Caution" sheet. */
+    .caution-badge { background: var(--caution-badge-bg); color: var(--caution-badge-text); margin-bottom: 0.875rem; }
+    .caution-badge .caution-icon { color: var(--caution-badge-icon); }
+    .rows button.caution-flag:focus-visible { outline: 2px solid var(--caution-color); outline-offset: 2px; border-radius: 2px; }
+    .caution-icon { flex: none; }
+    @media (max-width: 480px) {  /* phones: the date line wraps under the title, left-aligned */
+      .caution-over { top: auto; right: auto; left: var(--gutter); bottom: var(--row-pad-y); }
+    }
+    /* In role cards, a flagged row highlights as one block on hover. */
+    #jobs .rows li.has-caution:hover { background: var(--row-hover-fill); box-shadow: 0 1px 0 var(--row-hover-fill); }
+    #jobs .rows li.has-caution > a:hover { background: none; box-shadow: none; }
+    /* "Caution" sheet text, matching the welcome sheet's paragraphs. */
+    .caution-source { font-size: 0.875rem; color: var(--pico-muted-color); }
+    .caution-note { margin-top: 1.5rem; }
+    .caution-tips { padding-left: 1.1rem; margin: 0; }
+    .caution-tips li { font-size: 0.95rem; line-height: 1.6; margin-bottom: 0.35rem; }
+
+    /* Top links: UI Goodies, Everyday UX */
+    .site-nav {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;  /* same space between the label and each link */
+      padding-block: 1.25rem 0;
+      font-size: 0.875rem;
+      font-weight: 440;  /* a little heavier than body text (360) */
+    }
+    .site-nav a, .site-nav button.about-link { color: var(--pico-h4-color); text-decoration: none; }  /* a shade darker than the label */
+    .site-nav a:hover, .site-nav button.about-link:hover { color: var(--pico-color); text-decoration: none; }
+    .site-nav a span { font-size: 0.8em; }
+    .site-nav-label { color: var(--pico-muted-color); }
+    /* Light/dark switch: a square icon button; shows the moon in light, the sun in dark. */
+    .site-nav .theme-switch {
+      all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      color: var(--pico-h4-color);
+    }
+    html.style-frame .site-nav .theme-switch { padding: 0; width: 1.868rem; height: 1.868rem; }  /* square, as tall as the link buttons */
+    .site-nav .theme-switch:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; border-radius: 4px; }
+    .theme-icon { display: block; flex: none; width: 15px; height: 15px; }
+    :root[data-theme=dark] .theme-icon-moon, :root:not([data-theme=dark]) .theme-icon-sun { display: none; }
+    .site-nav-mark { display: block; width: 20px; height: auto; margin-right: 2px; }  /* before UI Goodies and Everyday UX */
+    .site-nav-links { display: inline-flex; align-items: center; gap: 8px; }  /* the label and its two links */
+    .frame-only { display: none; }  /* parts only the framed look shows */
+    .site-nav button.about-link {
+      display: inline; width: auto; margin: 0; padding: 0;
+      background: none; border: 0; box-shadow: none; font: inherit; cursor: pointer;
+    }
+    .site-nav :focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 3px; border-radius: 4px; }
+    .site-nav + .page-header { padding-top: var(--hero-space-above-title); }
+
+    .page-header button.about-link {
+      display: inline; width: auto; margin: 0; padding: 0;
+      background: none; border: 0; box-shadow: none;
+      color: var(--pico-primary); font: inherit; font-weight: var(--chip-weight);
+      cursor: pointer;
+    }
+    .page-header button.about-link:hover { text-decoration: underline; }
+    .page-header button.about-link:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; border-radius: 4px; }
+
+    /* transitions.dev "Panel reveal" (07-panel-reveal.md), turned sideways for a side sheet:
+       a short slide + fade + 2px cross-blur, slower in than out. */
+    :root {
+      --panel-open-dur: 400ms;
+      --panel-close-dur: 350ms;
+      --panel-translate-y: 100px;
+      --panel-blur: 2px;
+      --panel-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --panel-translate-x: 48px;                   /* side-sheet travel; reads as a full open */
+      --sheet-scrim: rgba(15, 23, 42, 0.16);       /* light Slate tint, no blur */
+    }
+    :root[data-theme=dark] { --sheet-scrim: rgba(0, 0, 0, 0.45); }
+
+    .t-panel-slide {
+      transform: translateY(var(--panel-translate-y));
+      opacity: 0;
+      filter: blur(var(--panel-blur));
+      pointer-events: none;
+      transition:
+        transform var(--panel-close-dur) var(--panel-ease),
+        opacity   var(--panel-close-dur) var(--panel-ease),
+        filter    var(--panel-close-dur) var(--panel-ease);
+      will-change: transform, opacity, filter;
+    }
+    .t-panel-slide[data-open="true"] {
+      transform: translateY(0);
+      opacity: 1;
+      filter: blur(0);
+      pointer-events: auto;
+      transition:
+        transform var(--panel-open-dur) var(--panel-ease),
+        opacity   var(--panel-open-dur) var(--panel-ease),
+        filter    var(--panel-open-dur) var(--panel-ease);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .t-panel-slide { transition: none !important; }
+    }
+
+    /* Side sheet: the same motion on the X axis, from the right edge. */
+    dialog.sheet .sheet-panel.t-panel-slide { transform: translateX(var(--panel-translate-x)); }
+    dialog.sheet .sheet-panel.t-panel-slide[data-open="true"] { transform: translateX(0); }
+
+    /* The dialog is the full-screen layer: a plain light tint (no Pico blur) that fades with the panel. */
+    dialog.sheet {
+      justify-content: flex-end;
+      align-items: stretch;
+      padding: 0;
+      background: transparent;
+      /* The page behind blurs in with the tint (blur(0) when closed so it can transition). */
+      --sheet-blur: 3px;
+      backdrop-filter: blur(0);
+      -webkit-backdrop-filter: blur(0);
+      transition:
+        background-color var(--panel-close-dur) var(--panel-ease),
+        backdrop-filter var(--panel-close-dur) var(--panel-ease),
+        -webkit-backdrop-filter var(--panel-close-dur) var(--panel-ease);
+    }
+    dialog.sheet[data-open="true"] {
+      background-color: var(--sheet-scrim);
+      backdrop-filter: blur(var(--sheet-blur));
+      -webkit-backdrop-filter: blur(var(--sheet-blur));
+      transition-duration: var(--panel-open-dur);
+    }
+    dialog.sheet::backdrop { background: transparent; }
+    /* A floating panel: inset from the window edges, with rounded corners. */
+    dialog.sheet { --sheet-inset: 12px; }
+    dialog.sheet .sheet-panel {
+      width: min(30rem, calc(100% - var(--sheet-inset) * 2));
+      max-width: none;
+      height: calc(100% - var(--sheet-inset) * 2);
+      max-height: none;
+      margin: var(--sheet-inset);
+      padding: var(--gutter) calc(var(--gutter) * 1.25) calc(var(--gutter) * 2);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      border-radius: var(--control-radius);
+      border: 1px solid var(--line-color);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 12px 40px rgba(15, 23, 42, 0.14);
+      background: var(--pico-background-color);
+    }
+    @media (max-width: 480px) { dialog.sheet { --sheet-inset: 8px; } }
+    /* Photo at the top of the "About the site" sheet, inside the panel's padding. */
+    .sheet-hero {
+      display: block;
+      width: 100%;
+      height: auto;  /* the whole photo at its own proportions… */
+      max-height: 20rem;  /* …up to about 290px tall; taller (portrait) photos are cropped to the middle */
+      object-fit: cover;
+      object-position: center 45%;
+      margin: 0 0 var(--gutter);
+      border-radius: var(--control-radius);
+    }
+    .sheet-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      margin: 0 0 1rem; padding: 0; background: none; border: 0;
+    }
+    .sheet-header h2 { margin: 0; font-size: 1.4rem; line-height: 1.35; font-weight: var(--section-title-weight); }
+    /* Close button at the end of each sheet's text. */
+    dialog.sheet button.sheet-close {
+      display: block; width: auto; margin: 1.5rem 0 0 auto; padding: 0.5rem 1.25rem;  /* right-aligned */
+      background: none; box-shadow: none; border: 1px solid var(--line-color); border-radius: var(--control-radius);
+      color: var(--pico-h3-color); font-size: 0.9rem; font-weight: var(--chip-weight); cursor: pointer;  /* not --pico-color: Pico changes it inside buttons */
+    }
+    dialog.sheet button.sheet-close:hover { background: var(--row-hover-bg); }
+    dialog.sheet h2[tabindex="-1"]:focus { outline: none; }  /* the sheet opens with focus on its heading */
+    /* 56px between a sheet's photo and what follows it. */
+    .sheet-hero + .sheet-header, .sheet-hero + .caution-badge, .sheet-hero-wrap + .sheet-header, .sheet-hero-wrap + .caution-badge { margin-top: 56px; }
+    /* A photo with a white stamp sticker on its bottom-right corner (both side sheets). */
+    .sheet-hero-wrap { position: relative; }
+    .sheet-stamp { position: absolute; right: 14px; bottom: 14px; width: 56px; height: auto; transform: rotate(-8deg); }
+    .sheet-panel .sheet-hero { margin-bottom: 0; }
+    #caution .sheet-hero { max-height: min(34rem, 55vh); }  /* the caution photo runs taller */
+    .sheet-panel p { font-size: 0.95rem; line-height: 1.6; }
+    .sheet-panel .sheet-subhead {
+      font-size: 0.95rem; font-weight: 500; margin: 1.5rem 0 0.5rem;
+      padding-top: 1.5rem; border-top: 1px solid var(--line-color);  /* divider above the section */
+    }
+    .sheet-panel p:last-child { margin-bottom: 0; }
+    html.sheet-open { overflow: hidden; }  /* the page behind doesn't scroll */
+    @media (prefers-reduced-motion: reduce) {
+      dialog.sheet { transition: none; }
+    }
+
+    .page-footer { color: var(--pico-muted-color); font-size: 0.875rem; padding-block: 2rem 3rem; }
+
+    /* Tuning panel (?tune only): stop Pico's button and form styles leaking into DialKit's panel.
+       Pico colours buttons through these variables; DialKit sets its own colours directly. */
+    .dialkit-root button, .dialkit-root [role=button], .dialkit-root input, .dialkit-root select {
+      --pico-background-color: transparent;
+      --pico-border-color: transparent;
+      --pico-color: inherit;
+      --pico-box-shadow: none;
+      --pico-form-element-spacing-vertical: 0;
+      --pico-form-element-spacing-horizontal: 0;
+      margin: 0;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    /* ================= Framed look =================
+       One bordered column, the full height of the page. Sections are rows split by light
+       hairlines that run edge to edge; no floating cards. Scoped to html.style-frame, which the
+       <html> element always has. */
+    html.style-frame {
+      --frame-ink: #111827;           /* active chip */
+      --frame-ink-text: #ffffff;
+      --gutter: calc(var(--pico-spacing) * 2);  /* roomier inner padding in both columns */
+    }
+    /* Design values for the framed look. The tuner (?tune) starts from these, and its
+       "Copy CSS values" button copies a block to paste over this one. */
+    html.style-frame {
+      --line-color: #dcdfe5;          /* light hairlines */
+      --chip-radius: 8px;
+      --chip-pad-y: 0.575rem;
+      --chip-font: 0.85rem;
+      --intro-size: 1.0625rem;
+      --companies-box-pad-y: 1.125rem;  /* space above and below each companies heading */
+      --page-title-weight: 500;
+      --group-title-size: 0.875rem;
+      --group-title-weight: 500;
+      --group-note-size: 0.75rem;
+    }
+    html.style-frame[data-theme=dark] { --frame-ink: #eff1f4; --frame-ink-text: #13171f; }
+    /* Dark design values for the framed look: the colours the tuner (?tune) edits in the dark
+       theme. Its "Copy CSS values" button, used in the dark theme, copies a block to paste over this one. */
+    html.style-frame[data-theme=dark] {
+      --line-color: #2e3542;
+      --row-hover-bg: #1c212c;
+      --chip-count-color: #7385a9;
+      --group-header-bg: #1c212c;
+      --group-title-color: #bfc7d9;
+      --group-note-color: #8191b5;
+      --caution-badge-bg: #212733;
+      --caution-badge-text: #8191b5;
+      --caution-badge-icon: #8191b5;
+      --caution-badge-border-color: #333c4e;
+    }
+    /* The frame: every container shares one width, so their side borders join into two lines. */
+    html.style-frame .container {
+      max-width: min(1300px, calc(100% - 48px));
+      margin-inline: auto;
+      padding-inline: 0;
+      border-inline: 1px solid var(--line-color);
+    }
+    @media (max-width: 480px) { html.style-frame .container { max-width: 100%; border-inline: 0; } }
+    html.style-frame body > nav, html.style-frame body > header, html.style-frame body > main { border-bottom: 1px solid var(--line-color); }
+
+    /* Top bar: the mark in its own cell on the left, the links on the right. */
+    html.style-frame .frame-only { display: flex; align-items: center; }
+    /* The mark before the title, only in the framed look. Sized in em so fitFrameTitle() scales it with the text. */
+    .title-mark { display: none; }
+    html.style-frame .title-mark {
+      display: inline-block; width: 0.82em; height: 0.82em;
+      margin-right: 0.12em; vertical-align: -0.07em;
+      transform-origin: 50% 50%;
+    }
+    html.style-frame .site-nav {
+      display: grid; grid-template-columns: auto 1fr; gap: 0;
+      padding: 0; min-height: 3.5rem; justify-content: stretch;
+    }
+    html.style-frame .site-nav > * { padding: 0 var(--gutter); }
+    html.style-frame .site-nav-links { justify-content: flex-end; }
+
+    /* Hero: a big, tightly set title. */
+    html.style-frame .site-nav + .page-header { padding: 3rem var(--gutter) 2rem; }
+    /* The title fills the frame's full width: fitFrameTitle() sets its size to fit exactly. */
+    html.style-frame .page-header h1 {
+      font-size: 6rem; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Content: two columns split by one line; no gaps, no cards. */
+    html.style-frame main.container { padding-block: 0; }
+    html.style-frame .layout { gap: 0; }
+    html.style-frame .roles-sticky { padding: var(--gutter); margin: 0; border-bottom: 1px solid var(--line-color); }
+    html.style-frame .roles-sticky .chips { padding-bottom: 0; }
+    html.style-frame .search { margin-bottom: 1.25rem; }
+    /* Heading and count stacked above the search. */
+    html.style-frame .roles-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+    /* A hollow button, like the top bar's link buttons ("Get updates", the sheet's Copy buttons). */
+    .outline-button {
+      all: unset; box-sizing: border-box; cursor: pointer; flex: none;
+      display: inline-flex; align-items: center; gap: 0.35em;
+      padding: 0.35rem 0.8rem; border: 1px solid var(--line-color); border-radius: var(--control-radius);
+      color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+    .outline-button:hover {
+      background: color-mix(in srgb, var(--pico-h3-color) 5%, transparent);
+      border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
+    }
+    .outline-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
+    /* "Get updates" sheet: two option cards, each with its thing to copy and Copy built in. */
+    .update-option {
+      margin-top: 1rem; padding: 1.125rem 1.25rem 1.25rem;
+      border: 1px solid var(--line-color); border-radius: 8px;
+    }
+    .update-option + .update-option { margin-top: 0.75rem; }
+    .update-title { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.25rem; font-size: 1rem; font-weight: 500; color: var(--pico-h3-color); }
+    .option-icon { flex: none; color: var(--pico-primary); }
+    .update-text { margin: 0 0 0.875rem; font-size: 0.9rem; color: var(--pico-muted-color); }
+    .update-caption { margin: 0.5rem 0 0; font-size: 0.8125rem; color: var(--pico-muted-color); }
+    /* The prompt: a tinted card with a small header row (label, Copy). */
+    .copy-card { border-radius: 6px; background: var(--group-header-bg); overflow: hidden; }
+    .copy-card-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.375rem 0.5rem 0.375rem 0.875rem; border-bottom: 1px solid var(--line-color);
+      font-size: 0.75rem; font-weight: 500; color: var(--pico-muted-color);
+    }
+    .copy-card-body { margin: 0; padding: 0.75rem 0.875rem 0.875rem; font-size: 0.875rem; line-height: 1.55; color: var(--pico-h4-color); overflow-wrap: anywhere; }
+    /* The feed: one line, like a search field, with Copy joined to its right edge. */
+    .copy-field {
+      display: flex; align-items: center; gap: 0.5rem;
+      padding: 0.3125rem 0.3125rem 0.3125rem 0.875rem; border: 1px solid var(--line-color); border-radius: 6px;
+      background: var(--group-header-bg);
+    }
+    .copy-field-text { flex: 1; min-width: 0; font-size: 0.875rem; color: var(--pico-h4-color); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* Quiet Copy button: icon and label, a light fill on hover. */
+    .copy-button {
+      all: unset; box-sizing: border-box; cursor: pointer; flex: none;
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      padding: 0.25rem 0.55rem; border-radius: 4px;
+      font-size: 0.8125rem; font-weight: 500; color: var(--pico-h4-color);
+      transition: background-color 150ms ease;
+    }
+    .copy-field .copy-button { border: 1px solid var(--line-color); background: var(--pico-card-background-color); }
+    .copy-button:hover { background: color-mix(in srgb, var(--pico-h3-color) 8%, transparent); }
+    .copy-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
+    .copy-icon { flex: none; }
+    #updates .sheet-close { margin-top: 1.5rem; }
+    html.style-frame .roles-header h2 { font-size: 1.375rem; font-weight: 500; letter-spacing: -0.01em; }
+    html.style-frame .roles-header .heading-count { margin-top: 0.25rem; font-size: 1rem; }
+    html.style-frame .search input[type="search"] { border-radius: 8px; }
+    html.style-frame .role-groups { gap: 0; }
+    html.style-frame .panel { border: 0; border-radius: 0; border-bottom: 1px solid var(--line-color); }
+    html.style-frame #jobs .panel > header {
+      border-bottom: 1px solid var(--line-color);  /* keeps the default look's light gray band */
+      padding-block: 0.7rem;
+    }
+    /* Companies: the column itself is the cell; its two lists are rows split by a line. */
+    html.style-frame .companies { margin-top: 0 !important; top: 0 !important; }
+    html.style-frame .companies > section { border: 0; border-radius: 0; padding-top: var(--companies-box-pad-y); }
+    html.style-frame .companies section + section { margin-top: 0; border-top: 1px solid var(--line-color); }
+    html.style-frame #hiring li + li, html.style-frame #other li + li { border-top: 0; }  /* no lines between companies in either list */
+    @media (min-width: 900px) {
+      html.style-frame .roles { border-right: 1px solid var(--line-color); }
+    }
+    @media (max-width: 899.98px) {
+      html.style-frame .companies { border-top: 1px solid var(--line-color); }
+    }
+
+    /* Chips: light outlines, the selected one in solid ink. */
+    html.style-frame .chips-pill { background: var(--frame-ink); }
+    html.style-frame .chip[aria-pressed="true"] { background: var(--frame-ink); border-color: var(--frame-ink); color: var(--frame-ink-text); }
+    html.style-frame .chips.has-pill .chip[aria-pressed="true"] { background: transparent; }
+    html.style-frame .chip[aria-pressed="true"] .n { color: color-mix(in srgb, var(--frame-ink-text) 70%, transparent); }
+
+    html.style-frame .page-footer { padding: 2.5rem var(--gutter) 2.75rem; overflow: hidden; }
+
+    /* Intro: a size up from the default look. */
+    /* "About the site" as a small outlined button on the left of the top bar. */
+    /* Phones: keep the top bar on one line (no wrapped labels): tighter sides and gaps, no ↗. */
+    @media (max-width: 480px) {
+      html.style-frame .site-nav > * { padding-inline: 1rem; }
+      html.style-frame .site-nav > button.about-link { margin-left: 1rem; }
+      html.style-frame .site-nav-links { gap: 6px; }
+      html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a { padding-inline: 0.55rem; white-space: nowrap; }
+      html.style-frame .site-nav-links a span { display: none; }
+      .site-nav-mark { width: 18px; }
+      /* The search placeholder a size down, so it fits; the typed text stays 16px (no iOS zoom). */
+      .search input[type="search"]::placeholder { font-size: 0.875rem; }
+    }
+    html.style-frame .site-nav > button.about-link { justify-self: start; align-self: center; margin-left: var(--gutter); }
+    html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a, html.style-frame .site-nav .theme-switch {
+      display: inline-flex; align-items: center; gap: 0.3em;
+      padding: 0.3rem 0.75rem; border: 1px solid var(--line-color); border-radius: var(--control-radius);
+      color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
+      vertical-align: baseline; transition: background-color 150ms ease, border-color 150ms ease;
+    }
+    html.style-frame .site-nav button.about-link:hover, html.style-frame .site-nav-links a:hover, html.style-frame .site-nav .theme-switch:hover {
+      text-decoration: none; background: color-mix(in srgb, var(--pico-h3-color) 5%, transparent);
+      border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
+    }
+    /* "About the site" is the primary button, in the brand colour (the marks' purple) with dark
+       text (7:1) in both themes. */
+    html.style-frame .site-nav { --about-fill: var(--brand-mark); --about-text: #13171f; }
+    html.style-frame .site-nav button.about-link {
+      background: var(--about-fill); border-color: var(--about-fill); color: var(--about-text);
+    }
+    html.style-frame .site-nav button.about-link:hover {
+      background: color-mix(in srgb, var(--about-fill) 88%, black); border-color: color-mix(in srgb, var(--about-fill) 88%, black); color: var(--about-text);
+    }
+    /* Companies: a line under each heading, and smaller company types. */
+    html.style-frame .companies header {
+      margin-bottom: 0; padding-bottom: var(--companies-box-pad-y); border-bottom: 1px solid var(--line-color);
+    }
+    html.style-frame .companies .rows { padding-top: 0.5rem; }
+    html.style-frame .companies .row-sub { font-size: 0.8125rem; }
+    /* Company types in "Companies hiring now" and the company · location line under each role,
+       a step lighter than other muted text. Same grey as the caution badge text (#75819b),
+       about 3.9:1 on white. */
+    html.style-frame #hiring .row-sub, html.style-frame #jobs .row-sub { color: #75819b; }
+    html.style-frame[data-theme=dark] #hiring .row-sub,
+    html.style-frame[data-theme=dark] #jobs .row-sub { color: #6a7b9f; }  /* a solid grey: 4.23:1 on the page (Pico's dark background colour is transparent, so a mix with it went see-through) */
+  </style>
+</head>
+<body>
+  <nav class="container site-nav" aria-label="For designers">
+    <button type="button" class="about-link" id="about-open" data-open-about aria-haspopup="dialog">About the site</button>
+    <span class="site-nav-links">
+      <img class="site-nav-mark" src="images/designers-mark.svg" alt="" width="20" height="18">
+      <a href="https://uigoodies.com/" target="_blank" rel="noopener">UI Goodies <span aria-hidden="true">↗</span></a>
+      <a href="https://www.everydayux.net/" target="_blank" rel="noopener">Everyday UX <span aria-hidden="true">↗</span></a>
+      <!-- Light/dark switch. The icon shows the theme you'd switch to (Lucide moon and sun). -->
+      <button type="button" class="theme-switch" id="theme-switch" aria-label="Switch to dark theme">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+    </span>
+  </nav>
+  <header class="container page-header">
+    <h1><img class="title-mark" src="images/mark.svg" alt="" width="100" height="100">Sydney product design jobs</h1>
+    <p>Discover the latest UX and product design roles in Sydney, sourced directly from company careers pages.</p>
+    <p><span id="checked"></span></p>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+      <section class="roles" aria-labelledby="jobs-heading">
+        <!-- Heading and level filters stick to the top of the window on wide screens. -->
+        <div class="roles-sticky">
+          <!-- Heading first, then the search. The default look shows the search above it (CSS order). -->
+          <header class="roles-header">
+            <div>
+              <h2 id="jobs-heading">Open design roles</h2>
+              <p class="heading-count" id="jobs-count"></p>
+            </div>
+            <button type="button" class="outline-button" id="updates-open" aria-haspopup="dialog">Get updates</button>
+          </header>
+          <!-- One search box filters both columns as you type. Not role="search": Pico styles
+               that as a joined input group. -->
+          <div class="search">
+            <input type="search" id="q" name="q" autocomplete="off" spellcheck="false"
+                   placeholder="Search roles, companies or industries"
+                   aria-label="Search roles, companies or industries">
+            <button type="button" class="search-clear" id="q-clear" aria-label="Clear search" hidden>×</button>
+            <kbd class="search-key" aria-hidden="true" title="Press / to search">/</kbd>
+          </div>
+          <!-- Not role="group": Pico styles that as a joined button bar. -->
+          <div class="chips" id="chips"></div>
+        </div>
+        <!-- One card per age group: this week, this month, 30+ days, no posting date -->
+        <div class="role-groups" id="jobs" aria-live="polite"></div>
+      </section>
+
+      <aside class="companies" aria-label="Companies" tabindex="0">
+        <section aria-labelledby="hiring-heading">
+          <header class="stacked">
+            <h2 id="hiring-heading">Companies hiring now</h2>
+            <small id="hiring-count"></small>
+          </header>
+          <ul class="rows" id="hiring"></ul>
+        </section>
+
+        <section aria-labelledby="other-heading">
+          <header class="stacked">
+            <h2 id="other-heading">Other companies we track</h2>
+            <small>Open Sydney roles, none in design right now.</small>
+          </header>
+          <ul class="rows" id="other"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="container page-footer">
+    <!-- The title again, large and faint, to close the page. -->
+    <p class="footer-title" aria-hidden="true">Sydney product design jobs</p>
+  </footer>
+
+  <!-- "About the site" side sheet. A native <dialog>: Escape, focus and screen readers come built in. -->
+  <dialog class="sheet" id="about" aria-labelledby="about-title" data-open="false">
+    <article class="sheet-panel t-panel-slide" data-open="false">
+      <div class="sheet-hero-wrap">
+        <img class="sheet-hero" src="images/sydney-harbour.jpg" alt="Sydney Harbour, with the Opera House and Harbour Bridge" width="1200" height="674" decoding="async">
+        <img class="sheet-stamp" src="images/stamp.svg" alt="" width="56" height="56">
+      </div>
+      <header class="sheet-header">
+        <h2 id="about-title" tabindex="-1" autofocus>Hi 👋, welcome to this website</h2>
+      </header>
+      <p>Sydney Product Design Jobs is a free job board for UX and product designers seeking roles in Sydney. I’m a <a href="https://www.linkedin.com/in/jesseddy/" target="_blank" rel="noopener">Sydney-based designer</a>, and I made this website so designers can get a jump on new jobs before they land on LinkedIn.</p>
+      <p>By the time a design job appears on LinkedIn, hundreds of applicants may already be competing for it. Sydney Product Design Jobs gives designers a head start by going straight to the source: it checks company careers sites every hour, so you can discover new opportunities sooner.</p>
+      <p>This site isn’t a replacement for job sites like SEEK or LinkedIn; it’s meant to accompany them. Use it to spot new roles early, and keep using the big sites for recruiter and agency roles, and for companies this site doesn’t track.</p>
+      <p>Although jobs may be less plentiful than in the past, I hope this site can help, even if only a little.</p>
+      <h3 class="sheet-subhead">How the site works</h3>
+      <p>Listings come straight from company career pages, not recruiters, SEEK, or LinkedIn.</p>
+      <p>Every hour, the site checks almost 100 companies, including Atlassian, Canva, Google, and the major banks, for openings. It adds new design roles as they appear and removes listings when companies take them down.</p>
+      <p>You can browse jobs by recency, filter by seniority, or search by role, company, or industry. See which companies are hiring designers, and which have openings in other fields.</p>
+      <p>Each day, the site tracks how many design roles open and close, who’s hiring, and how design hiring compares with overall hiring in Sydney. Over time, this data will reveal a clearer picture of Sydney’s design job market and how demand for designers changes.</p>
+      <button type="button" class="sheet-close">Close</button>
+    </article>
+  </dialog>
+
+  <!-- "Get updates" sheet: how to hear about new roles (an assistant on a schedule, or RSS).
+       The site address in the prompt and feed link is filled in from the page's own address. -->
+  <dialog class="sheet" id="updates" aria-labelledby="updates-title" data-open="false">
+    <article class="sheet-panel t-panel-slide" data-open="false">
+      <header class="sheet-header">
+        <h2 id="updates-title" tabindex="-1" autofocus>Get updates on new roles</h2>
+      </header>
+      <p>The site checks company careers pages every hour. Instead of checking back, you can have new design roles come to you.</p>
+      <!-- Two ways, each a card: icon and title, one line, then the thing to copy with Copy built in.
+           Icons are Lucide "sparkles", "rss" and "copy" (lucide.dev, ISC licence). -->
+      <section class="update-option" aria-labelledby="updates-ai">
+        <h3 class="update-title" id="updates-ai"><svg class="option-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Ask ChatGPT or Claude</h3>
+        <p class="update-text">Set up a scheduled task with this prompt.</p>
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>Prompt</span>
+            <button type="button" class="copy-button" data-copy="updates-prompt"><svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-label">Copy</span></button>
+          </div>
+          <p class="copy-card-body" id="updates-prompt"></p>
+        </div>
+        <p class="update-caption">Needs an assistant that can run scheduled tasks. Change the time to suit you.</p>
+      </section>
+      <section class="update-option" aria-labelledby="updates-rss">
+        <h3 class="update-title" id="updates-rss"><svg class="option-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>Use a feed reader</h3>
+        <p class="update-text">Add this feed to Feedly, NetNewsWire or Slack’s RSS app.</p>
+        <div class="copy-field">
+          <span class="copy-field-text" id="updates-feed"></span>
+          <button type="button" class="copy-button" data-copy="updates-feed"><svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-label">Copy</span></button>
+        </div>
+      </section>
+      <button type="button" class="sheet-close">Close</button>
+    </article>
+  </dialog>
+
+  <!-- "Proceed with caution" sheet: filled in by openCaution() from cautions.csv. -->
+  <dialog class="sheet" id="caution" aria-labelledby="caution-title" data-open="false">
+    <article class="sheet-panel t-panel-slide" data-open="false">
+      <div class="sheet-hero-wrap">
+        <img class="sheet-hero" src="images/sydney-street-glass.jpg" alt="A Sydney city street seen through rippled glass" width="960" height="1200" decoding="async">
+        <img class="sheet-stamp" src="images/stamp-caution.svg" alt="" width="56" height="56">
+      </div>
+      <!-- Same badge as beside a flagged role's date. -->
+      <span class="caution-badge"><svg class="caution-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>Caution</span>
+      <header class="sheet-header">
+        <h2 id="caution-title" tabindex="-1" autofocus></h2>
+      </header>
+      <p id="caution-summary"></p>
+      <p id="caution-source" class="caution-source"></p>
+      <h3 class="sheet-subhead">Before you apply</h3>
+      <ul class="caution-tips">
+        <li>Apply only through the link on this board, which goes to the company’s own job site.</li>
+        <li>Real employers never ask you to pay, or for bank details, to apply.</li>
+        <li>Decide how much unpaid work you’re willing to do before a real conversation about the role.</li>
+      </ul>
+      <!-- Dated, and a way for the company to ask for a correction. Filled in by openCaution(). -->
+      <p id="caution-note" class="caution-source caution-note"></p>
+      <button type="button" class="sheet-close">Close</button>
+    </article>
+  </dialog>
+
+  <!-- Tuning panel: only loads when the address ends in ?tune (see tune.js). -->
+  <script>
+    if (new URLSearchParams(location.search).has("tune")) {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "https://cdn.jsdelivr.net/npm/dialkit@2.2.1/dist/vanilla/styles.css";
+      document.head.append(link);
+      const lib = document.createElement("script");
+      lib.src = "https://cdn.jsdelivr.net/npm/dialkit@2.2.1/dist/vanilla/browser.global.js";
+      lib.onload = lib.onerror = () => {
+        const tune = document.createElement("script");
+        tune.src = "tune.js";
+        document.body.append(tune);
+      };
+      document.body.append(lib);
+    }
+  </script>
+  <script src="data.js"></script>
+  <script>
+    const TZ = "Australia/Sydney";
+    const dateFmt = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", timeZone: TZ });
+    const timeFmt = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: TZ });
+    const rtf = new Intl.RelativeTimeFormat("en-AU", { numeric: "auto" });
+    const OLD_DAYS = 30;
+
+    function ago(iso) {
+      const mins = Math.round((Date.now() - new Date(iso)) / 60000);
+      if (mins < 60) return rtf.format(-mins, "minute");
+      const hours = Math.round(mins / 60);
+      if (hours < 48) return rtf.format(-hours, "hour");
+      return rtf.format(-Math.round(hours / 24), "day");
+    }
+
+    // "AU - Melbourne; SG - Singapore; AU - Sydney" -> "AU - Sydney / AU - Melbourne +1"
+    // One place, without the country, state, postcode or "Office" that job systems add:
+    // "Sydney, New South Wales, Australia" → "Sydney", "Remote - Remote" → "Remote", "AU - HQ - NSW" → "NSW HQ".
+    function tidyPlace(place) {
+      const STATE = /^(nsw|new south wales|vic|victoria|qld|queensland|act|wa|sa|tas)$/i;
+      const COUNTRY = /^(au|aus|australia)$/i;
+      const tokens = place.split(/\s+-\s+|,\s*/)
+        .map(t => t.replace(/\b\d{4}\b/g, "").replace(/\boffice\b/i, "").trim()).filter(Boolean);
+      const state = tokens.find(t => STATE.test(t.replace(/\s+\d+$/, "")));
+      const kept = [...new Set(tokens.filter(t => !STATE.test(t) && !COUNTRY.test(t) && t !== state))];
+      if (!kept.length) return place;
+      if (kept.length === 1 && /^hq$/i.test(kept[0])) return state ? `${state.toUpperCase().length <= 3 ? state.toUpperCase() : state} HQ` : "HQ";
+      return kept.join(", ");
+    }
+
+    function tidyLocation(loc) {
+      const parts = (loc || "").split(";").map(s => s.trim()).filter(Boolean);
+      const isSyd = s => /sydney|nsw|new south wales/i.test(s);
+      // Australian: Sydney, Australia or a state, or "Remote" that doesn't name another country
+      // (so "United States | Remote" isn't shown as remote here).
+      const isAu = s => isSyd(s) || /australia|\bau\b|\b(vic|victoria|qld|queensland|tas|tasmania)\b/i.test(s)
+        || (/remote/i.test(s) && !/united states|\busa?\b|united kingdom|\buk\b|canada|europe|emea|americas|new zealand|singapore|india|philippines/i.test(s));
+      const au = parts.filter(isAu).sort((a, b) => isSyd(b) - isSyd(a));
+      const shown = [...new Set((au.length ? au : parts.slice(0, 1)).map(tidyPlace))];
+      const rest = parts.length - (au.length || 1);
+      return shown.join(" / ") + (rest > 0 ? ` +${rest}` : "");
+    }
+
+    // Level from the job title. Checked in this order, so "Senior Design Manager" is a lead role.
+    const LEVELS = [
+      { id: "all", label: "All levels" },
+      { id: "lead", label: "Lead & Director", test: t => /\b(lead|head|director|manager|principal|vp|vice president)\b/i.test(t) },
+      { id: "staff", label: "Staff", test: t => /\bstaff\b/i.test(t) },
+      { id: "senior", label: "Senior", test: t => /\b(senior|sr\.?|snr)\b/i.test(t) },
+      { id: "designer", label: "Designer", test: () => true },
+    ];
+    const levelOf = title => LEVELS.slice(1).find(l => l.test(title)).id;
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    function row({ href, title, sub, meta, metaFirst, tag, tagClass, rowClass }) {
+      const li = el("li", rowClass);
+      const a = el("a");
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener";
+      const main = el("span", "row-main");
+      main.append(el("span", "row-title", title));
+      if (sub) main.append(el("span", "row-sub", sub));
+      a.append(main);
+      if (tag || meta) {
+        const right = el("span", "row-meta");
+        // Usually the tag comes first ("New · Posted 26 Nov"); metaFirst puts the text before it
+        // ("29 Sydney jobs [2 design]").
+        const tagEl = tag ? el("span", "tag " + (tagClass || ""), tag) : null;
+        const metaEl = meta ? el("span", "meta-text", meta) : null;
+        for (const node of metaFirst ? [metaEl, tagEl] : [tagEl, metaEl]) if (node) right.append(node);
+        const arrow = el("span", "arrow", "↗");
+        arrow.setAttribute("aria-hidden", "true");
+        right.append(arrow);
+        a.append(right);
+      }
+      li.append(a);
+      return li;
+    }
+
+    // ---- Roles ----
+
+    // ---- Search ----
+    // Every word typed must appear somewhere in the item (so "senior bank" finds senior roles at
+    // banks). Industries also match related words, so "finance" finds Fintech, Bank and so on.
+    const search = { q: "" };
+    const INDUSTRY_WORDS = [
+      [/fintech|bank|superannuation|investing|lending|insur/i, "finance financial banking money"],
+      [/health|medtech/i, "health healthcare medical"],
+      [/retail|e-?commerce|commerce|consumer/i, "retail ecommerce shopping consumer"],
+      [/media|streaming/i, "media streaming entertainment"],
+      [/gaming|games/i, "gaming games"],
+      [/proptech|property/i, "property real estate"],
+      [/travel|airline/i, "travel airline"],
+      [/government/i, "government public sector"],
+      [/saas|software/i, "software saas tech"],
+      [/legal/i, "legal law"],
+      [/edtech/i, "education learning"],
+      [/telco/i, "telco telecommunications mobile"],
+      [/energy|climate/i, "energy climate"],
+      [/marketplace/i, "marketplace"],
+    ];
+    const fold = s => (s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
+    const industryText = type => [type, ...INDUSTRY_WORDS.filter(([re]) => re.test(type || "")).map(([, w]) => w)].join(" ");
+    const matchesQuery = (text, q) => {
+      const words = fold(q).split(/\s+/).filter(Boolean);
+      const hay = fold(text);
+      return words.every(w => hay.includes(w));
+    };
+
+    // The one date a role is grouped and labelled by (see renderJobs), or null if it has none.
+    function dateOf(j) {
+      if (j.posted_at) return { date: j.posted_at, label: "Posted" };
+      if (j.updated_at) return { date: j.updated_at, label: "Updated" };
+      if (!j.seeded) return { date: j.first_seen, label: "Found" };
+      return null;
+    }
+
+    function renderJobs(jobs, box) {
+      box.replaceChildren();
+      if (!jobs.length) {
+        box.append(el("p", "empty", search.q
+          ? `No roles match “${search.q}”. Try a company, role or industry, like “fintech”.`
+          : "No open design roles at this level right now."));
+        return;
+      }
+      // Each role is grouped by one date, best first: the company's posting date; else when the
+      // company last updated it (Atlassian gives only that); else when we found it, but only for
+      // roles that appeared after we started checking the company (we check hourly, so that's
+      // within an hour of it going up). Roles with none of these get their own card, second.
+      const DAY = 86400000;
+      const dated = jobs.filter(j => dateOf(j)).sort((a, b) => new Date(dateOf(b).date) - new Date(dateOf(a).date));
+      const age = j => (Date.now() - new Date(dateOf(j).date)) / DAY;
+      const undated = jobs.filter(j => !dateOf(j)).sort((a, b) => new Date(b.first_seen) - new Date(a.first_seen));
+      const groups = [
+        { name: "Posted this week", note: "0–7 days", jobs: dated.filter(j => age(j) <= 7), empty: "Nothing new this week." },
+        { name: "Date not listed", note: "age unknown", jobs: undated },
+        { name: "Posted this month", note: "8–30 days", jobs: dated.filter(j => age(j) > 7 && age(j) <= OLD_DAYS) },
+        { name: "Open a while", note: `${OLD_DAYS}+ days`, jobs: dated.filter(j => age(j) > OLD_DAYS) },
+      ];
+      let rowIndex = 0;
+      for (const g of groups) {
+        if (!g.jobs.length && (!g.empty || search.q)) continue;  // no empty cards while searching
+        const card = el("article", "panel");
+        const header = el("header");
+        // Right side: "0–7 days" then the role count in a small chip.
+        const note = el("span", "group-note", g.note);
+        const count = el("span", "tag group-count", String(g.jobs.length));
+        count.setAttribute("aria-label", `${g.jobs.length} role${g.jobs.length === 1 ? "" : "s"}`);
+        const right = el("span", "group-meta");
+        right.append(note, count);
+        header.append(el("h3", null, g.name), right);
+        card.append(header);
+        box.append(card);
+        if (!g.jobs.length) { card.append(el("p", "empty", g.empty)); continue; }
+        const ul = el("ul", "rows");
+        for (const j of g.jobs) {
+          const fresh = !j.seeded && Date.now() - new Date(j.first_seen) < 48 * 3600 * 1000;
+          // "Posted 24 Nov", "Updated 19 Nov" or "Found 30 Nov"; roles with no date say when we
+          // first saw them (for roles already up when we started checking a company).
+          const d = dateOf(j);
+          const meta = fresh
+            ? `Spotted ${ago(j.first_seen)}`
+            : d
+              ? `${d.label} ${dateFmt.format(new Date(d.date))}`
+              : `First seen ${dateFmt.format(new Date(j.first_seen))}`;
+          const li = row({
+            href: j.url,
+            title: j.title,
+            sub: `${j.company} · ${tidyLocation(j.location)}`,
+            meta,
+            tag: fresh ? "New" : null,
+            tagClass: "new",
+          });
+          addCaution(li, j.company);
+          // Staggered reveal: 40ms apart, capped so long lists don't take ages.
+          li.classList.add("t-stagger-line");
+          li.style.transitionDelay = `calc(var(--stagger-stagger) * ${Math.min(rowIndex++, 10)})`;
+          ul.append(li);
+        }
+        card.append(ul);
+      }
+    }
+
+    function setupRoles(data) {
+      const box = document.getElementById("jobs");
+      const chips = document.getElementById("chips");
+      const heading = document.getElementById("jobs-count");
+
+      // Search text for each role: title, company, location and the company's industry.
+      const typeOf = Object.fromEntries(data.companies.map(c => [c.name, c.type]));
+      const searchText = new Map(data.jobs.map(j =>
+        [j, `${j.title} ${j.company} ${j.location} ${industryText(typeOf[j.company])}`]));
+      const bySearch = () => search.q ? data.jobs.filter(j => matchesQuery(searchText.get(j), search.q)) : data.jobs;
+
+      // Heading and chip counts follow the search, so they always describe what's shown.
+      const updateCounts = found => {
+        // Open = still listed on the company's own careers site as of the last check.
+        const nCompanies = new Set(found.map(j => j.company)).size;
+        const roles = `${found.length} role${found.length === 1 ? "" : "s"}`;
+        const across = `across ${nCompanies} compan${nCompanies === 1 ? "y" : "ies"}`;
+        heading.textContent = search.q
+          ? (found.length ? `${roles} ${across} matching “${search.q}”` : `No roles matching “${search.q}”`)
+          : `${roles} ${across}`;
+        const counts = { all: found.length };
+        for (const j of found) counts[levelOf(j.title)] = (counts[levelOf(j.title)] || 0) + 1;
+        for (const b of chips.querySelectorAll(".chip")) {
+          b.querySelector(".n").textContent = String(counts[b.dataset.level] || 0);
+          b.disabled = !counts[b.dataset.level] && b.dataset.level !== current;
+        }
+      };
+
+      // Sliding pill behind the selected chip (transitions.dev "Tabs sliding").
+      const pill = el("span", "chips-pill");
+      pill.setAttribute("aria-hidden", "true");
+      chips.append(pill);
+      const movePill = animate => {
+        const chip = chips.querySelector('.chip[aria-pressed="true"]');
+        if (!chip) return;
+        const place = () => {
+          pill.style.transform = `translate(${chip.offsetLeft}px, ${chip.offsetTop}px)`;
+          pill.style.width = `${chip.offsetWidth}px`;
+          pill.style.height = `${chip.offsetHeight}px`;
+        };
+        if (animate) return place();
+        // First paint and resize: snap into place without animating.
+        const prev = pill.style.transition;
+        pill.style.transition = "none";
+        place();
+        void pill.offsetWidth;
+        pill.style.transition = prev;
+        chips.classList.add("has-pill");
+      };
+
+      // Roles list: resize between old and new heights (transitions.dev "Card resize"),
+      // and rows rise in one after another (transitions.dev "Texts reveal").
+      const dur = name => parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name)) || 0;
+      let resizeTimer;
+      box.classList.add("t-stagger", "is-shown");  // first render: rows appear without animating
+
+      let current = "all";
+      const show = animate => {
+        for (const b of chips.querySelectorAll(".chip")) b.setAttribute("aria-pressed", String(b.dataset.level === current));
+        const found = bySearch();
+        updateCounts(found);
+        const jobs = current === "all" ? found : found.filter(j => levelOf(j.title) === current);
+        if (!animate) { renderJobs(jobs, box); return; }
+
+        movePill(true);
+        // If the page is scrolled past the top of the roles, bring them back into view so a
+        // shorter list doesn't leave you looking at empty space.
+        const rolesTop = box.closest(".roles").getBoundingClientRect().top + window.scrollY;
+        if (window.scrollY > rolesTop) window.scrollTo({ top: rolesTop });
+        clearTimeout(resizeTimer);
+        box.classList.remove("t-resize", "is-resizing");
+        box.style.height = "";
+        const before = box.offsetHeight;
+
+        box.classList.remove("is-shown");
+        renderJobs(jobs, box);
+        const after = box.offsetHeight;
+
+        // Wide screens: the list is its own scroll area with a fixed height, so there's no
+        // height change to animate. Just start the new list from the top.
+        if (getComputedStyle(box).overflowY === "auto") {
+          box.scrollTop = 0;
+          void box.offsetHeight;
+          box.classList.add("is-shown");
+          return;
+        }
+
+        // Height: jump back to the old height without a transition, then tween to the new one.
+        box.style.height = `${before}px`;
+        box.classList.add("is-resizing");
+        void box.offsetHeight;
+        box.classList.add("t-resize");
+        box.style.height = `${after}px`;
+        resizeTimer = setTimeout(() => {
+          box.classList.remove("t-resize", "is-resizing");
+          box.style.height = "";
+        }, dur("--resize-dur") + 50);
+
+        // Rows: they render hidden, then .is-shown plays the staggered entrance.
+        void box.offsetHeight;
+        box.classList.add("is-shown");
+      };
+      for (const l of LEVELS) {
+        const b = el("button", "chip");
+        b.type = "button";
+        b.dataset.level = l.id;
+        b.append(l.label, el("span", "n", "0"));  // counts are filled in by updateCounts()
+        b.addEventListener("click", () => { if (current !== l.id) { current = l.id; show(true); } });
+        chips.append(b);
+      }
+      show(false);
+      requestAnimationFrame(() => movePill(false));
+      window.addEventListener("resize", () => movePill(false));
+      document.fonts?.ready.then(() => movePill(false));  // chip widths change once the font loads
+      // Re-measure whenever any chip changes size (font scale, padding or radius changes,
+      // including from the ?tune panel), so the pill always matches the selected chip.
+      if ("ResizeObserver" in window) {
+        const ro = new ResizeObserver(() => movePill(false));
+        for (const c of chips.querySelectorAll(".chip")) ro.observe(c);
+      }
+      // Search changes re-filter instantly, without the filter-change animations.
+      return { refresh: () => show(false) };
+    }
+
+    // ---- Companies ----
+
+    // e.g. "29 jobs": the company's open Sydney jobs. When a few jobs in a feed have no location,
+    // the count is the jobs we could place (the data marks it as a minimum; the page doesn't).
+    // "–" when the count can't be known: sites only searched for design roles (e.g. Macquarie)
+    // and feeds where most jobs have no location.
+    const NO_COUNT = "–";
+    const NO_COUNT_HINT = "Total Sydney job count isn’t available for this company";
+    function sydneyCount(c) {
+      if (!c.tracked) return "";
+      if (c.search_only || c.count_unknown) return NO_COUNT;
+      if (c.sydney_jobs == null) return "";
+      return c.sydney_jobs ? `${c.sydney_jobs} job${c.sydney_jobs === 1 ? "" : "s"}` : "no jobs";
+    }
+    function companySub(c) {
+      const count = sydneyCount(c);
+      return count && count !== NO_COUNT ? `${c.type} · ${count}` : c.type;
+    }
+
+    function setupCompanies(data) {
+      const byName = (a, b) => a.name.localeCompare(b.name);
+      const hiring = data.companies.filter(c => c.tracked && c.design_jobs)
+        .sort((a, b) => (b.design_jobs - a.design_jobs) || byName(a, b));
+      const other = data.companies.filter(c => c.tracked && !c.design_jobs).sort(byName);
+
+      const fill = (id, list, opts = {}) => {
+        const ul = document.getElementById(id);
+        ul.replaceChildren();
+        // A note beside the list for when nothing matches (created once, then shown or hidden).
+        let note = ul.nextElementSibling?.classList.contains("empty") ? ul.nextElementSibling : null;
+        if (!note) { note = el("p", "empty"); ul.after(note); }
+        note.hidden = list.length > 0;
+        note.textContent = search.q ? "No matching companies." : (opts.empty || "None right now.");
+        for (const c of list) {
+          const li = row({
+            href: c.careers_url,
+            title: c.name,
+            // "Companies hiring now": type under the name; Sydney job count beside the design chip.
+            sub: opts.compact ? null : opts.designTag ? c.type : companySub(c),
+            // Both lists show the Sydney job count (e.g. Google: 32 Sydney jobs, none in design).
+            meta: sydneyCount(c) || null,
+            metaFirst: opts.designTag,
+            tag: opts.designTag ? `${c.design_jobs} design` : null,
+            tagClass: "design",
+            rowClass: opts.rowClass,
+          });
+          // Explain the dash on hover, and to screen readers.
+          const dash = [...li.querySelectorAll(".meta-text")].find(n => n.textContent === NO_COUNT);
+          if (dash) { dash.title = NO_COUNT_HINT; dash.setAttribute("aria-label", NO_COUNT_HINT); }
+          // "Companies hiring now" in a narrow column: the count moves under the name
+          // ("Fintech · 29 Sydney jobs") so every row keeps the same two-line shape. CSS picks which
+          // copy shows, by the column's width.
+          if (opts.designTag) {
+            const count = sydneyCount(c);
+            li.querySelector(".meta-text")?.classList.add("count-wide");
+            if (count && count !== NO_COUNT) li.querySelector(".row-sub")?.append(el("span", "count-narrow", ` · ${count}`));
+          }
+          ul.append(li);
+        }
+      };
+
+      // "Other companies we track" starts with the first 10; each click shows 20 more.
+      // While searching, every match shows (hiding one would look like a missing result).
+      const OTHER_FIRST = 10, OTHER_STEP = 20;
+      let otherShown = OTHER_FIRST;
+      const more = el("button", "show-more");
+      more.type = "button";
+      document.getElementById("other").after(more);
+
+      const tracked = hiring.length + other.length;
+      // The number of companies tracked, wherever the page shows it live (none at the moment:
+      // the About sheet says "almost 100" in its own words).
+      document.querySelectorAll("[data-tracked-count]").forEach(n => { n.textContent = tracked; });
+
+      // Re-run on every search: filter both lists by name and industry.
+      // A company also counts as a match when one of its roles matches, so "senior bank" lists
+      // the banks with senior roles in "Companies hiring now".
+      const typeOf = Object.fromEntries(data.companies.map(c => [c.name, c.type]));
+      const roleText = j => `${j.title} ${j.company} ${j.location} ${industryText(typeOf[j.company])}`;
+      const refresh = () => {
+        const withMatchingRoles = new Set(
+          search.q ? data.jobs.filter(j => matchesQuery(roleText(j), search.q)).map(j => j.company) : []);
+        const keep = c => !search.q || matchesQuery(`${c.name} ${industryText(c.type)}`, search.q)
+          || withMatchingRoles.has(c.name);
+        const h = hiring.filter(keep), o = other.filter(keep);
+        fill("hiring", h, { designTag: true, empty: "No tracked company has a design role open right now." });
+        const limit = search.q ? o.length : Math.min(otherShown, o.length);
+        fill("other", o.slice(0, limit), { compact: true, rowClass: "row-compact" });  // name + Sydney jobs
+        const left = o.length - limit;
+        more.hidden = left <= 0;
+        more.textContent = left > OTHER_STEP ? `Show ${OTHER_STEP} more` : `Show the last ${left}`;
+        document.getElementById("hiring-count").textContent = search.q
+          ? `${h.length} matching compan${h.length === 1 ? "y" : "ies"} with open design roles`
+          : h.length === 1
+            ? "1 company with an open design role"
+            : `${h.length} companies with open design roles`;
+      };
+      more.addEventListener("click", () => {
+        const before = otherShown;
+        otherShown += OTHER_STEP;
+        refresh();
+        // Keep keyboard users in place: focus the first company that just appeared.
+        document.querySelectorAll("#other a")[before]?.focus();
+      });
+      refresh();
+      return { refresh };
+    }
+
+    // Wide screens: before the page scrolls, the companies column starts below the page header.
+    // Shrink it by that gap so its last rows aren't hidden below the window.
+    function fitCompaniesColumn() {
+      const col = document.querySelector(".companies");
+      const sticky = document.querySelector(".roles-sticky");
+      const wide = matchMedia("(min-width: 900px)");
+      let last = -1;
+      const fit = () => {
+        const top = Math.max(0, Math.round(col.getBoundingClientRect().top));
+        if (top !== last) col.style.setProperty("--companies-offset", `${(last = top)}px`);
+      };
+      // Line the column up with the first role card (the top of the list below the search and
+      // chips), and stick it just below the pinned search and chips when scrolling.
+      const align = () => {
+        if (!wide.matches) {
+          col.style.removeProperty("--companies-align");
+          col.style.removeProperty("--companies-sticky-top");
+        } else {
+          const layout = col.parentElement.getBoundingClientRect().top;
+          const list = document.getElementById("jobs").getBoundingClientRect().top;  // not pinned, so scroll-safe
+          col.style.setProperty("--companies-align", `${Math.max(0, Math.round(list - layout))}px`);
+          col.style.setProperty("--companies-sticky-top", `${Math.round(sticky.offsetHeight)}px`);
+        }
+        last = -1;
+        fit();
+      };
+      addEventListener("scroll", fit, { passive: true });  // browsers send at most one per frame
+      addEventListener("resize", align);
+      // The search and chips change height as fonts load and when the chips wrap.
+      if (typeof ResizeObserver !== "undefined") new ResizeObserver(align).observe(sticky);
+      document.fonts?.ready.then(align);
+      align();
+    }
+
+    // Side sheets (transitions.dev panel reveal): "About the site" and the "Proceed with caution"
+    // warnings. data-open drives the CSS; the dialog only closes once the close transition ends.
+    function makeSheet(id) {
+      const sheet = document.getElementById(id);
+      const panel = sheet.querySelector(".sheet-panel");
+      const root = document.documentElement;
+      const ms = name => parseFloat(getComputedStyle(root).getPropertyValue(name)) || 0;
+      let closeTimer;
+      const setOpen = v => { sheet.dataset.open = panel.dataset.open = String(v); };
+      const open = () => {
+        clearTimeout(closeTimer);
+        // Lock page scroll without the page shifting where a scrollbar disappears.
+        root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
+        root.classList.add("sheet-open");
+        if (!sheet.open) sheet.showModal();
+        void panel.offsetWidth;  // start from the closed state so the open transition runs
+        setOpen(true);
+      };
+      const close = () => {
+        if (!sheet.open || panel.dataset.open !== "true") return;
+        setOpen(false);
+        const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        closeTimer = setTimeout(() => {
+          sheet.close();
+          root.classList.remove("sheet-open");
+          root.style.paddingRight = "";
+        }, reduced ? 0 : ms("--panel-close-dur"));
+      };
+      sheet.querySelector(".sheet-close").addEventListener("click", close);
+      sheet.addEventListener("cancel", e => { e.preventDefault(); close(); });   // Escape
+      sheet.addEventListener("click", e => { if (e.target === sheet) close(); }); // outside the panel
+      return { open, close };
+    }
+
+    function setupAbout() {
+      const about = makeSheet("about");
+      document.querySelectorAll("[data-open-about]").forEach(b => b.addEventListener("click", about.open));
+    }
+
+    // The site's public address, for the "Get updates" prompt and feed link. Set it when the site
+    // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
+    // sheet shows a placeholder, never this computer's file path or localhost.
+    const PUBLIC_URL = "";
+
+    // "Get updates": the prompt and feed link, with Copy buttons that say "Copied" for a moment.
+    function setupUpdates() {
+      const sheet = makeSheet("updates");
+      document.getElementById("updates-open").addEventListener("click", sheet.open);
+      const local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+      const base = PUBLIC_URL ? PUBLIC_URL.replace(/\/?$/, "/")
+        : local ? "https://[site address]/"
+        : location.href.replace(/[?#].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/");
+      document.getElementById("updates-prompt").textContent =
+        `Every weekday at 9am, check ${base}new.json and tell me about any design roles added since your last check: the title, company, location and link for each. If there’s nothing new, say so in one line.`;
+      document.getElementById("updates-feed").textContent = `${base}feed.xml`;
+      document.querySelectorAll("[data-copy]").forEach(button => {
+        const label = button.querySelector(".copy-label");
+        const original = label.textContent;
+        button.addEventListener("click", async () => {
+          const target = document.getElementById(button.dataset.copy);
+          try { await navigator.clipboard.writeText(target.textContent); label.textContent = "Copied"; }
+          catch { getSelection().selectAllChildren(target); label.textContent = "Press ⌘C"; }
+          setTimeout(() => { label.textContent = original; }, 2000);
+        });
+      });
+    }
+
+    // "Proceed with caution": companies with a note in cautions.csv get a flag on each of
+    // their rows, which opens a sheet with what's been reported and where.
+    const cautions = new Map();
+    let cautionSheet = null;
+    function setupCautions(data) {
+      for (const c of data.companies) if (c.caution) cautions.set(c.name, c.caution);
+      cautionSheet = makeSheet("caution");
+    }
+    function openCaution(company) {
+      const c = cautions.get(company);
+      if (!c) return;
+      document.getElementById("caution-title").textContent = c.heading || `Candidates have reported concerns about ${company}`;
+      document.getElementById("caution-summary").textContent = c.summary || "";
+      const src = document.getElementById("caution-source");
+      src.replaceChildren("Source: ");
+      const a = el("a", null, c.source_label || "discussion");
+      a.href = c.source_url; a.target = "_blank"; a.rel = "noopener";
+      src.append(a, c.source_date ? `, ${c.source_date}.` : ".");
+      const note = document.getElementById("caution-note");
+      const added = c.added ? new Date(`${c.added}T00:00:00`).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" }) : "";
+      note.replaceChildren(
+        `${added ? `Added ${added}. ` : ""}This summarises what candidates have reported; it isn’t a finding by this site. If you’re from ${company} and something here is wrong or out of date, `,
+        Object.assign(el("a", null, "message me on LinkedIn"), { href: "https://www.linkedin.com/in/jesseddy/", target: "_blank", rel: "noopener" }),
+        ".");
+      cautionSheet.open();
+    }
+    // Lucide "flag" icon (lucide.dev, ISC licence), inline so no icon library is needed.
+    const FLAG_SVG = '<svg class="caution-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>';
+    // Adds a "Proceed with caution" flag beside a role's posted date. A button can't sit inside the
+    // row's link, so: an invisible copy of the flag inside the link holds its place beside the date,
+    // and the real button sits in an overlay laid out the same way, landing exactly on that spot.
+    function addCaution(li, company) {
+      if (!cautions.has(company)) return;
+      const meta = li.querySelector("a .row-meta");
+      if (!meta) return;
+      const flag = cls => { const n = el("span", cls); n.innerHTML = FLAG_SVG; n.append("Caution"); return n; };
+      const space = flag("caution-space");
+      space.setAttribute("aria-hidden", "true");
+      const b = el("button", "caution-flag");
+      b.type = "button";
+      b.setAttribute("aria-haspopup", "dialog");
+      b.innerHTML = FLAG_SVG;
+      b.append("Caution", el("span", "visually-hidden", `: what’s been reported about ${company}`));
+      b.addEventListener("click", () => openCaution(company));
+      // Overlay: [button][hidden copies of the date and arrow], so the button lines up with the space.
+      const over = el("span", "row-meta caution-over");
+      over.append(b, ...[...meta.children].map(n => { const c = n.cloneNode(true); c.setAttribute("aria-hidden", "true"); c.classList.add("caution-ghost"); return c; }));
+      meta.prepend(space);
+      li.classList.add("has-caution");
+      li.append(over);
+    }
+
+    // Framed look: size the page title so it spans the frame's full width, whatever the font.
+    // The mark before the title spins on hover (or tap): a wind-up, a quick whirl past a full
+    // turn with a little squash, then a springy settle. Moving the pointer away never snaps it
+    // back mid-spin. Once the whirl is done, the next hover starts a new spin straight away
+    // instead of waiting out the settle. Skipped when reduced motion is on.
+    function setupMarkSpin() {
+      const mark = document.querySelector(".title-mark");
+      if (!mark || !mark.animate) return;
+      const still = matchMedia("(prefers-reduced-motion: reduce)");
+      let spinning = null;
+      const DURATION = 1100;
+      const spin = () => {
+        if (still.matches) return;
+        // Mid-whirl: let it finish. In the settle (it already looks upright): start again now.
+        if (spinning && spinning.currentTime < DURATION * 0.4) return;  // the ease-out puts the whirl in the first 40%
+        spinning?.cancel();
+        spinning = mark.animate([
+          { transform: "rotate(0deg) scale(1)" },
+          { transform: "rotate(-25deg) scale(0.9)", offset: 0.15 },             // wind up
+          { transform: "rotate(400deg) scale(1.12, 1.04)", offset: 0.6 },      // whirl, stretched
+          { transform: "rotate(350deg) scale(0.97)", offset: 0.8 },            // bounce back
+          { transform: "rotate(360deg) scale(1)" },                            // settle
+        ], { duration: DURATION, easing: "cubic-bezier(0.33, 1, 0.68, 1)" });
+        const mine = spinning;
+        mine.onfinish = mine.oncancel = () => { if (spinning === mine) spinning = null; };
+      };
+      mark.addEventListener("pointerenter", spin);
+      mark.addEventListener("click", spin);
+    }
+
+    // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
+    function setupThemeSwitch() {
+      const button = document.getElementById("theme-switch");
+      if (!button || !window.toggleTheme) return;
+      const label = () => button.setAttribute("aria-label",
+        document.documentElement.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+      label();
+      button.addEventListener("click", () => { window.toggleTheme(); label(); });
+      matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", label);
+    }
+
+    function fitFrameTitle() {
+      fitToWidth(document.querySelector(".page-header"), document.querySelector(".page-header h1"));
+      fitToWidth(document.querySelector(".page-footer"), document.querySelector(".footer-title"));
+    }
+    // Sizes one line of text so it spans its container's inner width exactly.
+    function fitToWidth(header, h1) {
+      if (!header || !h1) return;
+      const fit = () => {
+        const cs = getComputedStyle(header);
+        const room = header.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        h1.style.fontSize = "100px";
+        const range = document.createRange();
+        range.selectNodeContents(h1);
+        const width = range.getBoundingClientRect().width;
+        if (width > 0) h1.style.fontSize = `${(100 * room / width).toFixed(2)}px`;
+      };
+      fit();
+      document.fonts?.ready.then(fit);
+      if (typeof ResizeObserver !== "undefined") new ResizeObserver(fit).observe(header);
+    }
+
+    // Search box behaviour: filter as you type, × and Escape clear, "/" jumps to the box,
+    // and the search is kept in the address as ?q= (other parameters like ?tune are kept).
+    function setupSearch(onChange) {
+      const input = document.getElementById("q");
+      const clear = document.getElementById("q-clear");
+      const wrap = input.closest(".search");
+      let urlTimer;
+      const sync = () => {
+        const has = input.value.trim() !== "";
+        clear.hidden = !has;
+        wrap.classList.toggle("has-value", has);
+      };
+      const apply = () => {
+        search.q = input.value.trim();
+        sync();
+        onChange();
+        clearTimeout(urlTimer);
+        urlTimer = setTimeout(() => {
+          const params = new URLSearchParams(location.search);
+          if (search.q) params.set("q", search.q); else params.delete("q");
+          const qs = params.toString().replace(/=(?=&|$)/g, "");  // keep "?tune" as "?tune", not "?tune="
+          history.replaceState(null, "", location.pathname + (qs ? `?${qs}` : "") + location.hash);
+        }, 300);
+      };
+      input.value = search.q;
+      sync();
+      input.addEventListener("input", apply);
+      clear.addEventListener("click", () => { input.value = ""; apply(); input.focus(); });
+      input.addEventListener("keydown", e => {
+        if (e.key !== "Escape") return;
+        if (input.value) { input.value = ""; apply(); } else input.blur();
+        e.preventDefault();
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+        const t = e.target;
+        if (t.closest?.("input, textarea, select, [contenteditable]")) return;
+        e.preventDefault();
+        input.focus();
+        input.select();
+      });
+    }
+
+    // A fixed optical size in the CSS (--font-opsz: 14, say) needs .opsz-fixed on <html>.
+    window.applyOpticalSize = () => {
+      const v = getComputedStyle(document.documentElement).getPropertyValue("--font-opsz").trim();
+      document.documentElement.classList.toggle("opsz-fixed", v !== "" && v !== "auto");
+    };
+    applyOpticalSize();
+
+    if (window.JOBS_DATA) {
+      const data = window.JOBS_DATA;
+      if (data.checked_at) {
+        document.getElementById("checked").textContent =
+          `Last checked ${timeFmt.format(new Date(data.checked_at))} (${ago(data.checked_at)}).`;
+      }
+      // Start from ?q= in the address, so a searched view can be shared or bookmarked.
+      search.q = (new URLSearchParams(location.search).get("q") || "").trim();
+      setupCautions(data);
+      const roles = setupRoles(data);
+      const companies = setupCompanies(data);
+      setupSearch(() => { roles.refresh(); companies.refresh(); });
+      fitCompaniesColumn();
+      fitFrameTitle();
+      setupMarkSpin();
+      setupThemeSwitch();
+      setupAbout();
+      setupUpdates();
+    } else {
+      document.querySelector(".layout").replaceWith(
+        el("p", null, "No data yet. Run python3 -m tracker in the project folder, then reload this page.")
+      );
+    }
+  </script>
+
+</body>
+</html>

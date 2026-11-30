@@ -1,0 +1,153 @@
+# One employer per line: name,type,careers_url,system,slug,notes
+# system is one of: careerspage, manatal, google, greenhouse, lever, ashby, smartrecruiters, workable, teamtailor, workday, oracle, successfactors, avature, gem, employmenthero, ehjobs, attrax, sitemap, phenom, breezy, bamboohr, atlassian
+# Leave system and slug empty for employers not tracked yet: they're kept here as a record but don't show on the page.
+# Add "paused until YYYY-MM-DD" to a company's notes to skip it until then.
+# Add "remote across Australia" to a company's notes when its roles are open to remote work anywhere in Australia, so its Australian roles count even when a posting only names a city.
+# Lines starting with # are ignored. Avoid commas inside fields. Checked 28 Nov 2026 unless noted.
+
+# ---- Tracked ----
+
+# Greenhouse
+Block (Afterpay / Square),Fintech,https://block.xyz/careers/jobs,greenhouse,block,Board confirmed as Block
+Culture Amp,Product / SaaS,https://www.cultureamp.com/careers,greenhouse,cultureamp,
+Eucalyptus,Consumer health,https://www.eucalyptus.health/careers,greenhouse,eucalyptus,Sydney HQ shows as "AU - HQ - NSW"
+hipages,Marketplace,https://hipages.com.au/careers,greenhouse,hipagesgroup,Slug is hipagesgroup (hipages 404s)
+Stripe,Fintech,https://stripe.com/careers,greenhouse,stripe,
+Zip Co,Fintech,https://zip.co/careers/roles,greenhouse,zipcolimited,Board zipcolimited (Ashby "zip" is a different company)
+
+# Lever
+Immutable,Web3 / games,https://www.immutable.com/careers,lever,immutable,
+Megaport,Infrastructure SaaS,https://www.megaport.com/careers/,lever,megaport,
+PEXA,Proptech,https://www.pexa-group.com/careers/,lever,pexa,
+Mable,Health / care marketplace,https://jobs.lever.co/mable,lever,mable,Added 28 Nov from LinkedIn check
+Blinq,Product / SaaS,https://jobs.lever.co/blinq,lever,blinq,Added 28 Nov from LinkedIn check
+Coates Group,Retail tech,https://coatesgroup.com/careers/,lever,coatesgroup,Added 28 Nov from LinkedIn check
+Deputy,Product / SaaS,https://www.deputy.com/careers,lever,deputy,Found on Lever not JobAdder; only 1 job (Sydney AE) on 28 Nov so keep an eye on it
+
+# Ashby
+Airwallex,Fintech,https://www.airwallex.com/au/careers,ashby,airwallex,
+SiteMinder,Product / SaaS,https://www.siteminder.com/careers/,ashby,siteminder,
+Harrison.ai,AI / health,https://harrison.ai/careers/,ashby,Harrison.ai,Board name includes ".ai"
+Xero,Product / SaaS,https://www.xero.com/about/careers/,ashby,xero,
+Thoughtworks,Consultancy,https://www.thoughtworks.com/careers,ashby,thoughtworks,Partial: 28 Nov board had Singapore/EU/LatAm roles only and no Australia
+Lightspeed,Commerce SaaS,https://www.lightspeedhq.com/careers/,ashby,lightspeedhq,Has Sydney and Melbourne roles so it is Lightspeed Commerce
+
+# SmartRecruiters
+Canva,Product / SaaS,https://www.lifeatcanva.com/en/jobs/,smartrecruiters,canva,Complete: lifeatcanva.com lists the same SmartRecruiters jobs (checked 28 Nov)
+Judo Bank,Bank,https://www.judo.bank/careers,smartrecruiters,judobank,
+Qantas,Airline,https://jobs.smartrecruiters.com/QantasGroup,smartrecruiters,qantasgroup,Added 28 Nov from LinkedIn check
+SEEK,Marketplace,https://www.seek.com.au/about/careers,smartrecruiters,seek,Also lists Asia roles (JobsDB / Jobstreet)
+
+# Workable
+Rokt,Adtech,https://apply.workable.com/rokt/,workable,rokt,paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+
+# Teamtailor (slug is the careers site host)
+Nuix,Enterprise software,https://careers.nuix.com/,teamtailor,careers.nuix.com,
+Tyro,Fintech,https://careers.tyro.com/,teamtailor,careers.tyro.com,
+Safewill,Legal tech,https://safewill.teamtailor.com/jobs,teamtailor,safewill.teamtailor.com,Added 29 Nov
+
+# Workday (slug is <host>/<site> from the Workday careers URL)
+Commonwealth Bank,Bank,https://www.commbank.com.au/about-us/careers.html,workday,cba.wd3.myworkdayjobs.com/CommBank_Careers,
+Zendesk,Product / SaaS,https://www.zendesk.com/jobs/,workday,zendesk.wd1.myworkdayjobs.com/zendesk,Former employer
+MECCA,Retail / consumer,https://www.mecca.com/en-au/careers/,workday,mecca.wd3.myworkdayjobs.com/careers,No country filter on this site; all jobs are read
+Accenture (AU),Consultancy,https://www.accenture.com/au-en/careers,workday,accenture.wd103.myworkdayjobs.com/AccentureCareers,Large feed; about 300 Australian jobs
+Salesforce,Enterprise SaaS,https://www.salesforce.com/company/careers/,workday,salesforce.wd12.myworkdayjobs.com/External_Career_Site,
+HCF,Health insurance,https://www.hcf.com.au/about-us/careers,workday,hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site,Added 29 Nov
+
+# Oracle Recruiting Cloud (slug is <host>/<site number>)
+Westpac,Bank,https://www.westpac.com.au/about-westpac/careers/,oracle,ebuu.fa.ap1.oraclecloud.com/CX,
+Suncorp,Insurance / bank,https://www.suncorpgroup.com.au/careers,oracle,fa-evew-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+
+# Atlassian's own careers listing (job system is iCIMS)
+Atlassian,Product / SaaS,https://www.atlassian.com/company/careers/all-jobs,atlassian,atlassian,No posting date in this feed
+
+# SuccessFactors (slug is the careers site host)
+ANZ,Bank,https://careers.anz.com/,successfactors,careers.anz.com,
+Zurich,Insurance,https://www.careers.zurich.com/search/?q=&locationsearch=AU,successfactors,www.careers.zurich.com,
+
+# Avature (slug is the site's base path; reads search results pages, so more fragile)
+Woolworths Group,Retail,https://careers.woolworthsgroup.com.au,avature,careers.woolworthsgroup.com.au/en_GB/apply,No posting date on this site
+Macquarie,Bank,https://recruitment.macquarie.com/en_US/careers,avature,recruitment.macquarie.com/en_US/careers,
+
+# Gem
+Linktree,Consumer product,https://jobs.gem.com/linktree,gem,linktree,remote across Australia (its postings say you can work fully remote; checked 1 Dec 2026)
+
+# Workable (more)
+LEAP Legal Software,Legal tech,https://careers.leaplegalsoftware.com/,workable,leap-legal-software,Added 28 Nov; paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+
+# Employment Hero careers widget (slug is the data-org-id on the careers page)
+Employment Hero,Product / SaaS,https://employmenthero.com/careers/,employmenthero,3cfd1633-4920-488d-be7e-985df4acfd1b,
+
+# Attrax career sites (slug is the careers site host; reads the job sitemap)
+Endeavour Group,Retail,https://endeavourgroupcareers.com.au/,attrax,endeavourgroupcareers.com.au,Job titles come from page addresses except design roles
+
+# Sitemap + JobPosting data (slug is the careers site host)
+NAB,Bank,https://careers.nab.com.au/jobs/search,sitemap,careers.nab.com.au,Australian jobs; overseas roles are on NAB's Eightfold portal
+
+# Phenom (slug is the site's base path)
+IAG,Insurance,https://careers.iag.com.au/global/en/search-results,phenom,careers.iag.com.au/global/en,
+
+# ---- Added 29 Nov from company research ----
+Dovetail,Product / SaaS,https://jobs.ashbyhq.com/dovetail,ashby,dovetail,
+Brighte,Fintech / Climate tech,https://jobs.lever.co/brighte,lever,brighte,
+Q-CTRL,Deep tech / SaaS,https://q-ctrl.com/careers,lever,q-ctrl,
+Sitemate,Construction tech / SaaS,https://sitemate.com/au/resources/careers/,ashby,sitemate,Board was empty on 29 Nov
+Luxury Escapes,Travel tech,https://luxuryescapes.com/au/en-US/careers,smartrecruiters,LuxuryEscapes,
+MYOB,Fintech / SaaS,https://jobs.lever.co/myob-2,lever,myob-2,
+BJAK,Fintech / Insurtech,https://jobs.ashbyhq.com/bjakcareer,ashby,bjakcareer,Large global board (~1600 jobs); few in Australia
+Airtasker,Marketplace,https://jobs.ashbyhq.com/airtasker,ashby,airtasker,
+Neara,Energy tech / SaaS,https://jobs.ashbyhq.com/neara,ashby,neara,
+Checkbox,Legal tech / SaaS,https://www.checkbox.ai/careers,ashby,Checkbox-AI,Board name is Checkbox-AI (not "Checkbox Technology")
+Heidi Health,Health tech / AI,https://jobs.ashbyhq.com/heidihealth.com.au,ashby,heidihealth.com.au,
+Karbon,Product / SaaS,https://job-boards.greenhouse.io/karbon,greenhouse,karbon,
+Procreate,Creative software,https://jobs.lever.co/procreate,lever,procreate,
+Skip Loans,Fintech / Proptech,https://jobs.ashbyhq.com/skip-loans,ashby,skip-loans,
+Sonder,Health tech,https://sonder.io/company/careers/,greenhouse,sonderaustralia,
+Propeller Aero,Construction tech / SaaS,https://www.propelleraero.com/careers/,workable,propeller,Careers page links to Pinpoint; Workable board has the same roles; paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+THE ICONIC,E-commerce,https://job-boards.greenhouse.io/theiconic,greenhouse,theiconic,
+MONEYME,Fintech / Lending,https://jobs.moneyme.com.au/,teamtailor,jobs.moneyme.com.au,
+SafetyCulture (Mitti),Product / SaaS,https://mitti.com/jobs,ashby,mitti,SafetyCulture rebranded as Mitti
+Domain (CoStar),Proptech / Marketplace,https://costar.wd1.myworkdayjobs.com/CoStarCareers,workday,costar.wd1.myworkdayjobs.com/CoStarCareers,Domain hires through parent CoStar; Australian jobs only
+ResMed,Health tech / Medtech,https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers,workday,resmed.wd3.myworkdayjobs.com/ResMed_External_Careers,
+AIA Australia,Insurance / Health,https://aia.wd3.myworkdayjobs.com/external,workday,aia.wd3.myworkdayjobs.com/external,
+Iress,Fintech / SaaS,https://www.iress.com/about/join-us/careers/,workday,iress.wd3.myworkdayjobs.com/iress_external,
+REA Group,Proptech / Marketplace,https://www.rea-group.com/careers/jobs/,workday,reagroup.wd3.myworkdayjobs.com/reacareers,
+ABC,Media / Streaming,https://careers.abc.net.au/,sitemap,careers.abc.net.au,
+Optus & amaysim (Singtel),Telco,https://groupcareers.singtel.com/,successfactors,groupcareers.singtel.com,Singtel Group careers site covers Optus and amaysim (all countries)
+
+# Breezy (slug is the name in <slug>.breezy.hr)
+Stake,Fintech / Investing,https://hellostake.com/au/careers,breezy,stake,
+
+# BambooHR (slug is the name in <slug>.bamboohr.com; it answers for any name, so check the list is real)
+Shippit,Logistics tech / SaaS,https://www.shippit.com/careers,bamboohr,shippit,0 jobs on 29 Nov
+
+# ---- Added 29 Nov from company research (round 2) ----
+Weel,Fintech / SaaS,https://letsweel.com/careers,teamtailor,weel-1739407808.teamtailor.com,
+Constantinople,Fintech / SaaS,https://www.cxnpl.com/about-us/careers,lever,cxnpl,
+Nearmap,Geospatial / SaaS,https://www.nearmap.com/au/careers,smartrecruiters,Nearmap,
+Riot Games,Gaming,https://www.riotgames.com/en/work-with-us/jobs,greenhouse,riotgames,Global board (~200 jobs); Sydney studio
+Nine,Media / Streaming,https://ninecareers.com.au/jobs/search,sitemap,ninecareers.com.au,Stan / 9Now / publishing
+Envato,Creative tech / Marketplace,https://jobs.lever.co/envato-2,lever,envato-2,
+Go1,Edtech / SaaS,https://job-boards.greenhouse.io/go1au,greenhouse,go1au,
+Colonial First State,Fintech / Superannuation,https://www.cfs.com.au/about-us/cfs-careers,oracle,fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+Betashares,Fintech / Investing,https://www.betashares.com.au/careers/,ehjobs,cg7x81q355,Employment Hero jobs board (no widget)
+Fitness Passport,Health tech / Marketplace,https://www.fitnesspassport.com.au/careers/,ehjobs,fitness-passport,Employment Hero jobs board (no widget)
+
+# ---- Not tracked yet ----
+
+# Harder job systems
+
+# Job system not known yet
+Slyp,Fintech / Retail tech,https://www.slyp.com.au/careers,,,HiBob (slyp.careers.hibob.com): its job data needs a browser session (401 otherwise)
+Moroku,Fintech / SaaS,https://moroku.com/careers/,,,No job system: roles are plain pages on its own site
+GroupTogether,Consumer product,https://www.linkedin.com/company/grouptogether/jobs/,,,No careers page or job board found; links to its LinkedIn jobs (from its own website)
+Breville,Consumer products,https://brevillegroup.com/careers/,,,Cornerstone (brevillesage.csod.com): its job search needs a session token from the page
+Google (Sydney),Big tech,https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia,google,Sydney,Includes DeepMind and YouTube roles
+Silicon Quantum Computing,Deep tech / Quantum,https://sqc.com/careers,careerspage,sqc.com/careers,Roles listed on its own Webflow careers page
+Workyard,Construction SaaS,https://www.workyard.com/careers,manatal,workyard,Main job list is on Manatal (workyard.careers-page.com); its Ashby board (workyard) had one older non-design role
+TikTok,Consumer / big tech,https://lifeattiktok.com/,,,
+Red Energy,Energy,https://www.redenergy.com.au/about-us/careers,,,
+Slalom,Consultancy,https://www.slalom.com/us/en/careers,,,
+NSW Government,Government,https://iworkfor.nsw.gov.au/,,,
+APS Jobs,Federal government,https://www.apsjobs.gov.au/s/,,,
+Ecommerce Equation,Ecommerce coaching,https://www.ecommerceequation.com.au/,,,No careers page or job board found (checked 30 Nov 2026)
