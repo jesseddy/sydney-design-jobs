@@ -606,24 +606,24 @@
   },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": null,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": null,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": 66,
     "design_jobs": 0,
     "sydney_jobs_min": true
@@ -646,24 +646,24 @@
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
     "name": "Iress",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": 4,
     "sydney_jobs_min": true,
     "design_jobs": 2
   },
   "workday:mecca.wd3.myworkdayjobs.com/careers": {
     "name": "MECCA",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": 18,
     "design_jobs": 0,
     "sydney_jobs_min": true
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": 1,
     "sydney_jobs_min": true,
     "design_jobs": 0
