@@ -18,9 +18,9 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 NEW_DAYS = 14
-# The site's public address, for links inside the feeds. Set it once the site is published,
-# here or with the SITE_URL environment variable (e.g. in the GitHub Actions workflow).
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
+# The site's public address, for links inside the feeds. The SITE_URL environment variable
+# (a repo variable in GitHub Actions) overrides it, e.g. after moving to your own domain.
+SITE_URL = (os.environ.get("SITE_URL") or "https://jesseddy.github.io/sydney-design-jobs").rstrip("/")
 
 
 def _when(iso: str) -> datetime:

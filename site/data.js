@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-11-30T20:02:04Z",
+  "checked_at": "2026-11-30T20:17:05Z",
   "companies": [
     {
       "name": "ABC",

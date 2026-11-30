@@ -31,12 +31,14 @@
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <!-- Link previews (LinkedIn, Slack, iMessage, X). The image is images/og.png (1200x630).
-       Once the site has its address, make og:image an absolute URL and add og:url. -->
+       Links here are absolute, as LinkedIn needs: update them if the site's address changes. -->
+  <meta property="og:url" content="https://jesseddy.github.io/sydney-design-jobs/">
+  <link rel="canonical" href="https://jesseddy.github.io/sydney-design-jobs/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sydney Product Design Jobs">
   <meta property="og:title" content="Sydney Product Design Jobs">
   <meta property="og:description" content="New UX and product design roles in Sydney, straight from company careers pages. Checked every hour.">
-  <meta property="og:image" content="images/og.png">
+  <meta property="og:image" content="https://jesseddy.github.io/sydney-design-jobs/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The purple mark beside “Sydney product design jobs”: new UX and product design roles in Sydney, straight from company careers pages.">
@@ -1744,7 +1746,7 @@
     // The site's public address, for the "Get updates" prompt and feed link. Set it when the site
     // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
     // sheet shows a placeholder, never this computer's file path or localhost.
-    const PUBLIC_URL = "";
+    const PUBLIC_URL = "https://jesseddy.github.io/sydney-design-jobs/";
 
     // "Get updates": the prompt and feed link, with Copy buttons that say "Copied" for a moment.
     function setupUpdates() {
