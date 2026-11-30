@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-11-30T20:28:44Z",
+  "checked_at": "2026-11-30T21:55:38Z",
   "companies": [
     {
       "name": "ABC",
@@ -82,6 +82,18 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Archistar",
+      "type": "Proptech / SaaS",
+      "careers_url": "https://www.archistar.ai/careers/",
+      "tracked": true,
+      "sydney_jobs": 3,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null
     },
@@ -249,6 +261,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Cover Genius",
+      "type": "Insurtech",
+      "careers_url": "https://careers.kula.ai/covergenius",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "Culture Amp",
       "type": "Product / SaaS",
       "careers_url": "https://www.cultureamp.com/careers",
@@ -357,6 +381,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Finder",
+      "type": "Comparison site",
+      "careers_url": "https://www.finder.com.au/careers",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "Fitness Passport",
       "type": "Health tech / Marketplace",
       "careers_url": "https://www.fitnesspassport.com.au/careers/",
@@ -453,11 +489,35 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Hireup",
+      "type": "Health / Disability support",
+      "careers_url": "https://hireup.com.au/careers/",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Humanitix",
+      "type": "Ticketing / Nonprofit",
+      "careers_url": "https://humanitix.com/au/careers",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "IAG",
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "sydney_jobs": 15,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -513,6 +573,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Koala",
+      "type": "Consumer / Furniture",
+      "careers_url": "https://careers.koala.com/",
+      "tracked": true,
+      "sydney_jobs": 5,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "LEAP Legal Software",
       "type": "Legal tech",
       "careers_url": "https://careers.leaplegalsoftware.com/",
@@ -521,6 +593,18 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Lendi",
+      "type": "Fintech / Proptech",
+      "careers_url": "https://lendi.hire.trakstar.com/",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
       "search_only": false,
       "caution": null
     },
@@ -549,11 +633,35 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Lorikeet",
+      "type": "AI / Customer support",
+      "careers_url": "https://www.lorikeetcx.ai/careers",
+      "tracked": true,
+      "sydney_jobs": 5,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "Luxury Escapes",
       "type": "Travel tech",
       "careers_url": "https://luxuryescapes.com/au/en-US/careers",
       "tracked": true,
       "sydney_jobs": 3,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Lyka",
+      "type": "Consumer / Pet food",
+      "careers_url": "https://lyka.com.au/careers",
+      "tracked": true,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -585,6 +693,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Marqo",
+      "type": "AI",
+      "careers_url": "https://www.marqo.ai/",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "MECCA",
       "type": "Retail / consumer",
       "careers_url": "https://www.mecca.com/en-au/careers/",
@@ -601,7 +721,7 @@ window.JOBS_DATA = {
       "type": "Infrastructure SaaS",
       "careers_url": "https://www.megaport.com/careers/",
       "tracked": true,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -729,6 +849,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Pet Circle",
+      "type": "Ecommerce / Pet",
+      "careers_url": "https://www.petcircle.com.au/careers",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "PEXA",
       "type": "Proptech",
       "careers_url": "https://www.pexa-group.com/careers/",
@@ -765,6 +897,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Prospa",
+      "type": "Fintech",
+      "careers_url": "https://www.prospa.com/about-us/careers",
+      "tracked": true,
+      "sydney_jobs": 7,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "Q-CTRL",
       "type": "Deep tech / SaaS",
       "careers_url": "https://q-ctrl.com/careers",
@@ -789,6 +933,18 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Quantium",
+      "type": "Data & AI",
+      "careers_url": "https://quantium.com/careers/",
+      "tracked": true,
+      "sydney_jobs": 22,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "REA Group",
       "type": "Proptech / Marketplace",
       "careers_url": "https://www.rea-group.com/careers/jobs/",
@@ -809,6 +965,18 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Relevance AI",
+      "type": "AI / SaaS",
+      "careers_url": "https://relevanceai.com/careers",
+      "tracked": true,
+      "sydney_jobs": 1,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null
     },
@@ -893,6 +1061,18 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Sendle",
+      "type": "Logistics",
+      "careers_url": "https://www.sendle.com/careers",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
       "search_only": false,
       "caution": null
     },
@@ -1029,6 +1209,30 @@ window.JOBS_DATA = {
       "caution": null
     },
     {
+      "name": "Telstra",
+      "type": "Telco",
+      "careers_url": "https://www.telstra.com.au/careers",
+      "tracked": true,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": true,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "Temple & Webster",
+      "type": "Ecommerce / Furniture",
+      "careers_url": "https://www.templeandwebster.com.au/careers",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null
+    },
+    {
       "name": "THE ICONIC",
       "type": "E-commerce",
       "careers_url": "https://job-boards.greenhouse.io/theiconic",
@@ -1093,10 +1297,22 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "sydney_jobs": 125,
+      "sydney_jobs": 124,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
+      "search_only": false,
+      "caution": null
+    },
+    {
+      "name": "WiseTech Global",
+      "type": "Logistics software",
+      "careers_url": "https://www.wisetechglobal.com/careers/join-us/",
+      "tracked": false,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
       "search_only": false,
       "caution": null
     },

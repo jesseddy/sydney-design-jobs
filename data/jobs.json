@@ -343,6 +343,34 @@
     "manatal:workyard": {
       "name": "Workyard",
       "first_checked": "2026-11-30T05:08:36Z"
+    },
+    "greenhouse:prospa": {
+      "name": "Prospa",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "greenhouse:quantium": {
+      "name": "Quantium",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "ashby:relevanceai": {
+      "name": "Relevance AI",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "ashby:Lorikeet": {
+      "name": "Lorikeet",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "workable:archistar": {
+      "name": "Archistar",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "workable:lyka": {
+      "name": "Lyka",
+      "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "teamtailor:koala-1743644840.teamtailor.com": {
+      "name": "Koala",
+      "first_checked": "2026-11-30T21:55:38Z"
     }
   },
   "jobs": [
