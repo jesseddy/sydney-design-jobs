@@ -115,12 +115,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Eucalyptus,ok,26,,1
 2026-12-01,Fitness Passport,ok,2,,0
 2026-12-01,Go1,ok,1,,0
-2026-12-01,Google (Sydney),ok,30,,0
+2026-12-01,Google (Sydney),ok,32,,0
 2026-12-01,Harrison.ai,ok,2,,0
 2026-12-01,HCF,failed,,,
 2026-12-01,Heidi Health,ok,2,,0
 2026-12-01,hipages,ok,4,,0
-2026-12-01,IAG,ok,12,,0
+2026-12-01,IAG,ok,14,,1
 2026-12-01,Immutable,ok,2,,0
 2026-12-01,Iress,failed,,,
 2026-12-01,Judo Bank,ok,5,,0
@@ -133,7 +133,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Luxury Escapes,ok,3,,0
 2026-12-01,Lyka,ok,8,,0
 2026-12-01,Mable,ok,16,,1
-2026-12-01,Macquarie,ok,23,,6
+2026-12-01,Macquarie,ok,22,,6
 2026-12-01,MECCA,failed,,,
 2026-12-01,Megaport,ok,4,,0
 2026-12-01,MONEYME,ok,3,,0
@@ -142,7 +142,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Neara,ok,13,,0
 2026-12-01,Nearmap,ok,10,,0
 2026-12-01,Nine,ok,15,,0
-2026-12-01,Nuix,ok,13,,0
+2026-12-01,Nuix,ok,11,,0
 2026-12-01,Optus & amaysim (Singtel),ok,30,,0
 2026-12-01,PEXA,ok,0,,0
 2026-12-01,Procreate,ok,6,,1
@@ -168,16 +168,16 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Sonder,ok,10,,0
 2026-12-01,Stake,ok,3,,0
 2026-12-01,Stripe,ok,16,,0
-2026-12-01,Suncorp,ok,25,,0
+2026-12-01,Suncorp,ok,24,,0
 2026-12-01,Telstra,failed,,,
 2026-12-01,THE ICONIC,ok,10,,0
 2026-12-01,Thoughtworks,ok,0,,0
 2026-12-01,Tyro,ok,6,,0
 2026-12-01,Weel,ok,5,,1
-2026-12-01,Westpac,ok,115,,1
+2026-12-01,Westpac,ok,111,,1
 2026-12-01,Woolworths Group,ok,14,,0
 2026-12-01,Workyard,ok,2,,1
-2026-12-01,Xero,ok,33,,0
+2026-12-01,Xero,ok,32,,0
 2026-12-01,Zendesk,failed,,,
 2026-12-01,Zip Co,ok,9,,0
 2026-12-01,Zurich,ok,18,,1

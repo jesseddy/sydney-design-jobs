@@ -383,6 +383,19 @@
   },
   "jobs": [
     {
+      "id": "phenom:careers.iag.com.au/global/en:51133",
+      "company": "IAG",
+      "title": "Senior Designer, Experience Design",
+      "location": "Adelaide, South Australia; Brisbane, Queensland; Melbourne, Victoria; Perth, Western Australia; Sydney, New South Wales",
+      "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
+      "posted_at": "2026-11-13T06:06:56.498+0000",
+      "updated_at": null,
+      "first_seen": "2026-12-01T09:57:24Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "phenom"
+    },
+    {
       "id": "lever:myob-2:d086a290-8cec-45d3-8c23-2b037eace025",
       "company": "MYOB",
       "title": "Senior Product Designer, Design Systems",
