@@ -2,7 +2,9 @@ name: Check job feeds
 
 on:
   schedule:
-    # Every hour at :17. GitHub delays runs at :00 the most, and can still run late.
+    # Every hour at :17 (UTC; the minute is all that matters). GitHub delays runs at :00 the
+    # most and can still run late or skip one. Edited 1 Dec 2026 to make GitHub register the
+    # schedule again: it hadn't started a single scheduled run since the repo went public.
     - cron: "17 * * * *"
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
 
