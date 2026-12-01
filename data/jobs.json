@@ -383,6 +383,19 @@
   },
   "jobs": [
     {
+      "id": "gem:linktree:am9icG9zdDrceYUBmzzBL71IJQdc6Dw4",
+      "company": "Linktree",
+      "title": "UX/UI Designer (Web), 6-Month Contract",
+      "location": "Australia - Remote; Australia | Remote.; Melbourne, VIC; Sydney, NSW; Australia; Remote, Australia",
+      "url": "https://jobs.gem.com/linktree/am9icG9zdDrceYUBmzzBL71IJQdc6Dw4",
+      "posted_at": "2026-12-01T19:01:56.428Z",
+      "updated_at": null,
+      "first_seen": "2026-12-01T19:48:43Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "gem"
+    },
+    {
       "id": "phenom:careers.iag.com.au/global/en:51133",
       "company": "IAG",
       "title": "Senior Designer, Experience Design",
@@ -689,7 +702,7 @@
       "url": "https://jobs.employmenthero.com/jobs/6e9e3ae1-c742-413f-ae69-5f1e206bdcbc",
       "posted_at": "2026-10-23T07:14:02Z",
       "first_seen": "2026-11-28T06:43:43Z",
-      "closed_at": null,
+      "closed_at": "2026-12-01T19:48:43Z",
       "seeded": true,
       "system": "employmenthero",
       "updated_at": null
