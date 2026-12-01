@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -168,6 +169,17 @@ def main() -> int:
     paused = [c for c in companies if (pause_until(c) or "") > today]
     for c in paused:
         print(f"pause {c.name:<28} until {pause_until(c)}")
+    # SKIP_SYSTEMS (e.g. "workday", set in the GitHub workflow): job systems this machine doesn't
+    # check, treated like paused companies: saved roles kept, nothing closed, not counted as
+    # failing. Workday's bot protection challenges GitHub's servers, so a Mac checks it instead
+    # (python3 -m tracker --workday). Ignored when --workday asks for those companies directly.
+    skip_systems = {x.strip() for x in os.environ.get("SKIP_SYSTEMS", "").lower().split(",") if x.strip()}
+    if args.workday:
+        skip_systems.discard("workday")
+    skipped = [c for c in companies if c.system in skip_systems and c not in paused]
+    if skipped:
+        print(f"skip  {len(skipped)} {', '.join(sorted(skip_systems))} companies (checked from a Mac instead)")
+    paused += skipped
     companies = [c for c in companies if c not in paused]
     if args.only:
         q = args.only.lower()

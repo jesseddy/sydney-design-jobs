@@ -22,6 +22,10 @@ env:
   # The site's public address, used for links in site/feed.xml and site/new.json.
   # Set it under Settings > Secrets and variables > Actions > Variables (name: SITE_URL).
   SITE_URL: ${{ vars.SITE_URL }}
+  # Job systems GitHub doesn't check. Workday's bot protection challenges requests from GitHub's
+  # servers (tested 2 Dec 2026), so those companies are checked from a Mac with
+  # "python3 -m tracker --workday". Their saved roles stay on the site meanwhile.
+  SKIP_SYSTEMS: workday
 
 jobs:
   track:
