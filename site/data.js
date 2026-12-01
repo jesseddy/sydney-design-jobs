@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-01T19:48:43Z",
+  "checked_at": "2026-12-01T22:11:19Z",
   "companies": [
     {
       "name": "ABC",
@@ -157,7 +157,7 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://block.xyz/careers/jobs",
       "tracked": true,
-      "sydney_jobs": 16,
+      "sydney_jobs": 17,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -517,7 +517,7 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
@@ -1117,7 +1117,7 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.siteminder.com/careers/",
       "tracked": true,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -1201,7 +1201,7 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "sydney_jobs": 23,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
