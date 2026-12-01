@@ -2,10 +2,11 @@ name: Check job feeds
 
 on:
   schedule:
-    # Every hour at :17 (UTC; the minute is all that matters). GitHub delays runs at :00 the
-    # most and can still run late or skip one. Edited 1 Dec 2026 to make GitHub register the
-    # schedule again: it hadn't started a single scheduled run since the repo went public.
-    - cron: "17 * * * *"
+    # Twice an hour, at :17 and :47 (UTC; the minutes are all that matter). GitHub's schedule is
+    # best effort: it delays runs at busy times (the top of the hour most) and drops some. On
+    # 1 Dec 2026 it started only 1 of about 14 hourly runs, so it's asked twice as often to get
+    # closer to one run an hour. If runs are still sparse, see cloudflare/hourly-trigger.js.
+    - cron: "17,47 * * * *"
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
 
 permissions:
