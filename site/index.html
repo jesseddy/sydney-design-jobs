@@ -624,8 +624,10 @@
     /* The title again at the foot of the page, large and faint. fitFrameTitle() sizes it to the
        frame's width. */
     .footer-title { font-weight: var(--page-title-weight); color: color-mix(in srgb, var(--pico-h1-color) 12%, transparent); }
+    html.style-frame .page-footer { container-type: inline-size; }
     html.style-frame .footer-title {
-      font-size: 6rem; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap; margin: 0;
+      font-size: 8.975cqi;  /* the frame's width, as for the title above */
+      line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap; margin: 0;
     }
 
     /* Small screens: put the date and tag under the title instead of beside it. */
@@ -947,9 +949,12 @@
 
     /* Hero: a big, tightly set title. */
     html.style-frame .site-nav + .page-header { padding: 3rem var(--gutter) 2rem; }
-    /* The title fills the frame's full width: fitFrameTitle() sets its size to fit exactly. */
+    /* The title fills the frame's full width. CSS sizes it from the frame's width from the start
+       (8.28% of it, measured with Inter), so it doesn't jump when fitFrameTitle() fine-tunes the
+       exact size after the font loads. A jump there was the page's main layout shift (CLS). */
+    html.style-frame .page-header { container-type: inline-size; }
     html.style-frame .page-header h1 {
-      font-size: 6rem; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
+      font-size: 8.276cqi; line-height: 0.95; letter-spacing: -0.045em; white-space: nowrap;
       margin-bottom: 1.25rem;
     }
 
