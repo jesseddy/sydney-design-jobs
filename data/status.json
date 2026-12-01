@@ -59,7 +59,7 @@
     "name": "Heidi Health",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 0,
+    "sydney_jobs": 1,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -75,7 +75,7 @@
     "name": "SafetyCulture (Mitti)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -83,7 +83,7 @@
     "name": "Neara",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -107,8 +107,8 @@
     "name": "SiteMinder",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
-    "design_jobs": 1,
+    "sydney_jobs": 3,
+    "design_jobs": 0,
     "sydney_jobs_min": false
   },
   "ashby:skip-loans": {
@@ -131,7 +131,7 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 36,
+    "sydney_jobs": 35,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -203,9 +203,9 @@
     "name": "Fitness Passport",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 0
   },
   "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
     "name": "Employment Hero",
@@ -291,7 +291,7 @@
     "name": "Quantium",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 22,
+    "sydney_jobs": 23,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -299,7 +299,7 @@
     "name": "Riot Games",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -331,7 +331,7 @@
     "name": "Zip Co",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 11,
+    "sydney_jobs": 10,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -339,7 +339,7 @@
     "name": "Blinq",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 7,
     "design_jobs": 1,
     "sydney_jobs_min": false
   },
@@ -371,7 +371,7 @@
     "name": "Deputy",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 1,
+    "sydney_jobs": 0,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -467,7 +467,7 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 21,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -491,7 +491,7 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -555,7 +555,7 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -563,7 +563,7 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 28,
+    "sydney_jobs": 29,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -633,8 +633,8 @@
   },
   "workable:leap-legal-software": {
     "name": "LEAP Legal Software",
-    "consecutive_failures": 5,
-    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 4,
     "design_jobs": 1,
     "sydney_jobs_min": false
@@ -649,20 +649,23 @@
   },
   "workable:propeller": {
     "name": "Propeller Aero",
-    "consecutive_failures": 5,
-    "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 10,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
   },
   "workable:rokt": {
     "name": "Rokt",
-    "consecutive_failures": 5,
-    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 1,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": null,
     "design_jobs": 0,
@@ -670,7 +673,7 @@
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": null,
     "sydney_jobs_min": false,
@@ -678,7 +681,7 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
     "sydney_jobs": 66,
     "design_jobs": 0,
@@ -686,7 +689,7 @@
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
     "name": "Domain (CoStar)",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 14,
     "sydney_jobs_min": false,
@@ -694,7 +697,7 @@
   },
   "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {
     "name": "HCF",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 11,
     "sydney_jobs_min": true,
@@ -702,7 +705,7 @@
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
     "name": "Iress",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 4,
     "sydney_jobs_min": true,
@@ -710,7 +713,7 @@
   },
   "workday:mecca.wd3.myworkdayjobs.com/careers": {
     "name": "MECCA",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 18,
     "design_jobs": 0,
@@ -718,7 +721,7 @@
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 1,
     "sydney_jobs_min": true,
@@ -726,7 +729,7 @@
   },
   "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
     "name": "ResMed",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 26,
     "sydney_jobs_min": true,
@@ -734,7 +737,7 @@
   },
   "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
     "name": "Salesforce",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 18,
     "design_jobs": 0,
@@ -742,12 +745,12 @@
   },
   "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
     "name": "Telstra",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run"
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
     "name": "Zendesk",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
     "sydney_jobs": 2,
     "design_jobs": 0,

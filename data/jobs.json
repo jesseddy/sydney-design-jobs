@@ -371,9 +371,26 @@
     "teamtailor:koala-1743644840.teamtailor.com": {
       "name": "Koala",
       "first_checked": "2026-11-30T21:55:38Z"
+    },
+    "workable:propeller": {
+      "name": "Propeller Aero",
+      "first_checked": "2026-12-01T02:06:20Z"
     }
   },
   "jobs": [
+    {
+      "id": "workable:propeller:213D9F7F8C",
+      "company": "Propeller Aero",
+      "title": "Product Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/213D9F7F8C",
+      "posted_at": "2026-09-30",
+      "updated_at": null,
+      "first_seen": "2026-12-01T02:06:20Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "workable"
+    },
     {
       "id": "gem:linktree:am9icG9zdDo11t85byNkvpDWz6HNiucB",
       "company": "Linktree",
@@ -447,7 +464,7 @@
       "url": "https://jobs.employmenthero.com/jobs/bd94b892-8e3f-4a7c-824e-ed1a47bb1322",
       "posted_at": "2026-10-22",
       "first_seen": "2026-11-28T22:02:22Z",
-      "closed_at": null,
+      "closed_at": "2026-12-01T02:06:20Z",
       "seeded": true,
       "system": "ehjobs",
       "updated_at": null
@@ -759,7 +776,8 @@
       "first_seen": "2026-11-28T05:31:44Z",
       "closed_at": null,
       "seeded": true,
-      "system": "workable"
+      "system": "workable",
+      "updated_at": null
     },
     {
       "id": "oracle:ebuu.fa.ap1.oraclecloud.com/CX:74070",
@@ -872,7 +890,7 @@
       "url": "https://jobs.ashbyhq.com/SiteMinder/e97edf32-9db8-4792-9aa3-201a551f6f87",
       "posted_at": "2026-11-11T14:23:06.481+00:00",
       "first_seen": "2026-11-27T23:09:39Z",
-      "closed_at": null,
+      "closed_at": "2026-12-01T02:06:20Z",
       "seeded": true,
       "system": "ashby",
       "updated_at": null
@@ -894,7 +912,7 @@
       "id": "ashby:airwallex:5c2b3a16-52d3-4c3e-b3b1-c6deab07911f",
       "company": "Airwallex",
       "title": "Staff Product Designer, Design Systems",
-      "location": "AU - Melbourne; SG - Singapore; AU - Sydney",
+      "location": "AU - Sydney; AU - Melbourne",
       "url": "https://jobs.ashbyhq.com/airwallex/5c2b3a16-52d3-4c3e-b3b1-c6deab07911f",
       "posted_at": "2026-10-08T04:01:58.847+00:00",
       "first_seen": "2026-11-27T23:09:39Z",
