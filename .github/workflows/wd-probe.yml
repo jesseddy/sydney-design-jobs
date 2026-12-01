@@ -7,7 +7,8 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
       - run: bash .github/wd-probe.sh
+      - run: python3 .github/wd-probe.py
