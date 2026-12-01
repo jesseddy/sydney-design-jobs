@@ -3,6 +3,8 @@
     python3 -m tracker              # normal run, writes data/
     python3 -m tracker --dry-run    # print what it would record, write nothing
     python3 -m tracker --only canva # check one company (matches name or slug)
+    python3 -m tracker --workday    # check only the Workday companies (run from a Mac: Workday's
+                                    # bot protection challenges requests from GitHub's servers)
     python3 -m tracker --debug      # also list design titles dropped for location
 
 Each full run also saves today's trend numbers to data/daily.csv and data/daily_companies.csv
@@ -143,6 +145,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only")
+    ap.add_argument("--workday", action="store_true", help="check only the companies on Workday")
     ap.add_argument("--debug", action="store_true")
     ap.add_argument("--site-only", action="store_true", help="rebuild site/data.js without checking feeds")
     args = ap.parse_args()
@@ -169,6 +172,8 @@ def main() -> int:
     if args.only:
         q = args.only.lower()
         companies = [c for c in companies if q in c.name.lower() or q in c.slug.lower()]
+    if args.workday:
+        companies = [c for c in companies if c.system == "workday"]
 
     db = load_json(JOBS_JSON, {"companies": {}, "jobs": []})
     status = load_json(STATUS_JSON, {})
@@ -256,7 +261,7 @@ def main() -> int:
 
     paused_keys = {c.key for c in paused}
     # Daily trends: overwrite today's rows. Skipped for --only runs, which check one company.
-    if not args.dry_run and not args.only:
+    if not args.dry_run and not args.only and not args.workday:
         snapshot.record(all_companies, db, status, paused_keys, seen_at)
 
     # Paused companies keep their old failure count, so leave them out (they aren't being checked).
