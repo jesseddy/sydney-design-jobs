@@ -11,4 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash .github/wd-probe.sh
-      - run: python3 .github/wd-probe.py
+      - run: PYTHONPATH=. python3 .github/wd-probe.py
