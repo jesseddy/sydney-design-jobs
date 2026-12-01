@@ -383,6 +383,19 @@
   },
   "jobs": [
     {
+      "id": "lever:myob-2:d086a290-8cec-45d3-8c23-2b037eace025",
+      "company": "MYOB",
+      "title": "Senior Product Designer, Design Systems",
+      "location": "Melbourne, Australia; Sydney, Australia",
+      "url": "https://jobs.lever.co/myob-2/d086a290-8cec-45d3-8c23-2b037eace025",
+      "posted_at": "2026-12-01T03:49:35+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-01T06:09:28Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "lever"
+    },
+    {
       "id": "workable:propeller:213D9F7F8C",
       "company": "Propeller Aero",
       "title": "Product Designer",
@@ -650,7 +663,7 @@
       "url": "https://endeavourgroupcareers.com.au/job/senior-ux-designer-design-technologist-in-sydney-nsw-2000-jid-14115",
       "posted_at": "2026-10-21T08:36:18+00:00",
       "first_seen": "2026-11-28T06:43:43Z",
-      "closed_at": null,
+      "closed_at": "2026-12-01T06:09:28Z",
       "seeded": true,
       "system": "attrax",
       "updated_at": null
@@ -884,7 +897,7 @@
       "closed_at": null,
       "seeded": true,
       "system": "atlassian",
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "ashby:siteminder:e97edf32-9db8-4792-9aa3-201a551f6f87",

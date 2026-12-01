@@ -1,8 +1,18 @@
 {
   "about": "New UX and product design roles in Sydney, from company careers pages. Lists roles first seen in the last 14 days that are still open, newest first. To report only what's new since your last check, compare each role's id or first_seen.",
   "site": "https://jesseddy.github.io/sydney-design-jobs",
-  "checked_at": "2026-12-01T02:13:14Z",
+  "checked_at": "2026-12-01T06:09:28Z",
   "days": 14,
-  "count": 0,
-  "roles": []
+  "count": 1,
+  "roles": [
+    {
+      "id": "lever:myob-2:d086a290-8cec-45d3-8c23-2b037eace025",
+      "title": "Senior Product Designer, Design Systems",
+      "company": "MYOB",
+      "location": "Melbourne, Australia; Sydney, Australia",
+      "url": "https://jobs.lever.co/myob-2/d086a290-8cec-45d3-8c23-2b037eace025",
+      "posted_at": "2026-12-01T03:49:35+00:00",
+      "first_seen": "2026-12-01T06:09:28Z"
+    }
+  ]
 }

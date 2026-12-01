@@ -87,11 +87,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-11-30,Zip Co,ok,11,,0
 2026-11-30,Zurich,ok,20,,1
 2026-12-01,ABC,ok,13,,0
-2026-12-01,Accenture (AU),ok,,,0
-2026-12-01,AIA Australia,ok,,,0
+2026-12-01,Accenture (AU),failed,,,
+2026-12-01,AIA Australia,failed,,,
 2026-12-01,Airtasker,ok,4,,0
 2026-12-01,Airwallex,ok,31,,2
-2026-12-01,ANZ,ok,15,,0
+2026-12-01,ANZ,ok,16,,0
 2026-12-01,Archistar,ok,3,,0
 2026-12-01,Atlassian,ok,10,yes,2
 2026-12-01,Betashares,ok,9,,0
@@ -102,30 +102,30 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Canva,ok,8,,0
 2026-12-01,Checkbox,ok,2,,0
 2026-12-01,Coates Group,ok,6,,0
-2026-12-01,Colonial First State,ok,6,,0
-2026-12-01,Commonwealth Bank,ok,69,yes,0
+2026-12-01,Colonial First State,ok,5,,0
+2026-12-01,Commonwealth Bank,failed,,,
 2026-12-01,Constantinople,ok,9,,0
 2026-12-01,Culture Amp,ok,2,,0
 2026-12-01,Deputy,ok,0,,0
-2026-12-01,Domain (CoStar),ok,13,,0
+2026-12-01,Domain (CoStar),failed,,,
 2026-12-01,Dovetail,ok,2,,0
 2026-12-01,Employment Hero,ok,28,,1
-2026-12-01,Endeavour Group,ok,125,,1
+2026-12-01,Endeavour Group,ok,120,,0
 2026-12-01,Envato,ok,6,,2
 2026-12-01,Eucalyptus,ok,26,,1
 2026-12-01,Fitness Passport,ok,2,,0
 2026-12-01,Go1,ok,1,,0
 2026-12-01,Google (Sydney),ok,30,,0
 2026-12-01,Harrison.ai,ok,2,,0
-2026-12-01,HCF,ok,11,yes,1
-2026-12-01,Heidi Health,ok,1,,0
+2026-12-01,HCF,failed,,,
+2026-12-01,Heidi Health,ok,2,,0
 2026-12-01,hipages,ok,4,,0
 2026-12-01,IAG,ok,12,,0
 2026-12-01,Immutable,ok,2,,0
-2026-12-01,Iress,ok,4,yes,2
+2026-12-01,Iress,failed,,,
 2026-12-01,Judo Bank,ok,5,,0
 2026-12-01,Karbon,ok,1,,0
-2026-12-01,Koala,ok,5,,0
+2026-12-01,Koala,ok,4,,0
 2026-12-01,LEAP Legal Software,ok,4,,1
 2026-12-01,Lightspeed,ok,1,,0
 2026-12-01,Linktree,ok,8,,1
@@ -133,32 +133,32 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Luxury Escapes,ok,3,,0
 2026-12-01,Lyka,ok,8,,0
 2026-12-01,Mable,ok,16,,1
-2026-12-01,Macquarie,ok,24,,6
-2026-12-01,MECCA,ok,18,yes,0
+2026-12-01,Macquarie,ok,23,,6
+2026-12-01,MECCA,failed,,,
 2026-12-01,Megaport,ok,4,,0
 2026-12-01,MONEYME,ok,3,,0
-2026-12-01,MYOB,ok,15,,2
-2026-12-01,NAB,ok,19,,0
+2026-12-01,MYOB,ok,17,,3
+2026-12-01,NAB,ok,20,,0
 2026-12-01,Neara,ok,13,,0
 2026-12-01,Nearmap,ok,10,,0
 2026-12-01,Nine,ok,15,,0
 2026-12-01,Nuix,ok,13,,0
-2026-12-01,Optus & amaysim (Singtel),ok,29,,0
+2026-12-01,Optus & amaysim (Singtel),ok,30,,0
 2026-12-01,PEXA,ok,0,,0
 2026-12-01,Procreate,ok,6,,1
 2026-12-01,Propeller Aero,ok,10,,1
 2026-12-01,Prospa,ok,7,,0
-2026-12-01,Q-CTRL,ok,14,,0
-2026-12-01,Qantas,ok,24,,1
+2026-12-01,Q-CTRL,ok,12,,0
+2026-12-01,Qantas,ok,25,,1
 2026-12-01,Quantium,ok,23,,0
-2026-12-01,REA Group,ok,1,yes,0
+2026-12-01,REA Group,failed,,,
 2026-12-01,Relevance AI,ok,1,,0
-2026-12-01,ResMed,ok,25,yes,0
+2026-12-01,ResMed,failed,,,
 2026-12-01,Riot Games,ok,13,,1
 2026-12-01,Rokt,ok,1,,0
-2026-12-01,SafetyCulture (Mitti),ok,9,,0
+2026-12-01,SafetyCulture (Mitti),ok,8,,0
 2026-12-01,Safewill,ok,13,,1
-2026-12-01,Salesforce,ok,18,yes,0
+2026-12-01,Salesforce,failed,,,
 2026-12-01,SEEK,ok,1,,0
 2026-12-01,Shippit,ok,0,,0
 2026-12-01,Silicon Quantum Computing,ok,8,,0
@@ -167,17 +167,17 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-01,Skip Loans,ok,4,,0
 2026-12-01,Sonder,ok,10,,0
 2026-12-01,Stake,ok,3,,0
-2026-12-01,Stripe,ok,17,,0
-2026-12-01,Suncorp,ok,21,,0
-2026-12-01,Telstra,ok,6,yes,0
-2026-12-01,THE ICONIC,ok,9,,0
+2026-12-01,Stripe,ok,16,,0
+2026-12-01,Suncorp,ok,25,,0
+2026-12-01,Telstra,failed,,,
+2026-12-01,THE ICONIC,ok,10,,0
 2026-12-01,Thoughtworks,ok,0,,0
 2026-12-01,Tyro,ok,6,,0
 2026-12-01,Weel,ok,5,,1
-2026-12-01,Westpac,ok,124,,1
+2026-12-01,Westpac,ok,115,,1
 2026-12-01,Woolworths Group,ok,14,,0
 2026-12-01,Workyard,ok,2,,1
-2026-12-01,Xero,ok,35,,0
-2026-12-01,Zendesk,ok,2,yes,0
-2026-12-01,Zip Co,ok,10,,0
+2026-12-01,Xero,ok,33,,0
+2026-12-01,Zendesk,failed,,,
+2026-12-01,Zip Co,ok,9,,0
 2026-12-01,Zurich,ok,18,,1
