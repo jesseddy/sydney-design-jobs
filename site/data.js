@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-01T02:06:20Z",
+  "checked_at": "2026-12-01T02:13:14Z",
   "companies": [
     {
       "name": "ABC",
@@ -241,7 +241,7 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "sydney_jobs": 66,
+      "sydney_jobs": 69,
       "sydney_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
@@ -301,7 +301,7 @@ window.JOBS_DATA = {
       "type": "Proptech / Marketplace",
       "careers_url": "https://costar.wd1.myworkdayjobs.com/CoStarCareers",
       "tracked": true,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -985,7 +985,7 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "sydney_jobs": 26,
+      "sydney_jobs": 25,
       "sydney_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
@@ -1213,10 +1213,10 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.telstra.com.au/careers",
       "tracked": true,
-      "sydney_jobs": null,
-      "sydney_jobs_min": false,
-      "count_unknown": true,
-      "design_jobs": null,
+      "sydney_jobs": 6,
+      "sydney_jobs_min": true,
+      "count_unknown": false,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null
     },

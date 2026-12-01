@@ -375,6 +375,10 @@
     "workable:propeller": {
       "name": "Propeller Aero",
       "first_checked": "2026-12-01T02:06:20Z"
+    },
+    "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
+      "name": "Telstra",
+      "first_checked": "2026-12-01T02:13:14Z"
     }
   },
   "jobs": [
