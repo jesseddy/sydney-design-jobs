@@ -131,7 +131,7 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 30,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -251,7 +251,7 @@
     "name": "Eucalyptus",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 25,
     "design_jobs": 1,
     "sydney_jobs_min": false
   },
@@ -299,7 +299,7 @@
     "name": "Riot Games",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 14,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -451,7 +451,7 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 110,
+    "sydney_jobs": 109,
     "design_jobs": 1,
     "sydney_jobs_min": false
   },
@@ -467,7 +467,7 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 27,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -491,7 +491,7 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 22,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -515,7 +515,7 @@
     "name": "Nearmap",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 6,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -547,7 +547,7 @@
     "name": "SEEK",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 1,
+    "sydney_jobs": 0,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -651,7 +651,7 @@
     "name": "Propeller Aero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
