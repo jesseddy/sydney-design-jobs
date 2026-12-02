@@ -75,7 +75,7 @@
     "name": "SafetyCulture (Mitti)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },

@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-02T16:14:19Z",
+  "checked_at": "2026-12-02T19:27:14Z",
   "companies": [
     {
       "name": "ABC",
@@ -1021,7 +1021,7 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://mitti.com/jobs",
       "tracked": true,
-      "sydney_jobs": 6,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
