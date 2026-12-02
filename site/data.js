@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-02T06:17:55Z",
+  "checked_at": "2026-12-02T07:36:59Z",
   "companies": [
     {
       "name": "ABC",
@@ -102,7 +102,7 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 2,
@@ -373,7 +373,7 @@ window.JOBS_DATA = {
       "type": "Consumer health",
       "careers_url": "https://www.eucalyptus.health/careers",
       "tracked": true,
-      "sydney_jobs": 25,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
@@ -1201,7 +1201,7 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "sydney_jobs": 26,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -1297,7 +1297,7 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "sydney_jobs": 110,
+      "sydney_jobs": 109,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
