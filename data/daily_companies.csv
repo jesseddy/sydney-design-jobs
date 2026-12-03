@@ -283,11 +283,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Airwallex,ok,31,,2
 2026-12-03,ANZ,ok,19,,0
 2026-12-03,Archistar,ok,3,,0
-2026-12-03,Atlassian,ok,11,yes,2
+2026-12-03,Atlassian,ok,8,yes,1
 2026-12-03,Betashares,ok,9,,0
 2026-12-03,BJAK,ok,54,,4
 2026-12-03,Blinq,ok,7,,1
-2026-12-03,Block (Afterpay / Square),ok,17,,0
+2026-12-03,Block (Afterpay / Square),ok,16,,0
 2026-12-03,Brighte,ok,0,,0
 2026-12-03,Canva,ok,8,,0
 2026-12-03,Checkbox,ok,2,,0
@@ -299,8 +299,8 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Deputy,ok,0,,0
 2026-12-03,Domain (CoStar),paused,,,
 2026-12-03,Dovetail,ok,2,,0
-2026-12-03,Employment Hero,ok,24,,0
-2026-12-03,Endeavour Group,ok,114,,0
+2026-12-03,Employment Hero,ok,22,,0
+2026-12-03,Endeavour Group,ok,105,,0
 2026-12-03,Envato,ok,6,,2
 2026-12-03,Eucalyptus,ok,22,,1
 2026-12-03,Fitness Passport,ok,2,,0
@@ -310,7 +310,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,HCF,paused,,,
 2026-12-03,Heidi Health,ok,3,,0
 2026-12-03,hipages,ok,4,,0
-2026-12-03,IAG,ok,13,,1
+2026-12-03,IAG,ok,14,,1
 2026-12-03,Immutable,ok,3,,0
 2026-12-03,Iress,paused,,,
 2026-12-03,Judo Bank,ok,5,,0
@@ -327,9 +327,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,MECCA,paused,,,
 2026-12-03,Megaport,ok,7,,0
 2026-12-03,MONEYME,ok,3,,0
-2026-12-03,MYOB,ok,19,,3
+2026-12-03,MYOB,ok,18,,3
 2026-12-03,NAB,ok,21,,0
-2026-12-03,Neara,ok,13,,0
+2026-12-03,Neara,ok,14,,0
 2026-12-03,Nearmap,ok,4,,0
 2026-12-03,Nine,ok,15,,0
 2026-12-03,Nuix,ok,11,,0
@@ -339,12 +339,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Propeller Aero,ok,9,,1
 2026-12-03,Prospa,ok,8,,0
 2026-12-03,Q-CTRL,ok,12,,0
-2026-12-03,Qantas,ok,23,,1
-2026-12-03,Quantium,ok,19,,0
+2026-12-03,Qantas,ok,24,,1
+2026-12-03,Quantium,ok,20,,0
 2026-12-03,REA Group,paused,,,
 2026-12-03,Relevance AI,ok,1,,0
 2026-12-03,ResMed,paused,,,
-2026-12-03,Riot Games,ok,13,,1
+2026-12-03,Riot Games,ok,12,,1
 2026-12-03,Rokt,ok,1,,0
 2026-12-03,SafetyCulture (Mitti),ok,3,,0
 2026-12-03,Safewill,ok,13,,1
@@ -360,11 +360,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Stripe,ok,17,,0
 2026-12-03,Suncorp,ok,21,,0
 2026-12-03,Telstra,paused,,,
-2026-12-03,THE ICONIC,ok,11,,0
+2026-12-03,THE ICONIC,ok,10,,0
 2026-12-03,Thoughtworks,ok,0,,0
 2026-12-03,Tyro,ok,8,,0
 2026-12-03,Weel,ok,5,,1
-2026-12-03,Westpac,ok,112,,1
+2026-12-03,Westpac,ok,104,,1
 2026-12-03,Woolworths Group,ok,13,,0
 2026-12-03,Workyard,ok,2,,1
 2026-12-03,Xero,ok,29,,0
