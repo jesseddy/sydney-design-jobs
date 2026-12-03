@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-03T18:17:58Z",
+  "checked_at": "2026-12-03T20:41:46Z",
   "companies": [
     {
       "name": "ABC",
@@ -349,7 +349,7 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "sydney_jobs": 105,
+      "sydney_jobs": 104,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -421,7 +421,7 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "sydney_jobs": 34,
+      "sydney_jobs": 33,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
@@ -517,10 +517,10 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "sydney_jobs": 14,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null
     },
@@ -1398,16 +1398,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-01T19:01:56.428Z",
       "updated_at": null,
       "first_seen": "2026-12-01T19:48:43Z",
-      "seeded": false
-    },
-    {
-      "company": "IAG",
-      "title": "Senior Designer, Experience Design",
-      "location": "Adelaide, South Australia; Brisbane, Queensland; Melbourne, Victoria; Perth, Western Australia; Sydney, New South Wales",
-      "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
-      "posted_at": "2026-11-13T06:06:56.498+0000",
-      "updated_at": null,
-      "first_seen": "2026-12-01T09:57:24Z",
       "seeded": false
     },
     {

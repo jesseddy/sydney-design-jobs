@@ -147,7 +147,7 @@
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 105,
+    "sydney_jobs": 104,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -227,7 +227,7 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 34,
+    "sydney_jobs": 33,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -475,9 +475,9 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 0
   },
   "sitemap:careers.abc.net.au": {
     "name": "ABC",
