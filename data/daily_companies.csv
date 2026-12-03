@@ -276,7 +276,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-02,Zendesk,paused,,,
 2026-12-02,Zip Co,ok,8,,0
 2026-12-02,Zurich,ok,17,,1
-2026-12-03,ABC,ok,11,,0
+2026-12-03,ABC,ok,12,,0
 2026-12-03,Accenture (AU),paused,,,
 2026-12-03,AIA Australia,paused,,,
 2026-12-03,Airtasker,ok,4,,0
@@ -305,12 +305,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Eucalyptus,ok,24,,1
 2026-12-03,Fitness Passport,ok,2,,0
 2026-12-03,Go1,ok,1,,0
-2026-12-03,Google (Sydney),ok,35,,0
+2026-12-03,Google (Sydney),ok,34,,0
 2026-12-03,Harrison.ai,ok,2,,0
 2026-12-03,HCF,paused,,,
-2026-12-03,Heidi Health,ok,2,,0
+2026-12-03,Heidi Health,ok,3,,0
 2026-12-03,hipages,ok,4,,0
-2026-12-03,IAG,ok,14,,1
+2026-12-03,IAG,ok,11,,1
 2026-12-03,Immutable,ok,3,,0
 2026-12-03,Iress,paused,,,
 2026-12-03,Judo Bank,ok,5,,0
@@ -330,7 +330,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,MYOB,ok,17,,3
 2026-12-03,NAB,ok,21,,0
 2026-12-03,Neara,ok,13,,0
-2026-12-03,Nearmap,ok,6,,0
+2026-12-03,Nearmap,ok,4,,0
 2026-12-03,Nine,ok,15,,0
 2026-12-03,Nuix,ok,11,,0
 2026-12-03,Optus & amaysim (Singtel),ok,31,,0
@@ -346,7 +346,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,ResMed,paused,,,
 2026-12-03,Riot Games,ok,13,,1
 2026-12-03,Rokt,ok,1,,0
-2026-12-03,SafetyCulture (Mitti),ok,4,,0
+2026-12-03,SafetyCulture (Mitti),ok,3,,0
 2026-12-03,Safewill,ok,13,,1
 2026-12-03,Salesforce,paused,,,
 2026-12-03,SEEK,ok,0,,0
@@ -355,19 +355,19 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-03,Sitemate,ok,0,,0
 2026-12-03,SiteMinder,ok,3,,0
 2026-12-03,Skip Loans,ok,4,,0
-2026-12-03,Sonder,ok,9,,0
+2026-12-03,Sonder,ok,8,,0
 2026-12-03,Stake,ok,3,,0
-2026-12-03,Stripe,ok,16,,0
+2026-12-03,Stripe,ok,17,,0
 2026-12-03,Suncorp,ok,21,,0
 2026-12-03,Telstra,paused,,,
 2026-12-03,THE ICONIC,ok,11,,0
 2026-12-03,Thoughtworks,ok,0,,0
 2026-12-03,Tyro,ok,8,,0
 2026-12-03,Weel,ok,5,,1
-2026-12-03,Westpac,ok,106,,1
-2026-12-03,Woolworths Group,ok,14,,0
+2026-12-03,Westpac,ok,109,,1
+2026-12-03,Woolworths Group,ok,13,,0
 2026-12-03,Workyard,ok,2,,1
-2026-12-03,Xero,ok,31,,0
+2026-12-03,Xero,ok,29,,0
 2026-12-03,Zendesk,paused,,,
 2026-12-03,Zip Co,ok,8,,0
-2026-12-03,Zurich,ok,17,,1
+2026-12-03,Zurich,ok,18,,1
