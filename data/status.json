@@ -35,7 +35,7 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 30,
     "design_jobs": 2,
     "sydney_jobs_min": false
   },
@@ -147,7 +147,7 @@
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 104,
+    "sydney_jobs": 99,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -411,7 +411,7 @@
     "name": "MYOB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -459,7 +459,7 @@
     "name": "Colonial First State",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -467,7 +467,7 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -475,7 +475,7 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -491,7 +491,7 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 22,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -563,7 +563,7 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 29,
+    "sydney_jobs": 30,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
