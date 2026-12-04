@@ -1,10 +1,28 @@
 {
   "about": "New UX and product design roles in Sydney, from company careers pages. Lists roles first seen in the last 14 days that are still open, newest first. To report only what's new since your last check, compare each role's id or first_seen.",
   "site": "https://jesseddy.github.io/sydney-design-jobs",
-  "checked_at": "2026-12-03T20:41:46Z",
+  "checked_at": "2026-12-04T06:04:09Z",
   "days": 14,
-  "count": 2,
+  "count": 4,
   "roles": [
+    {
+      "id": "smartrecruiters:qantasgroup:6000000001629540",
+      "title": "Service Designer",
+      "company": "Qantas",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001629540",
+      "posted_at": "2026-12-04T04:56:25.593Z",
+      "first_seen": "2026-12-04T06:04:09Z"
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24871",
+      "title": "Product Designer",
+      "company": "Macquarie",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24871",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-04T06:04:09Z"
+    },
     {
       "id": "gem:linktree:am9icG9zdDrceYUBmzzBL71IJQdc6Dw4",
       "title": "UX/UI Designer (Web), 6-Month Contract",

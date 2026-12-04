@@ -383,6 +383,32 @@
   },
   "jobs": [
     {
+      "id": "smartrecruiters:qantasgroup:6000000001629540",
+      "company": "Qantas",
+      "title": "Service Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001629540",
+      "posted_at": "2026-12-04T04:56:25.593Z",
+      "updated_at": null,
+      "first_seen": "2026-12-04T06:04:09Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "smartrecruiters"
+    },
+    {
+      "id": "avature:recruitment.macquarie.com/en_US/careers:24871",
+      "company": "Macquarie",
+      "title": "Product Designer",
+      "location": "Sydney Office",
+      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24871",
+      "posted_at": "2026-12-04",
+      "updated_at": null,
+      "first_seen": "2026-12-04T06:04:09Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "avature"
+    },
+    {
       "id": "gem:linktree:am9icG9zdDrceYUBmzzBL71IJQdc6Dw4",
       "company": "Linktree",
       "title": "UX/UI Designer (Web), 6-Month Contract",
@@ -399,12 +425,12 @@
       "id": "phenom:careers.iag.com.au/global/en:51133",
       "company": "IAG",
       "title": "Senior Designer, Experience Design",
-      "location": "Adelaide, South Australia; Brisbane, Queensland; Melbourne, Victoria; Perth, Western Australia; Sydney, New South Wales",
+      "location": "Sydney, New South Wales; Melbourne, Victoria; Brisbane, Queensland; Adelaide, South Australia; Perth, Western Australia",
       "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
       "posted_at": "2026-11-13T06:06:56.498+0000",
       "updated_at": null,
       "first_seen": "2026-12-01T09:57:24Z",
-      "closed_at": "2026-12-03T20:41:46Z",
+      "closed_at": null,
       "seeded": false,
       "system": "phenom"
     },
@@ -559,7 +585,7 @@
       "url": "https://jobs.lever.co/myob-2/d6132415-3184-4771-b4bd-25142b0ba52a",
       "posted_at": "2026-11-22T23:20:01+00:00",
       "first_seen": "2026-11-28T21:14:54Z",
-      "closed_at": null,
+      "closed_at": "2026-12-04T06:04:09Z",
       "seeded": true,
       "system": "lever",
       "updated_at": null
@@ -572,7 +598,7 @@
       "url": "https://jobs.lever.co/myob-2/1c98b24f-ca0b-475d-879c-805f8219db11",
       "posted_at": "2026-03-13T00:18:37+00:00",
       "first_seen": "2026-11-28T21:14:54Z",
-      "closed_at": null,
+      "closed_at": "2026-12-04T06:04:09Z",
       "seeded": true,
       "system": "lever",
       "updated_at": null
@@ -830,7 +856,7 @@
       "url": "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/74070",
       "posted_at": "2026-11-19",
       "first_seen": "2026-11-28T05:19:30Z",
-      "closed_at": null,
+      "closed_at": "2026-12-04T06:04:09Z",
       "seeded": true,
       "system": "oracle",
       "updated_at": null
@@ -839,11 +865,11 @@
       "id": "oracle:ebuu.fa.ap1.oraclecloud.com/CX:74156",
       "company": "Westpac",
       "title": "Senior Experience Designer, Design System",
-      "location": "Sydney, NSW, Australia",
+      "location": "Sydney, NSW, Australia; Brisbane City, QLD, Australia; Melbourne, VIC, Australia",
       "url": "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/74156",
       "posted_at": "2026-11-24",
       "first_seen": "2026-11-28T05:19:30Z",
-      "closed_at": "2026-11-30T07:17:05Z",
+      "closed_at": null,
       "seeded": true,
       "system": "oracle",
       "updated_at": null
