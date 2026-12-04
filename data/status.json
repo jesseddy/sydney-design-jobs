@@ -147,7 +147,7 @@
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 99,
+    "sydney_jobs": 98,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -211,7 +211,7 @@
     "name": "Employment Hero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 23,
+    "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -227,7 +227,7 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 33,
+    "sydney_jobs": 36,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -451,7 +451,7 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 92,
+    "sydney_jobs": 88,
     "design_jobs": 1,
     "sydney_jobs_min": false
   },
@@ -467,7 +467,7 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 22,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -491,7 +491,7 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 22,
+    "sydney_jobs": 18,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -539,7 +539,7 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 28,
+    "sydney_jobs": 23,
     "design_jobs": 2,
     "sydney_jobs_min": false
   },
@@ -555,7 +555,7 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 18,
     "design_jobs": 0,
     "sydney_jobs_min": false
   },
@@ -563,7 +563,7 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 30,
+    "sydney_jobs": 25,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
