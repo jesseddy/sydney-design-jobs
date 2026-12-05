@@ -1,6 +1,6 @@
 # Sydney design jobs tracker
 
-Checks company job feeds every hour and records every new UX / product design role in Sydney (or remote in Australia), with the time it was first seen. It reads company job systems directly: no Seek, no LinkedIn, no recruiters.
+Checks company job feeds every hour and records every new UX / product design role in Sydney (or remote in Australia), with the time it was first seen. It can run boards for more cities from the same feeds (see [Cities](#cities)). It reads company job systems directly: no Seek, no LinkedIn, no recruiters.
 
 This is step one of a free job board. It's also how to test the hypothesis that companies post on their own sites before LinkedIn.
 
@@ -9,10 +9,11 @@ This is step one of a free job board. It's also how to test the hypothesis that 
 - `companies.csv` lists the employers, one per line: `name,type,careers_url,system,slug,notes`. Employers with no system yet are kept as a record of what has been checked; they don't appear on the web page.
 - `site/index.html` is the web page. Double-click it to open it in your browser. It reads `site/data.js`, which the tracker rewrites on every run. It uses [Pico CSS](https://picocss.com) for styling.
 - `tracker/sources/` has one small module per job system (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Teamtailor, Workday, Oracle, SuccessFactors, Avature, Gem, Employment Hero's careers widget and its public jobs board, Phenom, Breezy, BambooHR, and a general "sitemap" module for sites with no feed, used for NAB and, as "attrax", Endeavour), plus one for Atlassian's own careers listing. The sitemap module lists every job from the site's sitemap, then opens design-looking roles to read their exact title, location and posting date from the page's JobPosting data. Employment Hero's widget is used by many Australian companies: to add one, find `data-org-id` in the widget script on its careers page and use that as the slug. The Avature module reads search result pages rather than a feed, so it's the most likely to break if Woolworths or Macquarie redesign their careers sites.
-- `tracker/filters.py` decides what counts as a Sydney design role. The word lists are at the top of the file.
-- `.github/workflows/track.yml` runs it every hour on GitHub and commits any changes in `data/`.
+- `tracker/filters.py` decides what counts as a design role (word lists at the top of the file) and whether it's in a city. Each city's location rules live in `cities.json`.
+- `tracker/__main__.py` fetches each company's feed once per run, then filters it for every city in `cities.json`, writing each city's `data/` files and page data.
+- A spare iMac runs it every hour in Docker and pushes the results; see [Where it runs](#where-it-runs).
 
-Nothing to install: it uses only Python's standard library.
+Nothing to install: it uses only Python's standard library, plus the `curl` program for Workday (already on macOS, most Linux systems and GitHub's servers). Workday's Cloudflare bot check challenges Python's own requests from Debian, Ubuntu and Fedora but lets curl through, so `tracker/http.py` sends Workday's requests through curl. Per-site rules (curl, and pauses between requests) are in the `SITES` table at the top of that file. Only mark a site `curl` after testing that curl gets through where Python doesn't.
 
 ## The data
 
@@ -26,7 +27,7 @@ Nothing to install: it uses only Python's standard library.
 | `seeded` | `true` if the role was already up the first time a company was checked. For these, `first_seen` is only when tracking started, so leave them out of any timing comparison. |
 | `company`, `title`, `location`, `url`, `id` | What they say. |
 
-`data/status.json` shows whether each feed worked on the last run. If a feed fails 3 runs in a row, the GitHub run fails and GitHub emails you.
+`data/status.json` shows whether each feed worked on the last run. If a feed fails 3 runs in a row, the run fails: the iMac sends an alert to `ALERT_WEBHOOK_URL` (a GitHub Actions run would email you instead).
 
 ### Daily trends
 
@@ -38,34 +39,18 @@ Every full run also saves today's numbers (Sydney date). Each run overwrites tod
   - Context: companies tracked, paused and failing.
 - `data/daily_companies.csv`: one row per company per day, with `all_sydney_roles`, `open_design_roles` and whether its feed worked. Each run overwrites these counts in `status.json`, so this file is the only record of them over time.
 
-Role numbers for days before the snapshot existed can be rebuilt from `jobs.json` with `python3 -m tracker.snapshot --backfill`. Those rows say `backfilled` and have no `all_sydney_roles` totals. When reading trends, check `companies_tracked`: adding companies makes the totals jump.
+Other cities have the same files in their own folder (e.g. `data/melbourne/`), with `all_city_roles`, `companies_with_city_count` and `design_share_of_city_pct` in place of the `sydney` columns. Days are counted in each city's own time zone.
 
-## Setup on GitHub
+Role numbers for days before the snapshot existed can be rebuilt from `jobs.json` with `python3 -m tracker.snapshot --backfill` (add `--city melbourne` for another city). Those rows say `backfilled` and have no `all_sydney_roles` totals. When reading trends, check `companies_tracked`: adding companies makes the totals jump.
 
-1. Create a new repository on your personal account, e.g. `sydney-design-jobs`. Public is simplest: Actions minutes are free and unlimited for public repos. (Private also works: an hourly run uses about 720 of the 2,000 free minutes a month.)
-2. Push this folder to it.
-3. On the repo's **Actions** tab, enable workflows if asked, open **Check job feeds** and click **Run workflow** to do the first run now.
-4. The first run "seeds" every company: roles already up are recorded with `seeded: true`. From the next hour on, new roles appear with `seeded: false`.
+## Where it runs
 
-Things to know about GitHub's scheduler:
-- Hourly runs can start 5 to 30 minutes late when GitHub is busy. Fine for this.
-- GitHub turns off scheduled workflows in a repo with no activity for 60 days. The tracker's own commits count as activity, but if it ever goes quiet, re-enable it on the Actions tab.
+- **The iMac (main).** A spare Intel iMac (macOS Sequoia via OpenCore Legacy Patcher) checks every feed at :17 past each hour in a Docker container (`Dockerfile`, `docker/run.sh`), commits the results and pushes them to GitHub with a deploy key. Docker comes from Colima, and launchd starts each run. Setup, alerts and troubleshooting: [deploy/macos/README.md](deploy/macos/README.md). The same container runs on Linux with a systemd timer: [deploy/fedora/README.md](deploy/fedora/README.md). Use one machine at a time.
+- **GitHub Pages publishes the site.** Every push to `main` (including the iMac's) starts `.github/workflows/publish.yml`, which publishes the `site/` folder, including every city's subfolder.
+- **GitHub Actions (manual fallback).** `.github/workflows/track.yml` can run the same check from GitHub's servers (Actions tab → **Check job feeds** → **Run workflow**). It skips Workday (`SKIP_SYSTEMS: workday`) because Workday has challenged Python from GitHub. With curl that may work now, but a full run from GitHub hasn't been tested. GitHub's hourly schedule proved unreliable (1 run started in about 2 days, Dec 2026), so it shouldn't be the main runner. Turn its `schedule:` off once the iMac is pushing, so there's only one automatic writer.
+- **Python straight on a Mac (old setup).** `./schedule/install.sh` runs `python3 -m tracker` hourly with launchd, without Docker; `./schedule/uninstall.sh` stops it. `deploy/macos/install.sh` replaces it, so don't run both.
 
-## Run it every hour on your Mac
-
-The tracker is set up to run at 17 minutes past every hour using launchd, the Mac's built-in scheduler. It only runs while the Mac is awake. If the Mac was asleep at :17, it runs once when it wakes, so roles posted overnight get a "first seen" time from when you next open the laptop.
-
-```bash
-./schedule/install.sh
-```
-
-starts the schedule (run it again after moving the project folder), and
-
-```bash
-./schedule/uninstall.sh
-```
-
-stops it. Each run's output is added to `schedule/tracker.log`.
+The first run for a company (or a city) "seeds" it: roles already up are recorded with `seeded: true`. Roles found after that have `seeded: false`.
 
 ## Run it by hand
 
@@ -85,7 +70,9 @@ Other options:
 python3 -m tracker --dry-run --debug
 ```
 
-`--site-only` rebuilds the page data without checking any feeds (useful after editing `companies.csv`). `--dry-run` writes nothing. `--debug` also lists design roles that were dropped because of their location, which is how to spot a filter that's too strict. `--only canva` checks one company.
+`--site-only` rebuilds the page data and city pages without checking any feeds (useful after editing `companies.csv`, `cautions.csv`, `cities.json` or `site/index.html`). `--dry-run` writes nothing. `--debug` also lists design roles that were dropped because of their location, which is how to spot a filter that's too strict. `--only canva` checks one company, `--workday` only the Workday companies, and `--city melbourne` one city (without it, every city in `cities.json`).
+
+In Docker (same image as the iMac): `docker compose build`, then `docker compose run --rm tracker --dry-run --only canva`. Tests: `python3 -m unittest discover -s tests`.
 
 ## Adding an employer
 
@@ -101,11 +88,52 @@ To list an employer on the page before it's tracked, leave `system` and `slug` e
 Google (Sydney),Big tech,https://careers.google.com/locations/sydney/,,,
 ```
 
-For Workday, the slug is the host and site name from the careers URL. For `https://cba.wd3.myworkdayjobs.com/CommBank_Careers` it's `cba.wd3.myworkdayjobs.com/CommBank_Careers`. The tracker asks Workday for Australian jobs only, and opens each design role to get its real locations and posting date.
+For Workday, the slug is the host and site name from the careers URL. For `https://cba.wd3.myworkdayjobs.com/CommBank_Careers` it's `cba.wd3.myworkdayjobs.com/CommBank_Careers`. The tracker asks Workday for jobs in the cities' countries only (see `COUNTRY_IDS` in `tracker/sources/workday.py`). It opens each new design role to get its real locations and posting date, and reuses saved details for roles it already knows.
 
 Run `python3 -m tracker --dry-run --only cultureamp` to check the feed loads and is the right company.
 
+Every company is checked for every city. To limit one to some cities, add `cities: sydney` (or `cities: sydney, melbourne`) to its notes. Use this when the slug itself is tied to a place, like `Google (Sydney)`, whose slug is a location search.
+
 A new job system (Gem, say) needs a new module in `tracker/sources/` with a `fetch(slug)` function, added to `tracker/sources/__init__.py`.
+
+## Cities
+
+One run fetches each company's feed once and filters it separately for each city in `cities.json`. Each city gets its own data folder, page, `new.json` and `feed.xml`. Sydney is the default city and keeps its original places (`data/`, `site/`, the `all_sydney_roles` columns), so nothing about the live Sydney board changed.
+
+### Adding a city
+
+1. Add an entry to `cities.json` (copy Sydney's and change it; the fields are below). Leave out `data_dir`, `site_dir` and `site_url` to get `data/<id>/`, `site/<id>/` and `<Sydney's address>/<id>`.
+2. Add any companies only that city has to `companies.csv`, with `cities: <id>` in their notes. Add place-specific rows the same way, e.g. `Google (Melbourne),Big tech,…,google,Melbourne,cities: melbourne`.
+3. Check it without writing anything: `python3 -m tracker --dry-run --debug --city melbourne`. Read the `(not Melbourne)` lines for roles the location rules wrongly dropped.
+4. Run it for real (`python3 -m tracker --city melbourne`, or wait for the hourly run). The first run seeds every role as `seeded: true`, so the new board doesn't call a month of existing roles "new".
+5. Open `site/melbourne/index.html` to check it, then commit `cities.json`, `companies.csv`, `data/melbourne/` and `site/melbourne/`.
+
+| Field | What it's for |
+|---|---|
+| `id`, `name`, `title` | Short id (folder names, `--city`), display name, and page/feed title. |
+| `country`, `country_codes` | Country name, and the values a feed's country field may hold (`au`, `australia`). Workday also needs the country in `COUNTRY_IDS`. |
+| `city_pattern` | Regex for the city in a location ("sydney\|parramatta\|nsw…"). A match always counts. |
+| `country_pattern`, `country_level_pattern` | Regexes for the country, and for wording that only says "somewhere in the country" ("Australia", "Multiple Locations"). Roles listed at country level only are kept. |
+| `country_states_pattern` | States that place a job in the country (used for "remote across" companies). Leave out ambiguous ones: WA is also Washington. |
+| `remote_note_phrase`, `remote_label` | Notes text that marks a company as remote across the country, and the label added to its roles. |
+| `timezone`, `locale`, `rss_language` | Dates on the page, daily trend days, and feed language. |
+| `site_url`, `data_dir`, `site_dir` | Where the board is published and its files go. `SITE_URL_<ID>` (e.g. `SITE_URL_MELBOURNE`) overrides `site_url`. |
+| `count_field_prefix` | Leave out (gives `all_city_roles`). Only Sydney uses `sydney`, to keep its existing CSV columns. |
+| `display` | Regexes the page uses to tidy locations: which states and countries to strip, which places to list first, and which countries count as "elsewhere". |
+
+### City quirks
+
+- **Roles listed at country level only, and companies marked "remote across Australia", appear on every board in that country.** The city isn't known, so each board keeps them.
+- **City patterns need care.** Sydney's includes `nsw`. For Melbourne, `vic` and `victoria` are safe for Australian feeds, but "Victoria" is also a Canadian city and part of some Sydney suburb names. Run `--debug` and read what's kept and dropped.
+- **Workday filters by country.** For a city outside Australia, add its Workday country id to `COUNTRY_IDS` in `tracker/sources/workday.py`. Without it, Workday sites are read whole, which for Accenture or Salesforce is many more requests.
+- **Feeds that search by place** (Google, and check Avature's search pages) need one `companies.csv` row per city, scoped with `cities:`.
+- **The sitemap module** guesses the country from the domain (`.com.au` → Australia) when a page doesn't say.
+
+### The page template
+
+`site/index.html` is the only page to edit; it's Sydney's page and the template for every other city. Each run (and `--site-only`) regenerates `site/<city>/index.html` from it with `tracker/sitegen.py`, so edits to the generated copies are overwritten. Images, fonts and `tune.js` stay in `site/` and the city pages link to them (`../images/…`).
+
+The page reads its city settings (name, time zone, locale, location tidying) from `window.JOBS_DATA.city` in each city's `data.js`. The fixed text in the HTML (title, description, About text, structured data) is adapted by plain text swaps in `render_city_html()` in `tracker/sitegen.py`. **When you add or reword Sydney-specific text in the template, add a matching swap there**, or other cities' pages will say "Sydney". Check with `grep -i sydney site/melbourne/index.html` after `--site-only`. Some things are still Sydney-only: the About panel's photos (Sydney Harbour, a Sydney street) and the share image `images/og.png`, which has "Sydney" in it. Each board is a separate page, and there are no links between boards yet.
 
 ## Feed check, 28 Nov 2026
 
@@ -198,12 +226,12 @@ The tuner (`?tune`) starts from the page’s values. “Copy CSS values” copie
 - Slyp (HiBob): its careers data needs a browser session, so it isn't tracked.
 
 - Find feeds for: Thoughtworks Australia, and the "Unknown" group above.
-- Put the page online (it already works locally: `site/index.html`).
+- Multi-city: links between city boards, per-city photos and share images (see [The page template](#the-page-template)).
 
 ## New-role feeds
 
-Every run also writes `site/new.json` and `site/feed.xml` (`tracker/feeds.py`). Both list design roles the tracker found after it started watching their company (not the ones already up on day one), still open, first seen in the last 14 days, newest first. `new.json` is for assistants on a schedule (“check this URL and tell me what’s new”); each role has a stable `id` and a `first_seen` time to compare. `feed.xml` is the same list as RSS. Set `SITE_URL` (in `tracker/feeds.py` or as an environment variable) once the site has its address, so the feed’s links are complete.
+Every run also writes `site/new.json` and `site/feed.xml` (`tracker/feeds.py`). Both list design roles the tracker found after it started watching their company (not the ones already up on day one), still open, first seen in the last 14 days, newest first. `new.json` is for assistants on a schedule (“check this URL and tell me what’s new”); each role has a stable `id` and a `first_seen` time to compare. `feed.xml` is the same list as RSS. Links in them use the board's public address: `SITE_URL` (environment variable) for Sydney, `SITE_URL_<ID>` or `site_url` in `cities.json` for other cities. Each city has its own pair in its site folder (`site/melbourne/new.json`).
 
 ## Remote across Australia
 
-Some companies let people work remotely anywhere in Australia, but their postings only name a city (Linktree lists Melbourne and says in the description you can work fully remote). Add `remote across Australia` to the company's notes in `companies.csv` and its Australian roles count, shown as e.g. "Melbourne / Remote". Their Sydney job count then includes all their Australian roles. Check the posting text before adding it: "remote" in a description often means remote for US staff only.
+Some companies let people work remotely anywhere in Australia, but their postings only name a city (Linktree lists Melbourne and says in the description you can work fully remote). Add `remote across Australia` to the company's notes in `companies.csv` and its Australian roles count, shown as e.g. "Melbourne / Remote". Their Sydney job count then includes all their Australian roles, and the same roles appear on every Australian city's board. Cities in other countries use their own phrase (`remote_note_phrase` in `cities.json`). Check the posting text before adding it: "remote" in a description often means remote for US staff only.
