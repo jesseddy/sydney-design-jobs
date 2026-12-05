@@ -32,7 +32,7 @@ The token lives only in Cloudflare; never put it in this file or the repo.
 Notes:
 
 - Runs it starts use the workflow's default inputs, so `skip_systems` is `workday` unless you change its `default:` in `track.yml`.
-- GitHub's `schedule:` can stay on as a backup. Runs queue one after another (the workflow's `concurrency` group), so an extra run only costs a few minutes of Actions time.
+- Turn off the Mac's schedule first (`deploy/macos/uninstall.sh`); there should be one automatic writer. You can also put a `schedule:` back in `track.yml` as a weak backup: runs queue one after another (the workflow's `concurrency` group), so an extra run only costs a few minutes of Actions time.
 - If the repo is renamed or moved, update the `WORKFLOW` URL at the top of `hourly-trigger.js` and redeploy.
 
 ## Removing it

@@ -2,7 +2,7 @@
 
 This runs the full tracker every hour, for every city and including Workday, in the same Alpine-based Docker container used on Linux. [Colima](https://github.com/abiosoft/colima) provides Docker on the Mac (a small Linux VM, free, no Docker Desktop licence). A launchd job starts the container at :17 past each hour. Each run pulls `main`, checks the feeds, commits the results and pushes them to GitHub, and every push makes GitHub Pages publish the site.
 
-Written for the Intel iMac 5K on macOS Sequoia 15 (via OpenCore Legacy Patcher). It also works on Apple Silicon Macs.
+Tested on macOS Sequoia, Intel (including OpenCore Legacy Patcher Macs) and Apple Silicon. It suits an always-on Mac or a laptop that sleeps; for a laptop, read [Running on a laptop that sleeps](#running-on-a-laptop-that-sleeps) before step 1.
 
 ## 1. Mac settings for an always-on machine
 
@@ -124,9 +124,9 @@ What to change on a laptop:
 - In Healthchecks.io, make the grace time longer than the laptop usually sleeps (e.g. 12 hours), or leave `HEALTHCHECK_URL` empty. Otherwise you'll be alerted every night.
 - Don't schedule a laptop while another machine or GitHub Actions also runs the tracker hourly. Each writer commits the same generated files, so their pushes conflict, and the second one stops with a "rebase failed" or "pull --rebase conflict" alert. As a backup, leave it unscheduled and run `deploy/macos/run-hourly.sh` by hand when the main runner is down.
 
-## 6. Stop GitHub Actions from also writing
+## 6. GitHub Actions
 
-Once the Mac has pushed a few hourly runs, delete or comment out the `schedule:` block in `.github/workflows/track.yml`, keeping `workflow_dispatch:` as a manual fallback. That leaves one automatic writer to `main`. `.github/workflows/publish.yml` keeps publishing the site on every push.
+Nothing to do: `.github/workflows/track.yml` has no schedule, so the Mac is the only automatic writer to `main`. The workflow's **Run workflow** button is a manual fallback for when the Mac is off for a long time. `.github/workflows/publish.yml` publishes the site on every push, including the Mac's.
 
 ## 7. Alerts and staleness monitoring
 

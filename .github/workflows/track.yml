@@ -1,12 +1,12 @@
 name: Check job feeds
 
 on:
-  schedule:
-    # Twice an hour, at :17 and :47 (UTC; the minutes are all that matter). GitHub's schedule is
-    # best effort: it delays runs at busy times (the top of the hour most) and drops some. On
-    # 1 Dec 2026 it started only 1 of about 14 hourly runs, so it's asked twice as often to get
-    # closer to one run an hour. If runs are still sparse, see cloudflare/README.md.
-    - cron: "17,47 * * * *"
+  # No schedule: a Mac runs the tracker hourly and pushes the results (deploy/macos/README.md).
+  # This workflow is the manual fallback for when that Mac is off: Actions tab → Check job feeds →
+  # Run workflow. Don't add a schedule while the Mac runs too: two hourly writers commit the same
+  # generated files and their pushes conflict. GitHub's schedule was also unreliable (about 5 of
+  # 72 hourly runs over 3 days in Dec 2026); cloudflare/README.md has the fix if GitHub ever
+  # becomes the main runner again.
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
     inputs:
       skip_systems:
@@ -29,8 +29,8 @@ env:
   # Job systems GitHub doesn't check; their saved roles stay on the site. Workday's bot check
   # challenged Python from GitHub's servers (2 Dec 2026). Workday now goes through curl, which got
   # through for a single request; to test a full run, use "Run workflow" with skip_systems "none"
-  # (or: gh workflow run track.yml -f skip_systems=none). Scheduled runs and runs started without
-  # inputs (e.g. by cloudflare/hourly-trigger.js) use the default above.
+  # (or: gh workflow run track.yml -f skip_systems=none). Runs started without inputs (e.g. by
+  # cloudflare/hourly-trigger.js) use the default above.
   SKIP_SYSTEMS: ${{ inputs.skip_systems || 'workday' }}
 
 jobs:

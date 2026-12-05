@@ -90,9 +90,9 @@ It should end with `Pushed feed update to origin/main.` and `== Done ==`, and a 
 systemctl list-timers sydney-design-jobs.timer
 ```
 
-## 5. Stop GitHub Actions from also writing
+## 5. One automatic writer
 
-Once the Linux machine is pushing cleanly, delete or comment out the `schedule:` block in `.github/workflows/track.yml`, keeping `workflow_dispatch:` as a manual fallback. That leaves one automatic writer to `main`. `.github/workflows/publish.yml` keeps publishing the site on every push, including this machine's.
+`.github/workflows/track.yml` has no schedule (only a manual **Run workflow** button), so there's nothing to turn off. Do turn off the Mac's schedule (`deploy/macos/uninstall.sh`) if you move to Linux: there should be one automatic writer to `main`. `.github/workflows/publish.yml` keeps publishing the site on every push, including this machine's.
 
 ## 6. Alerts and staleness monitoring
 
