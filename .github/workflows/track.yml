@@ -5,9 +5,13 @@ on:
     # Twice an hour, at :17 and :47 (UTC; the minutes are all that matter). GitHub's schedule is
     # best effort: it delays runs at busy times (the top of the hour most) and drops some. On
     # 1 Dec 2026 it started only 1 of about 14 hourly runs, so it's asked twice as often to get
-    # closer to one run an hour. If runs are still sparse, see cloudflare/hourly-trigger.js.
+    # closer to one run an hour. If runs are still sparse, see cloudflare/README.md.
     - cron: "17,47 * * * *"
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+    inputs:
+      skip_systems:
+        description: 'Job systems to skip (comma-separated), or "none" to check everything'
+        default: workday
 
 permissions:
   contents: write # lets the job commit data/ and the page's data files back to the repo
@@ -22,10 +26,12 @@ env:
   # The site's public address, used for links in site/feed.xml and site/new.json.
   # Set it under Settings > Secrets and variables > Actions > Variables (name: SITE_URL).
   SITE_URL: ${{ vars.SITE_URL }}
-  # Job systems GitHub doesn't check. Workday's bot protection challenges requests from GitHub's
-  # servers (tested 2 Dec 2026), so those companies are checked from a Mac with
-  # "python3 -m tracker --workday". Their saved roles stay on the site meanwhile.
-  SKIP_SYSTEMS: workday
+  # Job systems GitHub doesn't check; their saved roles stay on the site. Workday's bot check
+  # challenged Python from GitHub's servers (2 Dec 2026). Workday now goes through curl, which got
+  # through for a single request; to test a full run, use "Run workflow" with skip_systems "none"
+  # (or: gh workflow run track.yml -f skip_systems=none). Scheduled runs and runs started without
+  # inputs (e.g. by cloudflare/hourly-trigger.js) use the default above.
+  SKIP_SYSTEMS: ${{ inputs.skip_systems || 'workday' }}
 
 jobs:
   track:
@@ -36,6 +42,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # always check out latest main, not trigger-time SHA (avoids rebase conflicts on queued runs)
 
       - name: Check feeds
         id: track
@@ -46,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
-          git add data/ site/data.js site/new.json site/feed.xml
+          git add data/ site/
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

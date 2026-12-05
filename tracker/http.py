@@ -1,6 +1,12 @@
 from __future__ import annotations
 
+import email.message
+import io
 import json
+import os
+import shutil
+import subprocess
+import tempfile
 import threading
 import time
 import urllib.error
@@ -31,12 +37,12 @@ def get(
             raise RefusedThisRun(f"{site} refused requests earlier in this run; skipped until next run")
         _pace(site)
         try:
-            return _fetch(req, retries, timeout)
+            return _fetch(req, retries, timeout, via_curl=site in CURL_SITES)
         except urllib.error.HTTPError as e:
             # A shared site that still says "too many requests" after the retries: stop asking it
             # for the rest of this run (its other companies fail fast and keep their roles), rather
             # than retrying every company in turn. It's tried again next run.
-            if e.code == 429 and site in SHARED_SITES:
+            if e.code == 429 and site in SITES:
                 _refused.add(site)
             raise
 
@@ -48,17 +54,27 @@ class RefusedThisRun(Exception):
 _refused: set = set()
 
 
-# Job systems where each company has its own address but they all run on the same servers,
-# so they're treated as one site: one request at a time across all their companies, with a
-# pause between requests. From GitHub's servers, Workday answered "too many requests" when
-# several companies were checked at once (1 Dec 2026).
-SHARED_SITES = {"myworkdayjobs.com": 1.5}  # seconds between requests
+# Per-site rules, keyed by host suffix (so "myworkdayjobs.com" covers every company's
+# <tenant>.wdN.myworkdayjobs.com). A site here is treated as one site across all its companies:
+# one request at a time, then:
+#   gap:  seconds to wait between requests (shared servers or rate-limit pools)
+#   curl: send requests through the curl program instead of Python's urllib. Workday's Cloudflare
+#         bot check challenges Python on Debian, Ubuntu (GitHub's servers) and Fedora on the very
+#         first request, but let curl through on every build tested: Fedora, Alpine, macOS and
+#         Ubuntu (5 Dec 2026). It judges the client's TLS/HTTP "fingerprint", not the IP or rate.
+# Add a site with curl=True only after testing that curl gets through and urllib doesn't.
+SITES: dict[str, dict] = {
+    "myworkdayjobs.com": {"gap": 1.5, "curl": True},
+    "apply.workable.com": {"gap": 1.0},  # Workable rate-limited back-to-back requests (29 Nov 2026)
+}
+SHARED_SITES = {k: r["gap"] for k, r in SITES.items() if r.get("gap")}
+CURL_SITES = {k for k, r in SITES.items() if r.get("curl")}
 
 
 def _site_key(host: str) -> str:
-    for shared in SHARED_SITES:
-        if host == shared or host.endswith("." + shared):
-            return shared
+    for site in SITES:
+        if host == site or host.endswith("." + site):
+            return site
     return host
 
 
@@ -84,16 +100,70 @@ def _host_lock(host: str) -> threading.Lock:
         return _locks.setdefault(host, threading.Lock())
 
 
-def _fetch(req, retries: int, timeout: int) -> bytes:
+def _urlopen(req, timeout: int) -> bytes:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def _curl_open(req, timeout: int) -> bytes:
+    """Make the request with the curl program. Returns the body like urlopen, and raises the same
+    errors (HTTPError for 4xx/5xx, URLError when no answer), so retries work the same."""
+    curl = shutil.which("curl")
+    if not curl:
+        raise RuntimeError("curl is needed for this site but isn't installed")
+    fd, header_path = tempfile.mkstemp(prefix="tracker-curl-")
+    os.close(fd)
+    try:
+        cmd = [curl, "--silent", "--show-error", "--location", "--max-time", str(timeout),
+               "--dump-header", header_path, "--request", req.get_method()]
+        for name, value in req.header_items():
+            cmd += ["--header", f"{name}: {value}"]
+        if req.data is not None:
+            cmd += ["--data-binary", "@-"]  # body from stdin, so it isn't limited or escaped
+        cmd.append(req.full_url)
+        try:
+            done = subprocess.run(cmd, input=req.data or b"", capture_output=True, timeout=timeout + 10)
+        except subprocess.TimeoutExpired:
+            raise TimeoutError(f"curl timed out after {timeout}s") from None
+        if done.returncode != 0:
+            raise urllib.error.URLError(f"curl exit {done.returncode}: {done.stderr.decode(errors='replace').strip()}")
+        with open(header_path, encoding="latin-1") as f:
+            code, reason, headers = _parse_curl_headers(f.read())
+    finally:
+        os.unlink(header_path)
+    if code >= 400:
+        raise urllib.error.HTTPError(req.full_url, code, reason, headers, io.BytesIO(done.stdout))
+    return done.stdout
+
+
+def _parse_curl_headers(text: str):
+    """Status code, reason and headers of the last response in curl's header dump (it holds one
+    block per response when redirects are followed)."""
+    blocks = [b for b in text.replace("\r\n", "\n").split("\n\n") if b.strip().startswith("HTTP/")]
+    if not blocks:
+        raise urllib.error.URLError("curl returned no response headers")
+    status, *lines = blocks[-1].strip().split("\n")
+    parts = status.split(" ", 2)  # "HTTP/2 429" or "HTTP/1.1 429 Too Many Requests"
+    headers = email.message.Message()
+    for line in lines:
+        name, sep, value = line.partition(":")
+        if sep:
+            headers[name.strip()] = value.strip()
+    return int(parts[1]), (parts[2] if len(parts) > 2 else ""), headers
+
+
+def _fetch(req, retries: int, timeout: int, via_curl: bool = False) -> bytes:
     # 429 "Too Many Requests" gets more patient retries than other errors: several companies on
     # the same job system (e.g. Workable) are checked at once, and the site asks us to slow down.
     max_attempts = max(retries, 4) + 1
     for attempt in range(max_attempts):
         wait = 2 * (attempt + 1)
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return resp.read()
+            return (_curl_open if via_curl else _urlopen)(req, timeout)
         except urllib.error.HTTPError as e:
+            # A Cloudflare challenge (cf-mitigated: challenge) won't clear by retrying; fail fast.
+            if e.code == 429 and e.headers and e.headers.get("cf-mitigated"):
+                raise
             if e.code == 429 and attempt < max_attempts - 1:
                 retry_after = e.headers.get("Retry-After", "")
                 # Some sites send "Retry-After: 0"; still back off rather than retrying instantly.

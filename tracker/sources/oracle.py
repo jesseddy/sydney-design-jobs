@@ -36,7 +36,7 @@ def fetch(slug: str) -> list[Job]:
                     title=(r.get("Title") or "").strip(),
                     url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r['Id']}",
                     locations=[l for l in locs if l],
-                    remote="remote" in (r.get("WorkplaceType") or "").lower(),
+                    remote="remote" in (r.get("WorkplaceType") or "").lower() and "hybrid" not in (r.get("WorkplaceType") or "").lower(),
                     country=r.get("PrimaryLocationCountry") or "",
                     posted_at=r.get("PostedDate"),
                 )

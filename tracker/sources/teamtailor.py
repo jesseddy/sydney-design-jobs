@@ -11,6 +11,15 @@ NAME = "teamtailor"
 TT = "{https://teamtailor.com/locations}"
 
 
+def _parse_pub(pub: str | None) -> str | None:
+    if not pub:
+        return None
+    try:
+        return parsedate_to_datetime(pub).isoformat()
+    except (TypeError, ValueError):
+        return None
+
+
 def fetch(slug: str) -> list[Job]:
     root = ET.fromstring(get(f"https://{slug}/jobs.rss", accept="application/rss+xml"))
     jobs = []
@@ -28,7 +37,7 @@ def fetch(slug: str) -> list[Job]:
                 locations=[l for l in locs if l],
                 remote=(item.findtext("remoteStatus") or "") == "fully",
                 country=next((c for c in countries if c), ""),
-                posted_at=parsedate_to_datetime(pub).isoformat() if pub else None,
+                posted_at=_parse_pub(pub),
             )
         )
     return jobs

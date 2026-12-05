@@ -40,7 +40,7 @@ def fetch(slug: str) -> list[Job]:
                 title=title,
                 url=f"{base}jobs/{job_id}",
                 locations=[place] if place else [],
-                remote="remote" in title.lower(),
+                remote="remote" in title.lower() and "hybrid" not in title.lower(),
                 country=a.get("country", ""),
             )
             new += 1

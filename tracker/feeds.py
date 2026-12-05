@@ -17,14 +17,36 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+from .cities import City, default_city
+
 NEW_DAYS = 14
-# The site's public address, for links inside the feeds. The SITE_URL environment variable
-# (a repo variable in GitHub Actions) overrides it, e.g. after moving to your own domain.
+# The default site's public address, for links inside the feeds. SITE_URL overrides the default
+# city; SITE_URL_<CITY_ID> (e.g. SITE_URL_MELBOURNE) overrides a specific city.
 SITE_URL = (os.environ.get("SITE_URL") or "https://jesseddy.github.io/sydney-design-jobs").rstrip("/")
 
 
+def site_url_for(city: City) -> str:
+    """Public address of a city's board. Order: SITE_URL_<CITY_ID> env var, then (default city
+    only) SITE_URL, then site_url in cities.json. A non-default city with no site_url is assumed
+    to be published under the default site, at its site_dir (site/melbourne -> <default>/melbourne)."""
+    per_city = os.environ.get(f"SITE_URL_{city.id.upper()}")
+    if per_city:
+        return per_city.rstrip("/")
+    default = default_city()
+    if city.id == default.id:
+        return (os.environ.get("SITE_URL") or city.site_url or SITE_URL).rstrip("/")
+    if city.site_url:
+        return city.site_url.rstrip("/")
+    try:
+        rel = city.site_dir.relative_to(default.site_dir).as_posix()
+    except ValueError:
+        return ""  # published somewhere else: set site_url in cities.json
+    return f"{site_url_for(default)}/{rel}"
+
+
 def _when(iso: str) -> datetime:
-    return datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
 
 def new_roles(db: dict, now: datetime) -> list[dict]:
@@ -40,15 +62,17 @@ def new_roles(db: dict, now: datetime) -> list[dict]:
     return roles
 
 
-def write_feeds(site_dir: Path, db: dict, checked_at: str | None) -> None:
+def write_feeds(site_dir: Path, db: dict, checked_at: str | None, *, city: City | None = None) -> None:
+    city = city or default_city()
     now = _when(checked_at) if checked_at else datetime.now(timezone.utc)
     roles = new_roles(db, now)
-    site = SITE_URL or None
+    site = site_url_for(city) or None
 
     data = {
-        "about": ("New UX and product design roles in Sydney, from company careers pages. "
+        "about": (f"New UX and product design roles in {city.name}, from company careers pages. "
                   f"Lists roles first seen in the last {NEW_DAYS} days that are still open, newest first. "
                   "To report only what's new since your last check, compare each role's id or first_seen."),
+        "city": city.id,
         "site": site,
         "checked_at": checked_at,
         "days": NEW_DAYS,
@@ -63,6 +87,7 @@ def write_feeds(site_dir: Path, db: dict, checked_at: str | None) -> None:
             "first_seen": j["first_seen"],
         } for j in roles],
     }
+    site_dir.mkdir(parents=True, exist_ok=True)
     (site_dir / "new.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
     items = []
@@ -82,11 +107,11 @@ def write_feeds(site_dir: Path, db: dict, checked_at: str | None) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
         "  <channel>\n"
-        "    <title>Sydney Product Design Jobs: new roles</title>\n"
+        f"    <title>{escape(city.title)}: new roles</title>\n"
         f"    <link>{escape(channel_link)}</link>\n"
         + self_link +
-        "    <description>New UX and product design roles in Sydney, straight from company careers pages.</description>\n"
-        "    <language>en-au</language>\n"
+        f"    <description>New UX and product design roles in {escape(city.name)}, straight from company careers pages.</description>\n"
+        f"    <language>{escape(city.rss_language)}</language>\n"
         f"    <lastBuildDate>{format_datetime(now)}</lastBuildDate>\n"
         + "".join(items) +
         "  </channel>\n"

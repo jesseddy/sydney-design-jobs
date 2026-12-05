@@ -39,7 +39,7 @@ Qantas,Airline,https://jobs.smartrecruiters.com/QantasGroup,smartrecruiters,qant
 SEEK,Marketplace,https://www.seek.com.au/about/careers,smartrecruiters,seek,Also lists Asia roles (JobsDB / Jobstreet)
 
 # Workable
-Rokt,Adtech,https://apply.workable.com/rokt/,workable,rokt,paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+Rokt,Adtech,https://apply.workable.com/rokt/,workable,rokt,
 
 # Teamtailor (slug is the careers site host)
 Nuix,Enterprise software,https://careers.nuix.com/,teamtailor,careers.nuix.com,
@@ -73,7 +73,7 @@ Macquarie,Bank,https://recruitment.macquarie.com/en_US/careers,avature,recruitme
 Linktree,Consumer product,https://jobs.gem.com/linktree,gem,linktree,remote across Australia (its postings say you can work fully remote; checked 1 Dec 2026)
 
 # Workable (more)
-LEAP Legal Software,Legal tech,https://careers.leaplegalsoftware.com/,workable,leap-legal-software,Added 28 Nov; paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+LEAP Legal Software,Legal tech,https://careers.leaplegalsoftware.com/,workable,leap-legal-software,Added 28 Nov
 
 # Employment Hero careers widget (slug is the data-org-id on the careers page)
 Employment Hero,Product / SaaS,https://employmenthero.com/careers/,employmenthero,3cfd1633-4920-488d-be7e-985df4acfd1b,
@@ -103,7 +103,7 @@ Karbon,Product / SaaS,https://job-boards.greenhouse.io/karbon,greenhouse,karbon,
 Procreate,Creative software,https://jobs.lever.co/procreate,lever,procreate,
 Skip Loans,Fintech / Proptech,https://jobs.ashbyhq.com/skip-loans,ashby,skip-loans,
 Sonder,Health tech,https://sonder.io/company/careers/,greenhouse,sonderaustralia,
-Propeller Aero,Construction tech / SaaS,https://www.propelleraero.com/careers/,workable,propeller,Careers page links to Pinpoint; Workable board has the same roles; paused until 2026-12-01 (Workable rate-limiting since 29 Nov)
+Propeller Aero,Construction tech / SaaS,https://www.propelleraero.com/careers/,workable,propeller,Careers page links to Pinpoint; Workable board has the same roles
 THE ICONIC,E-commerce,https://job-boards.greenhouse.io/theiconic,greenhouse,theiconic,
 MONEYME,Fintech / Lending,https://jobs.moneyme.com.au/,teamtailor,jobs.moneyme.com.au,
 SafetyCulture (Mitti),Product / SaaS,https://mitti.com/jobs,ashby,mitti,SafetyCulture rebranded as Mitti
@@ -161,7 +161,7 @@ Slyp,Fintech / Retail tech,https://www.slyp.com.au/careers,,,HiBob (slyp.careers
 Moroku,Fintech / SaaS,https://moroku.com/careers/,,,No job system: roles are plain pages on its own site
 GroupTogether,Consumer product,https://www.linkedin.com/company/grouptogether/jobs/,,,No careers page or job board found; links to its LinkedIn jobs (from its own website)
 Breville,Consumer products,https://brevillegroup.com/careers/,,,Cornerstone (brevillesage.csod.com): its job search needs a session token from the page
-Google (Sydney),Big tech,https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia,google,Sydney,Includes DeepMind and YouTube roles
+Google (Sydney),Big tech,https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia,google,Sydney,Includes DeepMind and YouTube roles; cities: sydney
 Silicon Quantum Computing,Deep tech / Quantum,https://sqc.com/careers,careerspage,sqc.com/careers,Roles listed on its own Webflow careers page
 Workyard,Construction SaaS,https://www.workyard.com/careers,manatal,workyard,Main job list is on Manatal (workyard.careers-page.com); its Ashby board (workyard) had one older non-design role
 TikTok,Consumer / big tech,https://lifeattiktok.com/,,,

@@ -16,7 +16,15 @@ from ..models import Job
 
 NAME = "google"
 BASE = "https://www.google.com/about/careers/applications/jobs/results"
-MAX_PAGES = 25  # 20 jobs a page; Sydney has a few dozen, so this is a safety stop
+MAX_PAGES = 25  # 20 jobs a page; safety stop
+COUNTRY_NAMES = {
+    "AU": "Australia",
+    "CA": "Canada",
+    "GB": "United Kingdom",
+    "NZ": "New Zealand",
+    "SG": "Singapore",
+    "US": "United States",
+}
 
 
 def _slug(title: str) -> str:
@@ -51,13 +59,16 @@ def fetch(slug: str) -> list[Job]:
                 datetime.fromtimestamp(published[0], timezone.utc).date().isoformat()
                 if published and published[0] else None
             )
+            codes = [p[-1] for p in places if p and isinstance(p[-1], str) and p[-1]]
+            # Every country the role is in ("Australia; Singapore"), so each city's filter can match.
+            country = "; ".join(dict.fromkeys(COUNTRY_NAMES.get(c, c) for c in codes))
             found[job_id] = Job(
                 id=job_id,
                 title=title,
                 url=f"{BASE}/{job_id}-{_slug(title)}",
                 locations=locations,
                 remote=False,
-                country="Australia" if any(p and p[-1] == "AU" for p in places) else "",
+                country=country,
                 posted_at=posted,
             )
         if not rows or len(found) >= total:

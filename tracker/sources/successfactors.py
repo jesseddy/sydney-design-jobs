@@ -18,6 +18,15 @@ TITLE_LOC = re.compile(r"^(.*)\s+\(([^()]*)\)\s*$")
 JOB_ID = re.compile(r"/(\d{5,})/?$")
 
 
+def _parse_pub(pub: str | None) -> str | None:
+    if not pub:
+        return None
+    try:
+        return parsedate_to_datetime(pub).isoformat()
+    except (TypeError, ValueError):
+        return None
+
+
 def fetch(slug: str) -> list[Job]:
     root = ET.fromstring(
         get(f"https://{slug}/services/rss/job/?locale=en_US&rows={ROWS}", accept="application/rss+xml")
@@ -36,7 +45,7 @@ def fetch(slug: str) -> list[Job]:
                 title=title.strip(),
                 url=link,
                 locations=[loc] if loc else [],
-                posted_at=parsedate_to_datetime(pub).isoformat() if pub else None,
+                posted_at=_parse_pub(pub),
             )
         )
     return jobs

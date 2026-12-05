@@ -1269,11 +1269,21 @@
   </script>
   <script src="data.js"></script>
   <script>
-    const TZ = "Australia/Sydney";
-    const dateFmt = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", timeZone: TZ });
-    const timeFmt = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: TZ });
-    const rtf = new Intl.RelativeTimeFormat("en-AU", { numeric: "auto" });
+    const CITY = window.JOBS_DATA?.city || {};
+    const CITY_NAME = CITY.name || "Sydney";
+    const TZ = CITY.timezone || "Australia/Sydney";
+    const LOCALE = CITY.locale || "en-AU";
+    const dateFmt = new Intl.DateTimeFormat(LOCALE, { day: "numeric", month: "short", timeZone: TZ });
+    const timeFmt = new Intl.DateTimeFormat(LOCALE, { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: TZ });
+    const rtf = new Intl.RelativeTimeFormat(LOCALE, { numeric: "auto" });
     const OLD_DAYS = 30;
+    const DISPLAY = CITY.display || {};
+    const rxOr = (pat, fallback) => new RegExp(pat || fallback, "i");
+    const STRIP_STATE = rxOr(DISPLAY.strip_states_pattern, "^(nsw|new south wales|vic|victoria|qld|queensland|act|wa|sa|tas)$");
+    const STRIP_COUNTRY = rxOr(DISPLAY.strip_countries_pattern, "^(au|aus|australia)$");
+    const CITY_PRIORITY = rxOr(DISPLAY.city_priority_pattern, "sydney|nsw|new south wales");
+    const REGION_MATCH = rxOr(DISPLAY.region_pattern, "australia|\\bau\\b|\\b(vic|victoria|qld|queensland|tas|tasmania)\\b");
+    const OTHER_COUNTRIES = rxOr(DISPLAY.other_countries_pattern, "united states|\\busa?\\b|united kingdom|\\buk\\b|canada|europe|emea|americas|new zealand|singapore|india|philippines");
 
     function ago(iso) {
       const mins = Math.round((Date.now() - new Date(iso)) / 60000);
@@ -1287,12 +1297,10 @@
     // One place, without the country, state, postcode or "Office" that job systems add:
     // "Sydney, New South Wales, Australia" → "Sydney", "Remote - Remote" → "Remote", "AU - HQ - NSW" → "NSW HQ".
     function tidyPlace(place) {
-      const STATE = /^(nsw|new south wales|vic|victoria|qld|queensland|act|wa|sa|tas)$/i;
-      const COUNTRY = /^(au|aus|australia)$/i;
       const tokens = place.split(/\s+-\s+|,\s*/)
         .map(t => t.replace(/\b\d{4}\b/g, "").replace(/\boffice\b/i, "").trim()).filter(Boolean);
-      const state = tokens.find(t => STATE.test(t.replace(/\s+\d+$/, "")));
-      const kept = [...new Set(tokens.filter(t => !STATE.test(t) && !COUNTRY.test(t) && t !== state))];
+      const state = tokens.find(t => STRIP_STATE.test(t.replace(/\s+\d+$/, "")));
+      const kept = [...new Set(tokens.filter(t => !STRIP_STATE.test(t) && !STRIP_COUNTRY.test(t) && t !== state))];
       if (!kept.length) return place;
       if (kept.length === 1 && /^hq$/i.test(kept[0])) return state ? `${state.toUpperCase().length <= 3 ? state.toUpperCase() : state} HQ` : "HQ";
       return kept.join(", ");
@@ -1300,14 +1308,14 @@
 
     function tidyLocation(loc) {
       const parts = (loc || "").split(";").map(s => s.trim()).filter(Boolean);
-      const isSyd = s => /sydney|nsw|new south wales/i.test(s);
-      // Australian: Sydney, Australia or a state, or "Remote" that doesn't name another country
+      const isTarget = s => CITY_PRIORITY.test(s);
+      // Local region: target city, country/state, or "Remote" that doesn't name another country
       // (so "United States | Remote" isn't shown as remote here).
-      const isAu = s => isSyd(s) || /australia|\bau\b|\b(vic|victoria|qld|queensland|tas|tasmania)\b/i.test(s)
-        || (/remote/i.test(s) && !/united states|\busa?\b|united kingdom|\buk\b|canada|europe|emea|americas|new zealand|singapore|india|philippines/i.test(s));
-      const au = parts.filter(isAu).sort((a, b) => isSyd(b) - isSyd(a));
-      const shown = [...new Set((au.length ? au : parts.slice(0, 1)).map(tidyPlace))];
-      const rest = parts.length - (au.length || 1);
+      const isLocal = s => isTarget(s) || REGION_MATCH.test(s)
+        || (/remote/i.test(s) && !OTHER_COUNTRIES.test(s));
+      const local = parts.filter(isLocal).sort((a, b) => isTarget(b) - isTarget(a));
+      const shown = [...new Set((local.length ? local : parts.slice(0, 1)).map(tidyPlace))];
+      const rest = parts.length - (local.length || 1);
       return shown.join(" / ") + (rest > 0 ? ` +${rest}` : "");
     }
 
@@ -1589,12 +1597,13 @@
     // "–" when the count can't be known: sites only searched for design roles (e.g. Macquarie)
     // and feeds where most jobs have no location.
     const NO_COUNT = "–";
-    const NO_COUNT_HINT = "Total Sydney job count isn’t available for this company";
+    const NO_COUNT_HINT = `Total ${CITY_NAME} job count isn’t available for this company`;
     function sydneyCount(c) {
       if (!c.tracked) return "";
       if (c.search_only || c.count_unknown) return NO_COUNT;
-      if (c.sydney_jobs == null) return "";
-      return c.sydney_jobs ? `${c.sydney_jobs} job${c.sydney_jobs === 1 ? "" : "s"}` : "no jobs";
+      const n = c.city_jobs ?? c.sydney_jobs;
+      if (n == null) return "";
+      return n ? `${n} job${n === 1 ? "" : "s"}` : "no jobs";
     }
     function companySub(c) {
       const count = sydneyCount(c);
@@ -1766,7 +1775,7 @@
     // The site's public address, for the "Get updates" prompt and feed link. Set it when the site
     // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
     // sheet shows a placeholder, never this computer's file path or localhost.
-    const PUBLIC_URL = "https://jesseddy.github.io/sydney-design-jobs/";
+    const PUBLIC_URL = CITY.site_url || "https://jesseddy.github.io/sydney-design-jobs/";
 
     // "Get updates": the prompt and feed link, with Copy buttons that say "Copied" for a moment.
     function setupUpdates() {

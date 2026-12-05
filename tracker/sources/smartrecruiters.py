@@ -23,7 +23,7 @@ def fetch(slug: str) -> list[Job]:
                     id=str(j["id"]),
                     title=j["name"].strip(),
                     url=f"https://jobs.smartrecruiters.com/{slug}/{j['id']}",
-                    locations=[loc.get("fullLocation") or loc.get("city") or ""],
+                    locations=[l for l in [loc.get("fullLocation") or loc.get("city") or ""] if l],
                     remote=bool(loc.get("remote")),
                     country=loc.get("country") or "",
                     posted_at=j.get("releasedDate"),

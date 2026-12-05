@@ -1,0 +1,32 @@
+{
+  "default": "sydney",
+  "cities": [
+    {
+      "id": "sydney",
+      "name": "Sydney",
+      "title": "Sydney Product Design Jobs",
+      "country": "Australia",
+      "country_codes": ["au", "aus", "australia"],
+      "country_pattern": "\\b(australia|aus|au|anz)\\b",
+      "country_states_pattern": "\\b(nsw|vic|victoria|qld|queensland|tas|tasmania)\\b",
+      "city_pattern": "\\b(sydney|nsw|new\\s+south\\s+wales|parramatta|barangaroo|surry\\s+hills|chatswood|macquarie\\s+park)\\b",
+      "country_level_pattern": "\\b(australia|aus|au|anz|multiple\\s+locations|various\\s+locations|various|nationwide|national)\\b",
+      "remote_note_phrase": "remote across australia",
+      "remote_label": "Remote, Australia",
+      "timezone": "Australia/Sydney",
+      "locale": "en-AU",
+      "rss_language": "en-au",
+      "site_url": "https://jesseddy.github.io/sydney-design-jobs",
+      "data_dir": "data",
+      "site_dir": "site",
+      "count_field_prefix": "sydney",
+      "display": {
+        "strip_states_pattern": "^(nsw|new south wales|vic|victoria|qld|queensland|act|wa|sa|tas)$",
+        "strip_countries_pattern": "^(au|aus|australia)$",
+        "city_priority_pattern": "sydney|nsw|new south wales",
+        "region_pattern": "australia|\\bau\\b|\\b(vic|victoria|qld|queensland|tas|tasmania)\\b",
+        "other_countries_pattern": "united states|\\busa?\\b|united kingdom|\\buk\\b|canada|europe|emea|americas|new zealand|singapore|india|philippines"
+      }
+    }
+  ]
+}

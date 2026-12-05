@@ -5,3 +5,8 @@ schedule/tracker.log
 
 # Jess’s private checklist: kept on this Mac only, never published
 TODO.md
+
+# Local deployment secrets (never commit)
+.env
+deploy/fedora/.env
+deploy/macos/.env

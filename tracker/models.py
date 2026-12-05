@@ -1,6 +1,13 @@
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from .cities import City
+
+_CITIES_NOTE = re.compile(r"\bcities\s*:\s*([a-z0-9_,\s-]+?)(?:;|\||$)", re.I)
 
 
 @dataclass
@@ -12,7 +19,7 @@ class Job:
     url: str
     locations: list[str] = field(default_factory=list)
     remote: bool = False  # True only when the feed says fully remote
-    country: str = ""  # ISO code or country name, if the feed gives one
+    country: str = ""  # ISO code or country name, if the feed gives one ("; " between several)
     posted_at: str | None = None  # the company's own posting date, ISO 8601
     updated_at: str | None = None  # when the company last updated the posting, if that's all the feed gives
 
@@ -30,11 +37,23 @@ class Company:
     def tracked(self) -> bool:
         return bool(self.system)
 
+    def remote_in(self, city: City) -> bool:
+        """True when the company's notes mark it as remote across the city's country."""
+        return bool(city.remote_note_phrase) and city.remote_note_phrase in self.notes.lower()
+
     @property
-    def remote_au(self) -> bool:
-        """'remote across Australia' in the notes: the company lets people work remotely anywhere
-        in Australia, even when a posting only names a city (e.g. Linktree's Melbourne roles)."""
-        return "remote across australia" in self.notes.lower()
+    def cities_scope(self) -> frozenset[str] | None:
+        """Optional 'cities: sydney, melbourne' tag in notes restricting which boards list this
+        company (useful for location-specific slugs like Google (Sydney)). None means all cities."""
+        m = _CITIES_NOTE.search(self.notes)
+        if not m:
+            return None
+        ids = {part.strip().lower() for part in m.group(1).split(",") if part.strip()}
+        return frozenset(ids) if ids else None
+
+    def applies_to(self, city: City) -> bool:
+        scope = self.cities_scope
+        return scope is None or city.id in scope
 
     @property
     def key(self) -> str:

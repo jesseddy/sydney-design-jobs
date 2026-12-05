@@ -48,7 +48,7 @@ def fetch(slug: str) -> list[Job]:
             title=(j.get("title") or "").strip(),
             url=f"https://jobs.employmenthero.com/jobs/{j['id']}",
             locations=[loc] if loc else [],
-            remote="remote" in workplace,
+            remote="remote" in workplace and "hybrid" not in workplace,
             country="Australia" if AU_PLACE.search(loc) else "",
             posted_at=_date(j.get("created_at")),
         )

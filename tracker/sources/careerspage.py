@@ -67,18 +67,21 @@ def fetch(slug: str) -> list[Job]:
         locations = _locations(info)
         address = (info.get("jobLocation") or {})
         address = address[0] if isinstance(address, list) and address else address
-        country = ((address.get("address") or {}).get("addressCountry") or "") if isinstance(address, dict) else ""
-        au = country.upper() in ("AU", "AUS", "AUSTRALIA")
-        if not locations and au:
+        raw_country = ((address.get("address") or {}).get("addressCountry") or "") if isinstance(address, dict) else ""
+        if isinstance(raw_country, dict):
+            raw_country = raw_country.get("name") or ""
+        raw_country = raw_country.strip()
+        country = "Australia" if raw_country.upper() in ("AU", "AUS", "AUSTRALIA") else raw_country
+        if not locations and country:
             city = _org_city(page)
-            locations = [f"{city}, Australia"] if city else ["Australia"]
+            locations = [f"{city}, {country}"] if city else [country]
         ident = (info.get("identifier") or {}).get("value") if isinstance(info.get("identifier"), dict) else None
         jobs.append(Job(
             id=str(ident or urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]),
             title=title,
             url=url,
             locations=locations,
-            country="Australia" if au else "",
+            country=country,
             posted_at=(info.get("datePosted") or "")[:10] or None,
         ))
     return jobs

@@ -1,8 +1,12 @@
-"""Which postings count as Sydney design roles. Edit the word lists here to tune it."""
+"""Which postings count as design roles for a given city.
+
+Title rules are city-independent; location rules come from cities.json (see tracker/cities.py).
+"""
 from __future__ import annotations
 
 import re
 
+from .cities import City, default_city
 from .models import Job
 
 # A title matching any of these is a design role (unless it's an engineering title).
@@ -48,16 +52,8 @@ NEVER_DESIGN = re.compile(
 ENGINEERING = re.compile(r"\b(engineer|engineering|developer|architect)\b", re.I)
 DESIGN_ENGINEER = re.compile(r"\bdesign\s+engineer", re.I)
 
-SYDNEY = re.compile(
-    r"\b(sydney|nsw|new\s+south\s+wales|parramatta|barangaroo|surry\s+hills|chatswood|macquarie\s+park)\b",
-    re.I,
-)
-AUSTRALIA = re.compile(r"\b(australia|aus|au|anz)\b", re.I)
 REMOTE = re.compile(r"\bremote\b", re.I)
-COUNTRY_LEVEL_WORDS = re.compile(
-    r"\b(australia|aus|au|anz|multiple\s+locations|various\s+locations|various|nationwide|national)\b",
-    re.I,
-)
+UNKNOWN_LOCATION = re.compile(r"^\s*(\d+\s+locations?)?\s*$", re.I)
 
 
 def is_design_title(title: str) -> bool:
@@ -70,40 +66,42 @@ def is_design_title(title: str) -> bool:
     return bool(GENERIC_DESIGNER.search(title)) and not NOT_PRODUCT_DESIGN.search(title)
 
 
-def is_sydney_or_remote_au(job: Job) -> bool:
+def _country_matches(job: Job, city: City) -> bool:
+    """True when the feed's own country field (one, or several separated by ";") is the city's."""
+    return any(part.strip().lower() in city.country_codes for part in job.country.split(";"))
+
+
+def in_city_or_remote(job: Job, city: City) -> bool:
+    """True when the job is in the target city, remote in the city's country, or listed at
+    country level only."""
     text = " | ".join(job.locations)
-    if SYDNEY.search(text):
+    if city.city_pattern.search(text):
         return True
-    in_au = bool(AUSTRALIA.search(text)) or job.country.strip().lower() in ("au", "aus", "australia")
-    if not in_au:
+    in_ctry = bool(city.country_pattern.search(text)) or _country_matches(job, city)
+    if not in_ctry:
         return False
     if job.remote:
         return True
-    # "Remote" only counts when it's in the same location as Australia, so
+    # "Remote" only counts when it's in the same location entry as the country, so
     # "Melbourne, Australia; United States | Remote" isn't read as remote in Australia.
-    if any(REMOTE.search(l) and AUSTRALIA.search(l) for l in job.locations):
+    if any(REMOTE.search(l) and city.country_pattern.search(l) for l in job.locations):
         return True
     # Keep roles listed at country level only ("Australia", "Multiple Locations, Australia"),
     # since the city is unknown. Drop ones naming some other place (e.g. "Richmond").
     if not text.strip():
         return False  # no location at all (e.g. some Workday lists): can't tell
-    leftover = COUNTRY_LEVEL_WORDS.sub(" ", text)
+    leftover = city.country_level_pattern.sub(" ", text)
     return not re.search(r"\w", leftover)
 
 
-# Australian states that can't be mistaken for somewhere else (not WA, SA or ACT: WA is also
-# Washington in US listings).
-AU_STATE = re.compile(r"\b(nsw|vic|victoria|qld|queensland|tas|tasmania)\b", re.I)
-
-
-def in_australia(job: Job) -> bool:
-    """True when any of the job's locations is in Australia."""
+def in_country(job: Job, city: City) -> bool:
+    """True when any of the job's locations is in the city's country."""
     text = " | ".join(job.locations)
-    return bool(SYDNEY.search(text) or AUSTRALIA.search(text) or AU_STATE.search(text)) \
-        or job.country.strip().lower() in ("au", "aus", "australia")
-
-
-UNKNOWN_LOCATION = re.compile(r"^\s*(\d+\s+locations?)?\s*$", re.I)
+    state_match = bool(city.country_states_pattern and city.country_states_pattern.search(text))
+    return (
+        bool(city.city_pattern.search(text) or city.country_pattern.search(text) or state_match)
+        or _country_matches(job, city)
+    )
 
 
 def location_unknown(job: Job) -> bool:
@@ -111,5 +109,15 @@ def location_unknown(job: Job) -> bool:
     return all(UNKNOWN_LOCATION.match(l) for l in job.locations) if job.locations else True
 
 
-def matches(job: Job) -> bool:
-    return is_design_title(job.title) and is_sydney_or_remote_au(job)
+def is_sydney_or_remote_au(job: Job) -> bool:
+    """Backwards-compatible alias for the default city (Sydney)."""
+    return in_city_or_remote(job, default_city())
+
+
+def in_australia(job: Job) -> bool:
+    """Backwards-compatible alias for the default city's country (Australia)."""
+    return in_country(job, default_city())
+
+
+def matches(job: Job, city: City | None = None) -> bool:
+    return is_design_title(job.title) and in_city_or_remote(job, city or default_city())

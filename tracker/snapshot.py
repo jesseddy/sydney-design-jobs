@@ -21,25 +21,35 @@ from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
 
+from .cities import City, default_city, load_cities
+
 SYDNEY = ZoneInfo("Australia/Sydney")
 ROOT = Path(__file__).resolve().parent.parent
 DAILY = ROOT / "data" / "daily.csv"
 DAILY_COMPANIES = ROOT / "data" / "daily_companies.csv"
 
-DAILY_FIELDS = [
-    "date", "checked_at", "source",
-    # Design roles only (what the board lists)
-    "open_design_roles", "open_design_lead", "open_design_staff", "open_design_senior", "open_design_designer",
-    "new_design_roles", "closed_design_roles", "companies_hiring_designers", "median_days_design_open",
-    # All roles in Sydney, of every kind, at the companies we track (live runs only; blank on
-    # backfilled days). design_share_of_sydney_pct only counts companies whose total is known.
-    "all_sydney_roles", "companies_with_sydney_count", "design_share_of_sydney_pct",
-    # The hypothesis: days from a design role's own posted date to when we first saw it
-    "median_days_to_first_seen",
-    # Context for reading trends
-    "companies_tracked", "companies_paused", "companies_failing",
-]
-COMPANY_FIELDS = ["date", "company", "status", "all_sydney_roles", "all_sydney_roles_is_minimum", "open_design_roles"]
+
+def fields_for(prefix: str) -> tuple[list[str], list[str]]:
+    daily_fields = [
+        "date", "checked_at", "source",
+        # Design roles only (what the board lists)
+        "open_design_roles", "open_design_lead", "open_design_staff", "open_design_senior", "open_design_designer",
+        "new_design_roles", "closed_design_roles", "companies_hiring_designers", "median_days_design_open",
+        # All roles in the city, of every kind, at the companies we track (live runs only).
+        f"all_{prefix}_roles", f"companies_with_{prefix}_count", f"design_share_of_{prefix}_pct",
+        # The hypothesis: days from a design role's own posted date to when we first saw it
+        "median_days_to_first_seen",
+        # Context for reading trends
+        "companies_tracked", "companies_paused", "companies_failing",
+    ]
+    company_fields = [
+        "date", "company", "status",
+        f"all_{prefix}_roles", f"all_{prefix}_roles_is_minimum", "open_design_roles",
+    ]
+    return daily_fields, company_fields
+
+
+DAILY_FIELDS, COMPANY_FIELDS = fields_for("sydney")
 
 # Same levels as the page's chips (site/index.html, LEVELS). First match wins.
 LEVELS = [
@@ -57,13 +67,17 @@ def parse_ts(s: str | None) -> datetime | None:
     return datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
 
 
+def local_day(ts: datetime, tz: ZoneInfo = SYDNEY) -> date:
+    return ts.astimezone(tz).date()
+
+
 def sydney_day(ts: datetime) -> date:
-    return ts.astimezone(SYDNEY).date()
+    return local_day(ts, SYDNEY)
 
 
-def role_numbers(jobs: list[dict], day: date) -> dict:
-    """Role counts as at the end of a Sydney day, worked out from jobs.json alone."""
-    end = datetime.combine(day + timedelta(days=1), time(), SYDNEY)
+def role_numbers(jobs: list[dict], day: date, tz: ZoneInfo = SYDNEY) -> dict:
+    """Role counts as at the end of a local day, worked out from jobs.json alone."""
+    end = datetime.combine(day + timedelta(days=1), time(), tz)
 
     def open_at_end(j):
         first, closed = parse_ts(j["first_seen"]), parse_ts(j.get("closed_at"))
@@ -71,8 +85,8 @@ def role_numbers(jobs: list[dict], day: date) -> dict:
 
     open_jobs = [j for j in jobs if open_at_end(j)]
     # "New" leaves out roles that were already up the first time we checked a company.
-    new = [j for j in jobs if not j.get("seeded") and sydney_day(parse_ts(j["first_seen"])) == day]
-    closed = [j for j in jobs if j.get("closed_at") and sydney_day(parse_ts(j["closed_at"])) == day]
+    new = [j for j in jobs if not j.get("seeded") and local_day(parse_ts(j["first_seen"]), tz) == day]
+    closed = [j for j in jobs if j.get("closed_at") and local_day(parse_ts(j["closed_at"]), tz) == day]
 
     levels = {name: 0 for name in ("lead", "staff", "senior", "designer")}
     for j in open_jobs:
@@ -81,11 +95,11 @@ def role_numbers(jobs: list[dict], day: date) -> dict:
     # Age uses the role's own posted date when there is one, otherwise when we first saw it.
     ages = []
     for j in open_jobs:
-        start = date.fromisoformat(j["posted_at"][:10]) if j.get("posted_at") else sydney_day(parse_ts(j["first_seen"]))
+        start = date.fromisoformat(j["posted_at"][:10]) if j.get("posted_at") else local_day(parse_ts(j["first_seen"]), tz)
         ages.append((day - start).days)
 
     lags = [
-        (sydney_day(parse_ts(j["first_seen"])) - date.fromisoformat(j["posted_at"][:10])).days
+        (local_day(parse_ts(j["first_seen"]), tz) - date.fromisoformat(j["posted_at"][:10])).days
         for j in new if j.get("posted_at")
     ]
     return {
@@ -110,6 +124,7 @@ def read_rows(path: Path) -> list[dict]:
 
 
 def write_rows(path: Path, fields: list[str], rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     rows.sort(key=lambda r: (r["date"], r.get("company", "").lower()))
     with path.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -122,81 +137,136 @@ def replace_day(path: Path, fields: list[str], day: str, new_rows: list[dict]) -
     write_rows(path, fields, rows)
 
 
-def record(companies, db: dict, status: dict, paused_keys: set[str], checked_at: str) -> None:
+def record(
+    companies,
+    db: dict,
+    status: dict,
+    paused_keys: set[str],
+    checked_at: str,
+    *,
+    skipped_keys: set[str] | None = None,
+    city: City | None = None,
+) -> None:
     """Save today's snapshot. Called at the end of every full tracker run."""
-    day = sydney_day(parse_ts(checked_at))
-    tracked = [c for c in companies if c.tracked]
+    active_city = city or default_city()
+    tz = ZoneInfo(active_city.timezone)
+    prefix = active_city.count_field_prefix
+    daily_fields, company_fields = fields_for(prefix)
+    daily_path = active_city.daily_csv if city is not None else DAILY
+    daily_companies_path = active_city.daily_companies_csv if city is not None else DAILY_COMPANIES
+
+    all_col = f"all_{prefix}_roles"
+    min_col = f"all_{prefix}_roles_is_minimum"
+    count_col = f"companies_with_{prefix}_count"
+    share_col = f"design_share_of_{prefix}_pct"
+
+    day = local_day(parse_ts(checked_at), tz)
+    day_str = day.isoformat()
+    skipped_keys = skipped_keys or set()
+    tracked = [c for c in companies if c.tracked and c.applies_to(active_city)]
+
+    # If some systems were skipped on this host (SKIP_SYSTEMS), preserve any "ok" rows already
+    # recorded today by another host so a fallback run doesn't wipe out their daily counts.
+    prev_today = {
+        r["company"]: r
+        for r in read_rows(daily_companies_path)
+        if r.get("date") == day_str and r.get("status") == "ok"
+    }
 
     company_rows = []
     for c in tracked:
-        state = ("paused" if c.key in paused_keys
+        if c.key in skipped_keys and c.name in prev_today:
+            prev = prev_today[c.name]
+            company_rows.append({
+                "date": day_str,
+                "company": c.name,
+                "status": "ok",
+                all_col: int(prev[all_col]) if prev.get(all_col, "") != "" else "",
+                min_col: prev.get(min_col, ""),
+                "open_design_roles": int(prev["open_design_roles"]) if prev.get("open_design_roles", "") != "" else "",
+            })
+            continue
+        state = ("paused" if (c.key in paused_keys or c.key in skipped_keys)
                  else "failed" if status.get(c.key, {}).get("consecutive_failures") else "ok")
         # Counts only come from a check that worked today; paused or failed companies are left blank
         # rather than repeating old numbers.
         st = status.get(c.key, {}) if state == "ok" else {}
+        city_jobs = st.get("city_jobs") if "city_jobs" in st else st.get("sydney_jobs")
+        city_jobs_min = st.get("city_jobs_min") if "city_jobs_min" in st else st.get("sydney_jobs_min")
         company_rows.append({
-            "date": day.isoformat(),
+            "date": day_str,
             "company": c.name,
             "status": state,
-            "all_sydney_roles": "" if st.get("sydney_jobs") is None else st["sydney_jobs"],
-            "all_sydney_roles_is_minimum": "yes" if st.get("sydney_jobs_min") else "",
+            all_col: "" if city_jobs is None else city_jobs,
+            min_col: "yes" if city_jobs_min else "",
             "open_design_roles": "" if st.get("design_jobs") is None else st["design_jobs"],
         })
 
-    # Design share only counts companies whose Sydney total is known, so unknowns don't skew it.
-    known = [r for r in company_rows if r["all_sydney_roles"] != "" and r["open_design_roles"] != ""]
-    total = sum(r["all_sydney_roles"] for r in known)
+    # Design share only counts companies whose city total is known, so unknowns don't skew it.
+    known = [r for r in company_rows if r[all_col] != "" and r["open_design_roles"] != ""]
+    total = sum(r[all_col] for r in known)
     design = sum(r["open_design_roles"] for r in known)
 
     row = {
-        "date": day.isoformat(),
+        "date": day_str,
         "checked_at": checked_at,
         "source": "live",
-        **role_numbers(db["jobs"], day),
-        "all_sydney_roles": total if known else "",
-        "companies_with_sydney_count": len(known),
-        "design_share_of_sydney_pct": round(100 * design / total, 2) if total else "",
+        **role_numbers(db["jobs"], day, tz),
+        all_col: total if known else "",
+        count_col: len(known),
+        share_col: round(100 * design / total, 2) if total else "",
         "companies_tracked": len(tracked),
         "companies_paused": sum(r["status"] == "paused" for r in company_rows),
         "companies_failing": sum(r["status"] == "failed" for r in company_rows),
     }
-    replace_day(DAILY, DAILY_FIELDS, day.isoformat(), [row])
-    replace_day(DAILY_COMPANIES, COMPANY_FIELDS, day.isoformat(), company_rows)
+    replace_day(daily_path, daily_fields, day_str, [row])
+    replace_day(daily_companies_path, company_fields, day_str, company_rows)
 
 
-def backfill(jobs_path: Path) -> list[str]:
+def backfill(jobs_path: Path, *, city: City | None = None) -> list[str]:
     """Rebuild role numbers for past days without a live row. Never overwrites a live row."""
+    active_city = city or default_city()
+    tz = ZoneInfo(active_city.timezone)
+    daily_fields, _ = fields_for(active_city.count_field_prefix)
+    daily_path = active_city.daily_csv if city is not None else DAILY
+
     db = json.loads(jobs_path.read_text())
     starts = [parse_ts(c["first_checked"]) for c in db["companies"].values()]
     if not starts:
         return []
-    today = datetime.now(SYDNEY).date()
-    rows = [r for r in read_rows(DAILY) if r["source"] != "backfilled"]
+    today = datetime.now(tz).date()
+    rows = [r for r in read_rows(daily_path) if r["source"] != "backfilled"]
     live = {r["date"] for r in rows}
     added = []
-    day = min(sydney_day(s) for s in starts)
+    day = min(local_day(s, tz) for s in starts)
     while day < today:
         if day.isoformat() not in live:
             # Companies we had started checking by the end of that day, so jumps from adding
             # companies can be told apart from jumps in hiring.
-            end = datetime.combine(day + timedelta(days=1), time(), SYDNEY)
+            end = datetime.combine(day + timedelta(days=1), time(), tz)
             rows.append({
                 "date": day.isoformat(), "source": "backfilled",
-                **role_numbers(db["jobs"], day),
+                **role_numbers(db["jobs"], day, tz),
                 "companies_tracked": sum(s < end for s in starts),
             })
             added.append(day.isoformat())
         day += timedelta(days=1)
-    write_rows(DAILY, DAILY_FIELDS, rows)
+    write_rows(daily_path, daily_fields, rows)
     return added
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--backfill", action="store_true", help="add role numbers for past days from jobs.json")
+    ap.add_argument("--city", help="city id from cities.json (default: default city)")
     args = ap.parse_args()
     if args.backfill:
-        added = backfill(ROOT / "data" / "jobs.json")
-        print(f"Added {len(added)} day(s): {', '.join(added) or 'none'}")
+        cities, default_id = load_cities()
+        target_id = (args.city or default_id).lower()
+        target = next((c for c in cities if c.id == target_id), None)
+        if target is None:
+            raise SystemExit(f"Unknown city: {target_id!r}")
+        added = backfill(target.jobs_json, city=target)
+        print(f"Added {len(added)} day(s) for {target.name}: {', '.join(added) or 'none'}")
     else:
         ap.print_help()

@@ -24,6 +24,35 @@ NOT_JOBS = {"search", "alerts", "favourites", "saved"}
 ATTRAX_ID = re.compile(r"-jid-(\d+)$")
 LD_JSON = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', re.S)
 STATES = {"nsw", "vic", "qld", "wa", "sa", "tas", "act", "nt", "nz", "au"}
+TLD_COUNTRY = {
+    ".au": "Australia",
+    ".nz": "New Zealand",
+    ".uk": "United Kingdom",
+    ".ca": "Canada",
+    ".sg": "Singapore",
+}
+
+
+def _host_country(host: str) -> str:
+    h = host.lower().split("/", 1)[0].split(":", 1)[0].rstrip(".")  # slug may include a path
+    for suffix, name in TLD_COUNTRY.items():
+        if h.endswith(suffix):
+            return name
+    return ""
+
+
+def _country(info: dict) -> str:
+    places = info.get("jobLocation") or []
+    places = places if isinstance(places, list) else [places]
+    for p in places:
+        a = (p.get("address") or {}) if isinstance(p, dict) else {}
+        c = a.get("addressCountry")
+        if isinstance(c, dict):
+            c = c.get("name") or ""
+        c = (c or "").strip()
+        if c:
+            return "Australia" if c.upper() in ("AU", "AUS", "AUSTRALIA") else c
+    return ""
 
 
 def _words(text: str) -> str:
@@ -92,17 +121,19 @@ def _job_urls(host: str) -> list[str]:
 
 def fetch(slug: str) -> list[Job]:
     jobs = []
+    default_country = _host_country(slug)
     for url in _job_urls(slug):
         slug_text = JOB_PATH.search(url).group(1)
         attrax = ATTRAX_ID.search(slug_text)
         jid = attrax.group(1) if attrax else slug_text
         title, place = _rough(ATTRAX_ID.sub("", slug_text))
-        job = Job(id=jid, title=title, url=url, locations=[place] if place else [], country="Australia")
+        job = Job(id=jid, title=title, url=url, locations=[place] if place else [], country=default_country)
         if is_design_title(title):
             info = _job_posting(get(url, accept="text/html").decode("utf-8", "replace"))
             if info:
                 job.title = html.unescape(info.get("title") or title).strip()
                 job.locations = _locations(info) or job.locations
+                job.country = _country(info) or job.country
                 job.posted_at = info.get("datePosted")
         jobs.append(job)
     return jobs
