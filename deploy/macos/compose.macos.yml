@@ -1,0 +1,16 @@
+# macOS (Colima) production override:
+# - Mounts the repo-scoped SSH deploy key read-only at /run/secrets/deploy_key.
+# - Loads runtime settings (PUSH=1, HEALTHCHECK_URL, etc.) from deploy/macos/.env.
+# Always run with --env-file deploy/macos/.env as well (deploy/macos/run-hourly.sh does): compose
+# fills in ${SSH_KEY_PATH} below from the shell or --env-file, never from env_file:.
+# No SELinux labels (:Z) or HOST_UID here: Colima's shared folders already map files the
+# container writes back to your Mac user.
+
+services:
+  tracker:
+    env_file:
+      - deploy/macos/.env
+    volumes:
+      - ${SSH_KEY_PATH:-~/.ssh/sydney_design_jobs_deploy}:/run/secrets/deploy_key:ro
+    environment:
+      PUSH: "${PUSH:-1}"

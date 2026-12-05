@@ -1,0 +1,22 @@
+# Local development / testing with colima or Docker Desktop:
+#   docker compose build
+#   docker compose run --rm tracker --dry-run --only canva
+#   docker compose run --rm tracker --dry-run --workday
+#   docker compose run --rm --entrypoint python3 tracker -m unittest discover -s tests -v
+#
+# For production on the Fedora iMac, layer deploy/fedora/compose.fedora.yml on top:
+#   docker compose -f docker-compose.yml -f deploy/fedora/compose.fedora.yml run --rm tracker
+
+services:
+  tracker:
+    build: .
+    image: sydney-design-jobs:latest
+    working_dir: /repo
+    volumes:
+      - .:/repo
+    environment:
+      PUSH: "${PUSH:-0}"
+      SITE_URL: "${SITE_URL:-https://jesseddy.github.io/sydney-design-jobs}"
+      SKIP_SYSTEMS: "${SKIP_SYSTEMS:-}"
+      HEALTHCHECK_URL: "${HEALTHCHECK_URL:-}"
+      ALERT_WEBHOOK_URL: "${ALERT_WEBHOOK_URL:-}"

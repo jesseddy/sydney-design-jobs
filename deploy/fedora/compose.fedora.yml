@@ -1,0 +1,16 @@
+# Fedora Linux production override:
+# - Uses :Z on bind mounts for SELinux compatibility.
+# - Mounts the repo-scoped SSH deploy key read-only at /run/secrets/deploy_key.
+# - Loads runtime settings (PUSH=1, HEALTHCHECK_URL, etc.) from deploy/fedora/.env.
+# Always run with --env-file deploy/fedora/.env as well: compose fills in ${SSH_KEY_PATH} below
+# from the shell or --env-file, never from env_file:.
+
+services:
+  tracker:
+    env_file:
+      - deploy/fedora/.env
+    volumes:
+      - .:/repo:Z
+      - ${SSH_KEY_PATH:-~/.ssh/sydney_design_jobs_deploy}:/run/secrets/deploy_key:ro,Z
+    environment:
+      PUSH: "${PUSH:-1}"

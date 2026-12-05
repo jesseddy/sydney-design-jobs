@@ -1,0 +1,13 @@
+[Unit]
+Description=Sydney Design Jobs tracker run
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+User=YOUR_USER
+WorkingDirectory=/home/YOUR_USER/sydney-design-jobs
+TimeoutStartSec=15min
+ExecStart=/usr/bin/docker compose --env-file deploy/fedora/.env -f docker-compose.yml -f deploy/fedora/compose.fedora.yml run --rm tracker
+StandardOutput=journal
+StandardError=journal

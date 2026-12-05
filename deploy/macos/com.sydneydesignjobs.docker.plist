@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Runs the tracker in Docker (Colima) at 17 minutes past every hour. If the Mac was asleep
+  then, it runs once when it wakes. Install and remove with deploy/macos/install.sh and
+  deploy/macos/uninstall.sh, which fill in __PROJECT_DIR__ and __LOG__.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.sydneydesignjobs.docker</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__PROJECT_DIR__/deploy/macos/run-hourly.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>__PROJECT_DIR__</string>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Minute</key>
+    <integer>17</integer>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>__LOG__</string>
+  <key>StandardErrorPath</key>
+  <string>__LOG__</string>
+</dict>
+</plist>

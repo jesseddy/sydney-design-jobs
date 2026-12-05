@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Sydney Design Jobs tracker every hour
+
+[Timer]
+OnCalendar=*:17:00
+RandomizedDelaySec=60
+Persistent=true
+Unit=sydney-design-jobs.service
+
+[Install]
+WantedBy=timers.target
