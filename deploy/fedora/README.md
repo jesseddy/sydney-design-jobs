@@ -40,7 +40,7 @@ GIT_SSH_COMMAND="ssh -i ~/.ssh/sydney_design_jobs_deploy -o IdentitiesOnly=yes" 
 cd ~/sydney-design-jobs
 ```
 
-Treat this clone as the machine's own: don't edit files in it. Each run rebases it onto GitHub's `main` before checking feeds, and stops with an alert if that fails.
+Treat this clone as the machine's own: don't edit files in it. Each run rebases it onto GitHub's `main` before checking feeds, and stops with an alert if that fails. Develop in a separate clone (on this machine or another), and push from there; the runner picks up your changes on its next run.
 
 ## 3. Configure and build
 

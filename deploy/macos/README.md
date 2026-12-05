@@ -61,7 +61,16 @@ GIT_SSH_COMMAND="ssh -i ~/.ssh/sydney_design_jobs_deploy -o IdentitiesOnly=yes" 
 cd ~/sydney-design-jobs
 ```
 
-Treat this clone as the machine's own: don't edit files in it. Each run rebases it onto GitHub's `main` before checking feeds, and stops with an alert if that fails. Use another clone (or another Mac) for development.
+**This clone is the runner's, not yours.** Don't edit files in it. Each run rebases it onto GitHub's `main` before checking feeds, and stops with an alert if that fails.
+
+If you also develop on this Mac, keep two separate clones:
+
+| Clone | Used for | How it gets changes |
+| --- | --- | --- |
+| `~/sydney-design-jobs` (above) | The hourly runner only | Pulls `main` at the start of every run; pushes the feed results |
+| e.g. `~/Developer/sydney-design-jobs` | Your edits | You commit and push as usual, and `git pull` to fetch the runner's hourly commits |
+
+Don't point the runner at your development clone. A run would rebase onto `main` underneath your work in progress, and would commit or fail on your uncommitted changes. Your pushed changes reach the runner on its next run.
 
 ## 4. Configure and test
 
