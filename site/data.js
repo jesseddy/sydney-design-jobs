@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-04T20:34:16Z",
+  "checked_at": "2026-12-05T00:49:46Z",
   "companies": [
     {
       "name": "ABC",
@@ -517,7 +517,7 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
@@ -1297,7 +1297,7 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "sydney_jobs": 88,
+      "sydney_jobs": 89,
       "sydney_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,

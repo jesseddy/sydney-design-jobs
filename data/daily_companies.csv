@@ -489,7 +489,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-05,Deputy,ok,0,,0
 2026-12-05,Domain (CoStar),paused,,,
 2026-12-05,Dovetail,ok,2,,0
-2026-12-05,Employment Hero,ok,24,,0
+2026-12-05,Employment Hero,failed,,,
 2026-12-05,Endeavour Group,ok,98,,0
 2026-12-05,Envato,ok,6,,2
 2026-12-05,Eucalyptus,ok,19,,1
@@ -500,7 +500,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-05,HCF,paused,,,
 2026-12-05,Heidi Health,ok,3,,0
 2026-12-05,hipages,ok,4,,0
-2026-12-05,IAG,ok,15,,1
+2026-12-05,IAG,ok,14,,1
 2026-12-05,Immutable,ok,3,,0
 2026-12-05,Iress,paused,,,
 2026-12-05,Judo Bank,ok,5,,0
@@ -554,7 +554,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-05,Thoughtworks,ok,0,,0
 2026-12-05,Tyro,ok,8,,0
 2026-12-05,Weel,ok,5,,1
-2026-12-05,Westpac,ok,88,,1
+2026-12-05,Westpac,ok,89,,1
 2026-12-05,Woolworths Group,ok,14,,0
 2026-12-05,Workyard,ok,2,,1
 2026-12-05,Xero,ok,28,,0
