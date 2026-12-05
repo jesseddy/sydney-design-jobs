@@ -209,8 +209,8 @@
   },
   "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
     "name": "Employment Hero",
-    "consecutive_failures": 1,
-    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0
