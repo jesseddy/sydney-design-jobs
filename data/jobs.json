@@ -379,9 +379,30 @@
     "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
       "name": "Telstra",
       "first_checked": "2026-12-01T02:13:14Z"
+    },
+    "teamtailor:fabricgroup-1734393624.teamtailor.com": {
+      "name": "Fabric Group",
+      "first_checked": "2026-12-06T01:17:12Z"
+    },
+    "ashby:openai-deployment-company": {
+      "name": "OpenAI Deploy Co.",
+      "first_checked": "2026-12-06T01:17:12Z"
     }
   },
   "jobs": [
+    {
+      "id": "teamtailor:fabricgroup-1734393624.teamtailor.com:926a1f59-b381-407e-89d1-db67b12c245a",
+      "company": "Fabric Group",
+      "title": "Senior Experience Designer",
+      "location": "Sydney",
+      "url": "https://fabricgroup-1734393624.teamtailor.com/jobs/8794577-senior-experience-designer",
+      "posted_at": "2026-11-25T22:58:03+11:00",
+      "updated_at": null,
+      "first_seen": "2026-12-06T01:17:12Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "teamtailor"
+    },
     {
       "id": "smartrecruiters:qantasgroup:6000000001629540",
       "company": "Qantas",

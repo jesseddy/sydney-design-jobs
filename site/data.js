@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-06T00:57:17Z",
+  "checked_at": "2026-12-06T01:17:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -142,6 +142,20 @@ window.JOBS_DATA = {
       "caution": null,
       "sydney_jobs": 8,
       "sydney_jobs_min": true
+    },
+    {
+      "name": "Australian Institute of Company Directors",
+      "type": "Member organisation",
+      "careers_url": "https://www.aicd.com.au/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "Betashares",
@@ -456,6 +470,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 19,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Fabric Group",
+      "type": "Digital consultancy",
+      "careers_url": "https://www.fabricgroup.com.au/careers",
+      "tracked": true,
+      "city_jobs": 3,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 1,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -988,6 +1016,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 11,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "OpenAI Deploy Co.",
+      "type": "AI / Deployment",
+      "careers_url": "https://deploy.co/careers",
+      "tracked": true,
+      "city_jobs": 2,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1636,6 +1678,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Fabric Group",
+      "title": "Senior Experience Designer",
+      "location": "Sydney",
+      "url": "https://fabricgroup-1734393624.teamtailor.com/jobs/8794577-senior-experience-designer",
+      "posted_at": "2026-11-25T22:58:03+11:00",
+      "updated_at": null,
+      "first_seen": "2026-12-06T01:17:12Z",
+      "seeded": true
+    },
     {
       "company": "Qantas",
       "title": "Service Designer",

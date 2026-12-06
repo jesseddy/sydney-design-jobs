@@ -109,6 +109,16 @@
     "city_jobs": 14,
     "city_jobs_min": false
   },
+  "ashby:openai-deployment-company": {
+    "name": "OpenAI Deploy Co.",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 2,
+    "city_jobs_min": false,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "ashby:relevanceai": {
     "name": "Relevance AI",
     "consecutive_failures": 0,
@@ -128,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 2
+    "consecutive_empty": 3
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -439,7 +449,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 2
+    "consecutive_empty": 3
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -470,7 +480,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 2
+    "consecutive_empty": 3
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -741,6 +751,16 @@
     "sydney_jobs_min": false,
     "city_jobs": 8,
     "city_jobs_min": false
+  },
+  "teamtailor:fabricgroup-1734393624.teamtailor.com": {
+    "name": "Fabric Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 3,
+    "city_jobs_min": false,
+    "sydney_jobs": 3,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
   },
   "teamtailor:jobs.moneyme.com.au": {
     "name": "MONEYME",
