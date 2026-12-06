@@ -16,7 +16,7 @@ from unittest import mock
 from tracker import cities, feeds, filters, healthcheck, http, sitegen, snapshot
 from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, record_for
 from tracker.models import Company, Job
-from tracker.sources import sitemap, workday
+from tracker.sources import rss, sitemap, workday
 
 
 class TestHttpChallengeAndPacing(unittest.TestCase):
@@ -411,3 +411,35 @@ class TestReviewFixes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestRssSource(unittest.TestCase):
+    FEED = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Jobs</title>
+  <item>
+    <title><![CDATA[Senior Product Designer &amp; Researcher]]></title>
+    <link>https://careers.example.com.au/job-details/query/Senior+Product+Designer/in/Sydney/9856480/</link>
+    <guid>https://careers.example.com.au/job-details/query/x/in/Australia+-+NSW/9856480/</guid>
+    <pubDate>Fri, 04 Dec 2026</pubDate>
+    <category><![CDATA[Australia - NSW/Sydney]]></category>
+    <category><![CDATA[Design &amp; Architecture/Other]]></category>
+  </item>
+  <item>
+    <title>No link, skipped</title>
+  </item>
+</channel></rss>"""
+
+    def test_parses_adlogic_items(self):
+        jobs = rss.parse(self.FEED)
+        self.assertEqual(len(jobs), 1)
+        job = jobs[0]
+        self.assertEqual(job.id, "9856480")
+        self.assertEqual(job.title, "Senior Product Designer & Researcher")
+        self.assertEqual(job.locations, ["Sydney, NSW, Australia"])  # department category ignored
+        self.assertEqual(job.posted_at, "2026-12-04")
+        self.assertTrue(filters.matches(job))
+
+    def test_dates_with_and_without_time(self):
+        self.assertEqual(rss._date("Fri, 04 Dec 2026 09:30:00 +1100"), "2026-12-04")
+        self.assertEqual(rss._date("Fri, 04 Dec 2026"), "2026-12-04")
+        self.assertIsNone(rss._date("someday"))

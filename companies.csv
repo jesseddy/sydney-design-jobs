@@ -1,5 +1,5 @@
 # One employer per line: name,type,careers_url,system,slug,notes
-# system is one of: careerspage, manatal, google, greenhouse, lever, ashby, smartrecruiters, workable, teamtailor, workday, oracle, successfactors, avature, gem, employmenthero, ehjobs, attrax, sitemap, phenom, breezy, bamboohr, atlassian
+# system is one of: careerspage, manatal, google, greenhouse, lever, ashby, smartrecruiters, workable, teamtailor, workday, oracle, successfactors, avature, gem, employmenthero, ehjobs, attrax, sitemap, phenom, breezy, bamboohr, atlassian, rss
 # Leave system and slug empty for employers not tracked yet: they're kept here as a record but don't show on the page.
 # Add "paused until YYYY-MM-DD" to a company's notes to skip it until then.
 # Add "remote across Australia" to a company's notes when its roles are open to remote work anywhere in Australia, so its Australian roles count even when a posting only names a city.
@@ -157,9 +157,9 @@ DiUS,Digital consultancy,https://dius.com.au/careers/,teamtailor,dius-1742167156
 TEG,Ticketing / Live entertainment,https://www.teg.com.au/teg-careers/,workable,teg,Ticketek's parent company
 Deloitte,Consulting / Deloitte Digital,https://jobs.deloitte.com.au/,successfactors,jobs.deloitte.com.au,
 AKQA,Design agency,https://www.akqa.com/careers/,greenhouse,akqa,Global board; only Sydney roles show
+SBS,Media / Broadcaster,https://careers.sbs.com.au/,rss,careers.sbs.com.au/adlogic-jobs/rss,Its own RSS job feed (Adlogic)
 # ---- Not tracked yet ----
 News Corp Australia,Media,https://www.newscorpaustralia.com/careers/,,,Workday board dowjones.wd1.myworkdayjobs.com/News_Corp_Australia_Careers found but its jobs had no readable locations; check before tracking (6 Dec 2026)
-SBS,Media / Broadcaster,https://careers.sbs.com.au/,,,Publishes an RSS job feed (careers.sbs.com.au/adlogic-jobs/rss); the tracker has no RSS reader yet (6 Dec 2026)
 Allianz Australia,Insurance,https://www.allianz.com.au/about-us/careers.html,,,Careers page refuses automated requests (6 Dec 2026)
 QBE,Insurance,https://www.qbe.com/au/careers,,,Careers page refuses automated requests (6 Dec 2026)
 Scentre Group (Westfield),Retail property,https://www.scentregroup.com/careers,,,Careers page refuses automated requests (6 Dec 2026)
