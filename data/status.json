@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -204,10 +204,10 @@
     "name": "Woolworths Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 14,
+    "city_jobs": 15,
     "city_jobs_min": false
   },
   "avature:recruitment.macquarie.com/en_US/careers": {
@@ -299,6 +299,16 @@
     "design_jobs": 0,
     "city_jobs": 36,
     "city_jobs_min": false
+  },
+  "greenhouse:akqa": {
+    "name": "AKQA",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 5,
+    "city_jobs_min": false,
+    "sydney_jobs": 5,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
   },
   "greenhouse:block": {
     "name": "Block (Afterpay / Square)",
@@ -449,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -480,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -592,6 +602,16 @@
     "city_jobs": 4,
     "city_jobs_min": false
   },
+  "oracle:fa-esow-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+    "name": "AMP",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 16,
+    "city_jobs_min": false,
+    "sydney_jobs": 16,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "oracle:fa-evew-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "Suncorp",
     "consecutive_failures": 0,
@@ -602,6 +622,16 @@
     "city_jobs": 22,
     "city_jobs_min": false
   },
+  "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+    "name": "TPG Telecom",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 19,
+    "city_jobs_min": false,
+    "sydney_jobs": 19,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "phenom:careers.iag.com.au/global/en": {
     "name": "IAG",
     "consecutive_failures": 0,
@@ -611,6 +641,16 @@
     "design_jobs": 1,
     "city_jobs": 13,
     "city_jobs_min": false
+  },
+  "rss:careers.sbs.com.au/adlogic-jobs/rss": {
+    "name": "SBS",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 10,
+    "city_jobs_min": false,
+    "sydney_jobs": 10,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
   },
   "sitemap:careers.abc.net.au": {
     "name": "ABC",
@@ -722,6 +762,16 @@
     "city_jobs": 25,
     "city_jobs_min": false
   },
+  "successfactors:jobs.deloitte.com.au": {
+    "name": "Deloitte",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 64,
+    "city_jobs_min": false,
+    "sydney_jobs": 64,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
     "consecutive_failures": 0,
@@ -731,6 +781,16 @@
     "design_jobs": 1,
     "city_jobs": 17,
     "city_jobs_min": false
+  },
+  "teamtailor:careers.mantelgroup.com.au": {
+    "name": "Mantel Group",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 20,
+    "city_jobs_min": false,
+    "sydney_jobs": 20,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
   },
   "teamtailor:careers.nuix.com": {
     "name": "Nuix",
@@ -751,6 +811,17 @@
     "sydney_jobs_min": false,
     "city_jobs": 8,
     "city_jobs_min": false
+  },
+  "teamtailor:dius-1742167156.teamtailor.com": {
+    "name": "DiUS",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 0,
+    "city_jobs_min": false,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": false,
+    "design_jobs": 0,
+    "consecutive_empty": 1
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -852,6 +923,16 @@
     "city_jobs": 1,
     "city_jobs_min": false
   },
+  "workable:teg": {
+    "name": "TEG",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 5,
+    "city_jobs_min": false,
+    "sydney_jobs": 5,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
     "consecutive_failures": 0,
@@ -861,6 +942,16 @@
     "sydney_jobs_min": false,
     "city_jobs": null,
     "city_jobs_min": false
+  },
+  "workday:aett.wd3.myworkdayjobs.com/Versent": {
+    "name": "Versent",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": null,
+    "city_jobs_min": false,
+    "sydney_jobs": null,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
@@ -912,6 +1003,16 @@
     "city_jobs": 3,
     "city_jobs_min": true
   },
+  "workday:lendlease.wd3.myworkdayjobs.com/LendleaseCareers": {
+    "name": "Lendlease",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": null,
+    "city_jobs_min": false,
+    "sydney_jobs": null,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "workday:mecca.wd3.myworkdayjobs.com/careers": {
     "name": "MECCA",
     "consecutive_failures": 0,
@@ -921,6 +1022,16 @@
     "sydney_jobs_min": true,
     "city_jobs": 17,
     "city_jobs_min": true
+  },
+  "workday:nib.wd105.myworkdayjobs.com/careers": {
+    "name": "nib",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 1,
+    "city_jobs_min": false,
+    "sydney_jobs": 1,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
@@ -951,6 +1062,16 @@
     "sydney_jobs_min": true,
     "city_jobs": 16,
     "city_jobs_min": true
+  },
+  "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
+    "name": "TAL",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 12,
+    "city_jobs_min": true,
+    "sydney_jobs": 12,
+    "sydney_jobs_min": true,
+    "design_jobs": 0
   },
   "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
     "name": "Telstra",

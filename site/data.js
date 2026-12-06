@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-06T01:17:12Z",
+  "checked_at": "2026-12-06T01:37:44Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -85,6 +85,48 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 30,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "AKQA",
+      "type": "Design agency",
+      "careers_url": "https://www.akqa.com/careers/",
+      "tracked": true,
+      "city_jobs": 5,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 1,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 5,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Allianz Australia",
+      "type": "Insurance",
+      "careers_url": "https://www.allianz.com.au/about-us/careers.html",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "AMP",
+      "type": "Financial services / Super",
+      "careers_url": "https://www.amp.com.au/about-amp/careers",
+      "tracked": true,
+      "city_jobs": 16,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -263,6 +305,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Capgemini (incl. frog)",
+      "type": "Consulting",
+      "careers_url": "https://www.capgemini.com/au-en/careers/join-capgemini/job-search/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Checkbox",
       "type": "Legal tech / SaaS",
       "careers_url": "https://www.checkbox.ai/careers",
@@ -361,9 +417,37 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Deloitte",
+      "type": "Consulting / Deloitte Digital",
+      "careers_url": "https://jobs.deloitte.com.au/",
+      "tracked": true,
+      "city_jobs": 64,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 64,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Deputy",
       "type": "Product / SaaS",
       "careers_url": "https://www.deputy.com/careers",
+      "tracked": true,
+      "city_jobs": 0,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 0,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "DiUS",
+      "type": "Digital consultancy",
+      "careers_url": "https://dius.com.au/careers/",
       "tracked": true,
       "city_jobs": 0,
       "city_jobs_min": false,
@@ -515,6 +599,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Foxtel Group",
+      "type": "Media / Streaming",
+      "careers_url": "https://www.foxtel.com.au/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Go1",
       "type": "Edtech / SaaS",
       "careers_url": "https://job-boards.greenhouse.io/go1au",
@@ -655,6 +753,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "IBM (IBM iX)",
+      "type": "Technology / Design consultancy",
+      "careers_url": "https://www.ibm.com/au-en/careers",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Immutable",
       "type": "Web3 / games",
       "careers_url": "https://www.immutable.com/careers",
@@ -747,6 +859,20 @@ window.JOBS_DATA = {
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Lendlease",
+      "type": "Property / Construction",
+      "careers_url": "https://www.lendlease.com/careers/",
+      "tracked": true,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": null,
@@ -848,6 +974,20 @@ window.JOBS_DATA = {
       "search_only": true,
       "caution": null,
       "sydney_jobs": 22,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Mantel Group",
+      "type": "Digital consultancy",
+      "careers_url": "https://careers.mantelgroup.com.au/",
+      "tracked": true,
+      "city_jobs": 20,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -974,6 +1114,34 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 4,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "News Corp Australia",
+      "type": "Media",
+      "careers_url": "https://www.newscorpaustralia.com/careers/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "nib",
+      "type": "Health insurance",
+      "careers_url": "https://www.nib.com.au/careers",
+      "tracked": true,
+      "city_jobs": 1,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -1145,6 +1313,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "QBE",
+      "type": "Insurance",
+      "careers_url": "https://www.qbe.com/au/careers",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Quantium",
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
@@ -1283,6 +1465,34 @@ window.JOBS_DATA = {
       "caution": null,
       "sydney_jobs": 16,
       "sydney_jobs_min": true
+    },
+    {
+      "name": "SBS",
+      "type": "Media / Broadcaster",
+      "careers_url": "https://careers.sbs.com.au/",
+      "tracked": true,
+      "city_jobs": 10,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 10,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Scentre Group (Westfield)",
+      "type": "Retail property",
+      "careers_url": "https://www.scentregroup.com/careers",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "SEEK",
@@ -1467,6 +1677,34 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "TAL",
+      "type": "Insurance",
+      "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
+      "tracked": true,
+      "city_jobs": 12,
+      "city_jobs_min": true,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 12,
+      "sydney_jobs_min": true
+    },
+    {
+      "name": "TEG",
+      "type": "Ticketing / Live entertainment",
+      "careers_url": "https://www.teg.com.au/teg-careers/",
+      "tracked": true,
+      "city_jobs": 5,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 5,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Telstra",
       "type": "Telco",
       "careers_url": "https://www.telstra.com.au/careers",
@@ -1537,6 +1775,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "TPG Telecom",
+      "type": "Telco",
+      "careers_url": "https://www.tpgtelecom.com.au/careers",
+      "tracked": true,
+      "city_jobs": 19,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 19,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Tyro",
       "type": "Fintech",
       "careers_url": "https://careers.tyro.com/",
@@ -1548,6 +1800,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 8,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Versent",
+      "type": "Cloud / Digital consultancy",
+      "careers_url": "https://versent.com.au/careers/",
+      "tracked": true,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
       "sydney_jobs_min": false
     },
     {
@@ -1597,13 +1863,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1678,6 +1944,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "AKQA",
+      "title": "Intermediate Designer",
+      "location": "Sydney",
+      "url": "https://www.akqa.com/jobs/8311920/?gh_jid=8311920",
+      "posted_at": "2026-10-28T20:09:35-04:00",
+      "updated_at": null,
+      "first_seen": "2026-12-06T01:37:44Z",
+      "seeded": true
+    },
     {
       "company": "Fabric Group",
       "title": "Senior Experience Designer",

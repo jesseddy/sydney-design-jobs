@@ -387,9 +387,70 @@
     "ashby:openai-deployment-company": {
       "name": "OpenAI Deploy Co.",
       "first_checked": "2026-12-06T01:17:12Z"
+    },
+    "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+      "name": "TPG Telecom",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "oracle:fa-esow-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+      "name": "AMP",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "workday:nib.wd105.myworkdayjobs.com/careers": {
+      "name": "nib",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
+      "name": "TAL",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "workday:lendlease.wd3.myworkdayjobs.com/LendleaseCareers": {
+      "name": "Lendlease",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "workday:aett.wd3.myworkdayjobs.com/Versent": {
+      "name": "Versent",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "teamtailor:careers.mantelgroup.com.au": {
+      "name": "Mantel Group",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "teamtailor:dius-1742167156.teamtailor.com": {
+      "name": "DiUS",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "workable:teg": {
+      "name": "TEG",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "successfactors:jobs.deloitte.com.au": {
+      "name": "Deloitte",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "greenhouse:akqa": {
+      "name": "AKQA",
+      "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "rss:careers.sbs.com.au/adlogic-jobs/rss": {
+      "name": "SBS",
+      "first_checked": "2026-12-06T01:37:44Z"
     }
   },
   "jobs": [
+    {
+      "id": "greenhouse:akqa:8311920",
+      "company": "AKQA",
+      "title": "Intermediate Designer",
+      "location": "Sydney",
+      "url": "https://www.akqa.com/jobs/8311920/?gh_jid=8311920",
+      "posted_at": "2026-10-28T20:09:35-04:00",
+      "updated_at": null,
+      "first_seen": "2026-12-06T01:37:44Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "greenhouse"
+    },
     {
       "id": "teamtailor:fabricgroup-1734393624.teamtailor.com:926a1f59-b381-407e-89d1-db67b12c245a",
       "company": "Fabric Group",
