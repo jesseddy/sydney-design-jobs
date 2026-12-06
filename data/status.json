@@ -5,7 +5,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "ashby:Harrison.ai": {
     "name": "Harrison.ai",
@@ -13,7 +15,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "ashby:Lorikeet": {
     "name": "Lorikeet",
@@ -21,7 +25,9 @@
     "last_error": null,
     "sydney_jobs": 6,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 6,
+    "city_jobs_min": false
   },
   "ashby:airtasker": {
     "name": "Airtasker",
@@ -29,7 +35,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "ashby:airwallex": {
     "name": "Airwallex",
@@ -37,7 +45,9 @@
     "last_error": null,
     "sydney_jobs": 30,
     "design_jobs": 2,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 30,
+    "city_jobs_min": false
   },
   "ashby:bjakcareer": {
     "name": "BJAK",
@@ -45,7 +55,9 @@
     "last_error": null,
     "sydney_jobs": 54,
     "sydney_jobs_min": false,
-    "design_jobs": 4
+    "design_jobs": 4,
+    "city_jobs": 54,
+    "city_jobs_min": false
   },
   "ashby:dovetail": {
     "name": "Dovetail",
@@ -53,7 +65,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "ashby:heidihealth.com.au": {
     "name": "Heidi Health",
@@ -61,7 +75,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "ashby:lightspeedhq": {
     "name": "Lightspeed",
@@ -69,7 +85,9 @@
     "last_error": null,
     "sydney_jobs": 1,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "ashby:mitti": {
     "name": "SafetyCulture (Mitti)",
@@ -77,7 +95,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "ashby:neara": {
     "name": "Neara",
@@ -85,7 +105,9 @@
     "last_error": null,
     "sydney_jobs": 14,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 14,
+    "city_jobs_min": false
   },
   "ashby:relevanceai": {
     "name": "Relevance AI",
@@ -93,7 +115,9 @@
     "last_error": null,
     "sydney_jobs": 1,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "ashby:sitemate": {
     "name": "Sitemate",
@@ -101,7 +125,10 @@
     "last_error": null,
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 0,
+    "city_jobs_min": false,
+    "consecutive_empty": 1
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -109,7 +136,9 @@
     "last_error": null,
     "sydney_jobs": 1,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "ashby:skip-loans": {
     "name": "Skip Loans",
@@ -117,7 +146,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "ashby:thoughtworks": {
     "name": "Thoughtworks",
@@ -125,7 +156,9 @@
     "last_error": null,
     "sydney_jobs": 0,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": false
   },
   "ashby:xero": {
     "name": "Xero",
@@ -133,7 +166,9 @@
     "last_error": null,
     "sydney_jobs": 28,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 28,
+    "city_jobs_min": false
   },
   "atlassian:atlassian": {
     "name": "Atlassian",
@@ -141,7 +176,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "design_jobs": 1,
-    "sydney_jobs_min": true
+    "sydney_jobs_min": true,
+    "city_jobs": 8,
+    "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -149,7 +186,9 @@
     "last_error": null,
     "sydney_jobs": 98,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 98,
+    "city_jobs_min": false
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
     "name": "Woolworths Group",
@@ -157,7 +196,9 @@
     "last_error": null,
     "sydney_jobs": 14,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 14,
+    "city_jobs_min": false
   },
   "avature:recruitment.macquarie.com/en_US/careers": {
     "name": "Macquarie",
@@ -165,7 +206,9 @@
     "last_error": null,
     "sydney_jobs": 22,
     "design_jobs": 7,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 22,
+    "city_jobs_min": false
   },
   "bamboohr:shippit": {
     "name": "Shippit",
@@ -173,7 +216,9 @@
     "last_error": null,
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 0,
+    "city_jobs_min": false
   },
   "breezy:stake": {
     "name": "Stake",
@@ -181,7 +226,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "careerspage:sqc.com/careers": {
     "name": "Silicon Quantum Computing",
@@ -189,7 +236,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "ehjobs:cg7x81q355": {
     "name": "Betashares",
@@ -197,7 +246,9 @@
     "last_error": null,
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 9,
+    "city_jobs_min": false
   },
   "ehjobs:fitness-passport": {
     "name": "Fitness Passport",
@@ -205,7 +256,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
     "name": "Employment Hero",
@@ -213,7 +266,9 @@
     "last_error": null,
     "sydney_jobs": 24,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 24,
+    "city_jobs_min": false
   },
   "gem:linktree": {
     "name": "Linktree",
@@ -221,7 +276,9 @@
     "last_error": null,
     "sydney_jobs": 9,
     "design_jobs": 2,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 9,
+    "city_jobs_min": false
   },
   "google:Sydney": {
     "name": "Google (Sydney)",
@@ -229,7 +286,9 @@
     "last_error": null,
     "sydney_jobs": 36,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 36,
+    "city_jobs_min": false
   },
   "greenhouse:block": {
     "name": "Block (Afterpay / Square)",
@@ -237,7 +296,9 @@
     "last_error": null,
     "sydney_jobs": 16,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 16,
+    "city_jobs_min": false
   },
   "greenhouse:cultureamp": {
     "name": "Culture Amp",
@@ -245,7 +306,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "greenhouse:eucalyptus": {
     "name": "Eucalyptus",
@@ -253,7 +316,9 @@
     "last_error": null,
     "sydney_jobs": 19,
     "design_jobs": 1,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 19,
+    "city_jobs_min": false
   },
   "greenhouse:go1au": {
     "name": "Go1",
@@ -261,7 +326,9 @@
     "last_error": null,
     "sydney_jobs": 1,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -269,7 +336,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "greenhouse:karbon": {
     "name": "Karbon",
@@ -277,7 +346,9 @@
     "last_error": null,
     "sydney_jobs": 1,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "greenhouse:prospa": {
     "name": "Prospa",
@@ -285,7 +356,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "greenhouse:quantium": {
     "name": "Quantium",
@@ -293,7 +366,9 @@
     "last_error": null,
     "sydney_jobs": 17,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 17,
+    "city_jobs_min": false
   },
   "greenhouse:riotgames": {
     "name": "Riot Games",
@@ -301,7 +376,9 @@
     "last_error": null,
     "sydney_jobs": 12,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 12,
+    "city_jobs_min": false
   },
   "greenhouse:sonderaustralia": {
     "name": "Sonder",
@@ -309,7 +386,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "greenhouse:stripe": {
     "name": "Stripe",
@@ -317,7 +396,9 @@
     "last_error": null,
     "sydney_jobs": 17,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 17,
+    "city_jobs_min": false
   },
   "greenhouse:theiconic": {
     "name": "THE ICONIC",
@@ -325,7 +406,9 @@
     "last_error": null,
     "sydney_jobs": 10,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 10,
+    "city_jobs_min": false
   },
   "greenhouse:zipcolimited": {
     "name": "Zip Co",
@@ -333,7 +416,9 @@
     "last_error": null,
     "sydney_jobs": 6,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 6,
+    "city_jobs_min": false
   },
   "lever:blinq": {
     "name": "Blinq",
@@ -341,7 +426,9 @@
     "last_error": null,
     "sydney_jobs": 7,
     "design_jobs": 1,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 7,
+    "city_jobs_min": false
   },
   "lever:brighte": {
     "name": "Brighte",
@@ -349,7 +436,10 @@
     "last_error": null,
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 0,
+    "city_jobs_min": false,
+    "consecutive_empty": 1
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -357,7 +447,9 @@
     "last_error": null,
     "sydney_jobs": 6,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 6,
+    "city_jobs_min": false
   },
   "lever:cxnpl": {
     "name": "Constantinople",
@@ -365,7 +457,9 @@
     "last_error": null,
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 9,
+    "city_jobs_min": false
   },
   "lever:deputy": {
     "name": "Deputy",
@@ -373,7 +467,10 @@
     "last_error": null,
     "sydney_jobs": 0,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": false,
+    "consecutive_empty": 1
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -381,7 +478,9 @@
     "last_error": null,
     "sydney_jobs": 6,
     "sydney_jobs_min": false,
-    "design_jobs": 2
+    "design_jobs": 2,
+    "city_jobs": 6,
+    "city_jobs_min": false
   },
   "lever:immutable": {
     "name": "Immutable",
@@ -389,7 +488,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "lever:mable": {
     "name": "Mable",
@@ -397,7 +498,9 @@
     "last_error": null,
     "sydney_jobs": 16,
     "design_jobs": 1,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 16,
+    "city_jobs_min": false
   },
   "lever:megaport": {
     "name": "Megaport",
@@ -405,7 +508,9 @@
     "last_error": null,
     "sydney_jobs": 7,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 7,
+    "city_jobs_min": false
   },
   "lever:myob-2": {
     "name": "MYOB",
@@ -413,7 +518,9 @@
     "last_error": null,
     "sydney_jobs": 16,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 16,
+    "city_jobs_min": false
   },
   "lever:pexa": {
     "name": "PEXA",
@@ -421,7 +528,9 @@
     "last_error": null,
     "sydney_jobs": 0,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": false
   },
   "lever:procreate": {
     "name": "Procreate",
@@ -429,7 +538,9 @@
     "last_error": null,
     "sydney_jobs": 6,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 6,
+    "city_jobs_min": false
   },
   "lever:q-ctrl": {
     "name": "Q-CTRL",
@@ -437,7 +548,9 @@
     "last_error": null,
     "sydney_jobs": 12,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 12,
+    "city_jobs_min": false
   },
   "manatal:workyard": {
     "name": "Workyard",
@@ -445,7 +558,9 @@
     "last_error": null,
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "oracle:ebuu.fa.ap1.oraclecloud.com/CX": {
     "name": "Westpac",
@@ -453,7 +568,9 @@
     "last_error": null,
     "sydney_jobs": 89,
     "design_jobs": 1,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 89,
+    "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "Colonial First State",
@@ -461,7 +578,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "oracle:fa-evew-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "Suncorp",
@@ -469,15 +588,19 @@
     "last_error": null,
     "sydney_jobs": 22,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 22,
+    "city_jobs_min": false
   },
   "phenom:careers.iag.com.au/global/en": {
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 13,
+    "city_jobs_min": false
   },
   "sitemap:careers.abc.net.au": {
     "name": "ABC",
@@ -485,7 +608,9 @@
     "last_error": null,
     "sydney_jobs": 13,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 13,
+    "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
@@ -493,15 +618,19 @@
     "last_error": null,
     "sydney_jobs": 18,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 18,
+    "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
     "name": "Nine",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 13,
+    "city_jobs_min": false
   },
   "smartrecruiters:LuxuryEscapes": {
     "name": "Luxury Escapes",
@@ -509,7 +638,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -517,7 +648,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "smartrecruiters:canva": {
     "name": "Canva",
@@ -525,7 +658,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "smartrecruiters:judobank": {
     "name": "Judo Bank",
@@ -533,7 +668,9 @@
     "last_error": null,
     "sydney_jobs": 5,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 5,
+    "city_jobs_min": false
   },
   "smartrecruiters:qantasgroup": {
     "name": "Qantas",
@@ -541,7 +678,9 @@
     "last_error": null,
     "sydney_jobs": 23,
     "design_jobs": 2,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 23,
+    "city_jobs_min": false
   },
   "smartrecruiters:seek": {
     "name": "SEEK",
@@ -549,15 +688,19 @@
     "last_error": null,
     "sydney_jobs": 0,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": false
   },
   "successfactors:careers.anz.com": {
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 17,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 17,
+    "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
     "name": "Optus & amaysim (Singtel)",
@@ -565,7 +708,9 @@
     "last_error": null,
     "sydney_jobs": 25,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 25,
+    "city_jobs_min": false
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
@@ -573,7 +718,9 @@
     "last_error": null,
     "sydney_jobs": 17,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 17,
+    "city_jobs_min": false
   },
   "teamtailor:careers.nuix.com": {
     "name": "Nuix",
@@ -581,7 +728,9 @@
     "last_error": null,
     "sydney_jobs": 11,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 11,
+    "city_jobs_min": false
   },
   "teamtailor:careers.tyro.com": {
     "name": "Tyro",
@@ -589,7 +738,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "teamtailor:jobs.moneyme.com.au": {
     "name": "MONEYME",
@@ -597,7 +748,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -605,7 +758,9 @@
     "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 4,
+    "city_jobs_min": false
   },
   "teamtailor:safewill.teamtailor.com": {
     "name": "Safewill",
@@ -613,7 +768,9 @@
     "last_error": null,
     "sydney_jobs": 13,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 13,
+    "city_jobs_min": false
   },
   "teamtailor:weel-1739407808.teamtailor.com": {
     "name": "Weel",
@@ -621,7 +778,9 @@
     "last_error": null,
     "sydney_jobs": 5,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 5,
+    "city_jobs_min": false
   },
   "workable:archistar": {
     "name": "Archistar",
@@ -629,7 +788,9 @@
     "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 3,
+    "city_jobs_min": false
   },
   "workable:leap-legal-software": {
     "name": "LEAP Legal Software",
@@ -637,7 +798,9 @@
     "last_error": null,
     "sydney_jobs": 5,
     "design_jobs": 1,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 5,
+    "city_jobs_min": false
   },
   "workable:lyka": {
     "name": "Lyka",
@@ -645,7 +808,9 @@
     "last_error": null,
     "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 8,
+    "city_jobs_min": false
   },
   "workable:propeller": {
     "name": "Propeller Aero",
@@ -653,7 +818,9 @@
     "last_error": null,
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 1,
+    "city_jobs": 9,
+    "city_jobs_min": false
   },
   "workable:rokt": {
     "name": "Rokt",
@@ -661,102 +828,128 @@
     "last_error": null,
     "sydney_jobs": 1,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": 1,
+    "city_jobs_min": false
   },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": null,
     "design_jobs": 0,
-    "sydney_jobs_min": false
+    "sydney_jobs_min": false,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": null,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 4,
-    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "sydney_jobs": 69,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 49,
     "design_jobs": 0,
-    "sydney_jobs_min": true
+    "sydney_jobs_min": true,
+    "city_jobs": 49,
+    "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
     "name": "Domain (CoStar)",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 13,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 14,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 14,
+    "city_jobs_min": false
   },
   "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {
     "name": "HCF",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 11,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 7,
     "sydney_jobs_min": true,
-    "design_jobs": 1
+    "design_jobs": 0,
+    "city_jobs": 7,
+    "city_jobs_min": true
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
     "name": "Iress",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 4,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 3,
     "sydney_jobs_min": true,
-    "design_jobs": 2
+    "design_jobs": 1,
+    "city_jobs": 3,
+    "city_jobs_min": true
   },
   "workday:mecca.wd3.myworkdayjobs.com/careers": {
     "name": "MECCA",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 18,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 17,
     "design_jobs": 0,
-    "sydney_jobs_min": true
+    "sydney_jobs_min": true,
+    "city_jobs": 17,
+    "city_jobs_min": true
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 1,
     "sydney_jobs_min": true,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 1,
+    "city_jobs_min": true
   },
   "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
     "name": "ResMed",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 25,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 22,
     "sydney_jobs_min": true,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 22,
+    "city_jobs_min": true
   },
   "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
     "name": "Salesforce",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 18,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 16,
     "design_jobs": 0,
-    "sydney_jobs_min": true
+    "sydney_jobs_min": true,
+    "city_jobs": 16,
+    "city_jobs_min": true
   },
   "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
     "name": "Telstra",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 6,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 7,
     "sydney_jobs_min": true,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "city_jobs": 7,
+    "city_jobs_min": true
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
     "name": "Zendesk",
-    "consecutive_failures": 4,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
-    "sydney_jobs": 2,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 1,
     "design_jobs": 0,
-    "sydney_jobs_min": true
+    "sydney_jobs_min": true,
+    "city_jobs": 1,
+    "city_jobs_min": true
   }
 }

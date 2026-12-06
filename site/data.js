@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-05T01:52:14Z",
+  "checked_at": "2026-12-06T00:54:30Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -92,13 +92,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 17,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 17,
       "sydney_jobs_min": false
     },
     {
@@ -295,13 +295,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 69,
+      "city_jobs": 49,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 69,
+      "sydney_jobs": 49,
       "sydney_jobs_min": true
     },
     {
@@ -365,13 +365,13 @@ window.JOBS_DATA = {
       "type": "Proptech / Marketplace",
       "careers_url": "https://costar.wd1.myworkdayjobs.com/CoStarCareers",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -547,13 +547,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 7,
       "city_jobs_min": true,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 7,
       "sydney_jobs_min": true
     },
     {
@@ -617,13 +617,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -645,13 +645,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://www.iress.com/about/join-us/careers/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": true,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": true
     },
     {
@@ -841,13 +841,13 @@ window.JOBS_DATA = {
       "type": "Retail / consumer",
       "careers_url": "https://www.mecca.com/en-au/careers/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 17,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 17,
       "sydney_jobs_min": true
     },
     {
@@ -953,13 +953,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://ninecareers.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -1163,13 +1163,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 22,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 22,
       "sydney_jobs_min": true
     },
     {
@@ -1233,13 +1233,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 16,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 16,
       "sydney_jobs_min": true
     },
     {
@@ -1429,13 +1429,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.telstra.com.au/careers",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 7,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 7,
       "sydney_jobs_min": true
     },
     {
@@ -1597,13 +1597,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.zendesk.com/jobs/",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 1,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 1,
       "sydney_jobs_min": true
     },
     {
@@ -1808,16 +1808,6 @@ window.JOBS_DATA = {
     },
     {
       "company": "Iress",
-      "title": "Senior Product Designer",
-      "location": "Sydney; Melbourne",
-      "url": "https://iress.wd3.myworkdayjobs.com/IRESS_EXTERNAL/job/Sydney/Senior-Product-Designer_V-10397-2",
-      "posted_at": "2026-11-10",
-      "updated_at": null,
-      "first_seen": "2026-11-28T21:14:54Z",
-      "seeded": true
-    },
-    {
-      "company": "Iress",
       "title": "Product Designer",
       "location": "Melbourne; Sydney",
       "url": "https://iress.wd3.myworkdayjobs.com/IRESS_EXTERNAL/job/Melbourne/Product-Designer_V-10398-1",
@@ -1834,16 +1824,6 @@ window.JOBS_DATA = {
       "posted_at": "2021-01-25T04:03:47+00:00",
       "updated_at": null,
       "first_seen": "2026-11-28T21:14:54Z",
-      "seeded": true
-    },
-    {
-      "company": "HCF",
-      "title": "Senior Digital Product Designer",
-      "location": "Sydney CBD",
-      "url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
-      "posted_at": "2026-11-20",
-      "updated_at": null,
-      "first_seen": "2026-11-28T21:05:43Z",
       "seeded": true
     },
     {

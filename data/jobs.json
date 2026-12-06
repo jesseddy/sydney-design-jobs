@@ -549,7 +549,8 @@
       "closed_at": null,
       "seeded": true,
       "system": "lever",
-      "updated_at": null
+      "updated_at": null,
+      "remote": true
     },
     {
       "id": "lever:envato-2:8a43d593-8341-4bb8-ab61-6c03a12ca1fe",
@@ -562,7 +563,8 @@
       "closed_at": null,
       "seeded": true,
       "system": "lever",
-      "updated_at": null
+      "updated_at": null,
+      "remote": true
     },
     {
       "id": "lever:procreate:a46b054d-bf22-4a35-9d8b-83d717cd56aa",
@@ -611,7 +613,7 @@
       "url": "https://iress.wd3.myworkdayjobs.com/IRESS_EXTERNAL/job/Sydney/Senior-Product-Designer_V-10397-2",
       "posted_at": "2026-11-10",
       "first_seen": "2026-11-28T21:14:54Z",
-      "closed_at": null,
+      "closed_at": "2026-12-06T00:54:30Z",
       "seeded": true,
       "system": "workday",
       "updated_at": null
@@ -640,7 +642,8 @@
       "closed_at": null,
       "seeded": true,
       "system": "ashby",
-      "updated_at": null
+      "updated_at": null,
+      "remote": true
     },
     {
       "id": "ashby:bjakcareer:b6571bf3-df0c-45b9-8a73-b03a61e25294",
@@ -653,7 +656,8 @@
       "closed_at": null,
       "seeded": true,
       "system": "ashby",
-      "updated_at": null
+      "updated_at": null,
+      "remote": true
     },
     {
       "id": "ashby:bjakcareer:67ebd2d3-b8e6-4b47-a4b6-dfb57cf304f1",
@@ -666,7 +670,8 @@
       "closed_at": null,
       "seeded": true,
       "system": "ashby",
-      "updated_at": null
+      "updated_at": null,
+      "remote": true
     },
     {
       "id": "ashby:bjakcareer:53403e44-7982-42cb-9b1b-cc81f3665a6e",
@@ -702,7 +707,7 @@
       "url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
       "posted_at": "2026-11-20",
       "first_seen": "2026-11-28T21:05:43Z",
-      "closed_at": null,
+      "closed_at": "2026-12-06T00:54:30Z",
       "seeded": true,
       "system": "workday",
       "updated_at": null
