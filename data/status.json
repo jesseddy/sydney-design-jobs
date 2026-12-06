@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -490,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -616,10 +616,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 23,
+    "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 23,
+    "city_jobs": 24,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -696,10 +696,10 @@
     "name": "Nearmap",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 6,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "smartrecruiters:canva": {
@@ -821,7 +821,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 12
+    "consecutive_empty": 13
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",

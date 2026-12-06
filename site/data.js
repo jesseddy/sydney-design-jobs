@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-06T22:18:04Z",
+  "checked_at": "2026-12-06T23:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1107,13 +1107,13 @@ window.JOBS_DATA = {
       "type": "Geospatial / SaaS",
       "careers_url": "https://www.nearmap.com/au/careers",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -1667,13 +1667,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 24,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false
     },
     {
