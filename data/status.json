@@ -128,7 +128,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -439,7 +439,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -470,7 +470,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "lever:envato-2": {
     "name": "Envato",
