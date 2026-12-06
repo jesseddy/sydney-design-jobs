@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 14
+    "consecutive_empty": 15
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -174,10 +174,10 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 28,
+    "sydney_jobs": 26,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 28,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 14
+    "consecutive_empty": 15
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -490,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 14
+    "consecutive_empty": 15
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -616,10 +616,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 22,
+    "sydney_jobs": 23,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 22,
+    "city_jobs": 23,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -636,10 +636,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 11,
+    "sydney_jobs": 10,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 11,
+    "city_jobs": 10,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -696,10 +696,10 @@
     "name": "Nearmap",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 6,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 4,
+    "city_jobs": 6,
     "city_jobs_min": false
   },
   "smartrecruiters:canva": {
@@ -774,8 +774,8 @@
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 1,
-    "last_error": "IncompleteRead: IncompleteRead(493346 bytes read)",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 1,
@@ -821,7 +821,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 11
+    "consecutive_empty": 12
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -965,12 +965,12 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 1,
-    "last_error": "URLError: <urlopen error curl exit 56: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.9: error:0A000126:SSL routines::unexpected eof while reading, errno 0>",
-    "sydney_jobs": 46,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 47,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 46,
+    "city_jobs": 47,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
