@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-06T05:17:09Z",
+  "checked_at": "2026-12-06T06:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 89,
+      "city_jobs": 87,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 89,
+      "sydney_jobs": 87,
       "sydney_jobs_min": false
     },
     {
