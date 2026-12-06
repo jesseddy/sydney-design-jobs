@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-06T09:17:10Z",
+  "checked_at": "2026-12-06T19:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -365,13 +365,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 49,
+      "city_jobs": 46,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 49,
+      "sydney_jobs": 46,
       "sydney_jobs_min": true
     },
     {
@@ -421,13 +421,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 64,
+      "city_jobs": 63,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 64,
+      "sydney_jobs": 63,
       "sydney_jobs_min": false
     },
     {
@@ -1135,13 +1135,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.nib.com.au/careers",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -1303,13 +1303,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1457,13 +1457,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 17,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 17,
       "sydney_jobs_min": true
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 87,
+      "city_jobs": 85,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 87,
+      "sydney_jobs": 85,
       "sydney_jobs_min": false
     },
     {
