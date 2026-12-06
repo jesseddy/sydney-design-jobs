@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 13
+    "consecutive_empty": 14
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 13
+    "consecutive_empty": 14
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -490,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 13
+    "consecutive_empty": 14
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -636,10 +636,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 13,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -676,10 +676,10 @@
     "name": "Nine",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 14,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 13,
+    "city_jobs": 14,
     "city_jobs_min": false
   },
   "smartrecruiters:LuxuryEscapes": {
@@ -774,8 +774,8 @@
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "IncompleteRead: IncompleteRead(493346 bytes read)",
     "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 1,
@@ -821,7 +821,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 10
+    "consecutive_empty": 11
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -965,8 +965,8 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error curl exit 56: curl: (56) OpenSSL SSL_read: OpenSSL/3.5.9: error:0A000126:SSL routines::unexpected eof while reading, errno 0>",
     "sydney_jobs": 46,
     "design_jobs": 0,
     "sydney_jobs_min": true,

@@ -689,7 +689,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Checkbox,ok,2,,0
 2026-12-07,Coates Group,ok,6,,0
 2026-12-07,Colonial First State,ok,4,,0
-2026-12-07,Commonwealth Bank,ok,46,yes,0
+2026-12-07,Commonwealth Bank,failed,,,
 2026-12-07,Constantinople,ok,9,,0
 2026-12-07,Culture Amp,ok,2,,0
 2026-12-07,Deloitte,ok,63,,0
@@ -709,7 +709,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,HCF,ok,7,yes,0
 2026-12-07,Heidi Health,ok,3,,0
 2026-12-07,hipages,ok,4,,0
-2026-12-07,IAG,ok,13,,1
+2026-12-07,IAG,ok,11,,1
 2026-12-07,Immutable,ok,3,,0
 2026-12-07,Iress,ok,3,yes,1
 2026-12-07,Judo Bank,ok,5,,0
@@ -733,7 +733,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Neara,ok,14,,0
 2026-12-07,Nearmap,ok,4,,0
 2026-12-07,nib,ok,0,,0
-2026-12-07,Nine,ok,13,,0
+2026-12-07,Nine,ok,14,,0
 2026-12-07,Nuix,ok,11,,0
 2026-12-07,OpenAI Deploy Co.,ok,2,,0
 2026-12-07,Optus & amaysim (Singtel),ok,25,,0
@@ -778,4 +778,4 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Xero,ok,28,,0
 2026-12-07,Zendesk,ok,1,yes,0
 2026-12-07,Zip Co,ok,6,,0
-2026-12-07,Zurich,ok,17,,1
+2026-12-07,Zurich,failed,,,
