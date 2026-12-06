@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -490,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -821,7 +821,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 6
+    "consecutive_empty": 7
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
