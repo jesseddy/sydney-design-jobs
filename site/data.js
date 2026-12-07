@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-07T00:17:11Z",
+  "checked_at": "2026-12-07T01:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1065,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1303,13 +1303,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -1667,13 +1667,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://letsweel.com/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 87,
+      "city_jobs": 92,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 87,
+      "sydney_jobs": 92,
       "sydney_jobs_min": false
     },
     {
@@ -1891,13 +1891,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.xero.com/about/careers/",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 27,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 27,
       "sydney_jobs_min": false
     },
     {
@@ -2052,16 +2052,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-11-12T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-11-29T19:52:20Z",
-      "seeded": true
-    },
-    {
-      "company": "Weel",
-      "title": "Product Designer",
-      "location": "Sydney",
-      "url": "https://weel-1739407808.teamtailor.com/jobs/8785254-product-designer",
-      "posted_at": "2026-11-24T15:49:45+11:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T22:02:22Z",
       "seeded": true
     },
     {

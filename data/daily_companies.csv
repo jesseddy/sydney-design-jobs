@@ -728,7 +728,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,MECCA,ok,16,yes,0
 2026-12-07,Megaport,ok,7,,0
 2026-12-07,MONEYME,ok,3,,0
-2026-12-07,MYOB,ok,16,,1
+2026-12-07,MYOB,ok,15,,1
 2026-12-07,NAB,ok,17,,0
 2026-12-07,Neara,ok,14,,0
 2026-12-07,Nearmap,ok,9,,0
@@ -742,7 +742,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Propeller Aero,ok,9,,1
 2026-12-07,Prospa,ok,8,,0
 2026-12-07,Q-CTRL,ok,12,,0
-2026-12-07,Qantas,ok,20,,2
+2026-12-07,Qantas,ok,21,,2
 2026-12-07,Quantium,ok,17,,0
 2026-12-07,REA Group,ok,1,yes,0
 2026-12-07,Relevance AI,ok,1,,0
@@ -762,7 +762,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Sonder,ok,8,,0
 2026-12-07,Stake,ok,3,,0
 2026-12-07,Stripe,ok,17,,0
-2026-12-07,Suncorp,ok,24,,0
+2026-12-07,Suncorp,ok,25,,0
 2026-12-07,TAL,ok,12,yes,0
 2026-12-07,TEG,ok,5,,0
 2026-12-07,Telstra,ok,7,yes,0
@@ -771,11 +771,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,TPG Telecom,ok,20,,0
 2026-12-07,Tyro,ok,8,,0
 2026-12-07,Versent,ok,,,0
-2026-12-07,Weel,ok,5,,1
-2026-12-07,Westpac,ok,87,,1
+2026-12-07,Weel,ok,4,,0
+2026-12-07,Westpac,ok,92,,1
 2026-12-07,Woolworths Group,ok,15,,0
 2026-12-07,Workyard,ok,2,,1
-2026-12-07,Xero,ok,25,,0
+2026-12-07,Xero,ok,27,,0
 2026-12-07,Zendesk,ok,1,yes,0
 2026-12-07,Zip Co,ok,6,,0
 2026-12-07,Zurich,ok,17,,1
