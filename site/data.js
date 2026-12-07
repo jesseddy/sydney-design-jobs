@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-07T06:00:32Z",
+  "checked_at": "2026-12-07T06:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1471,13 +1471,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": true
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 87,
+      "city_jobs": 85,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 87,
+      "sydney_jobs": 85,
       "sydney_jobs_min": false
     },
     {

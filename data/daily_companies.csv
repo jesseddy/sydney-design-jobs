@@ -677,7 +677,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Airwallex,ok,30,,2
 2026-12-07,AKQA,ok,5,,1
 2026-12-07,AMP,ok,16,,0
-2026-12-07,ANZ,ok,18,,0
+2026-12-07,ANZ,ok,19,,0
 2026-12-07,Archistar,ok,3,,0
 2026-12-07,Atlassian,ok,8,yes,1
 2026-12-07,Betashares,ok,9,,0
@@ -751,7 +751,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Rokt,ok,1,,0
 2026-12-07,SafetyCulture (Mitti),ok,3,,0
 2026-12-07,Safewill,ok,13,,1
-2026-12-07,Salesforce,ok,17,yes,0
+2026-12-07,Salesforce,ok,16,yes,0
 2026-12-07,SBS,ok,9,,0
 2026-12-07,SEEK,ok,0,,0
 2026-12-07,Shippit,ok,0,,0
@@ -772,7 +772,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Tyro,ok,8,,0
 2026-12-07,Versent,ok,,,0
 2026-12-07,Weel,ok,4,,0
-2026-12-07,Westpac,ok,87,,1
+2026-12-07,Westpac,ok,85,,1
 2026-12-07,Woolworths Group,ok,14,,0
 2026-12-07,Workyard,ok,2,,1
 2026-12-07,Xero,ok,27,,0
