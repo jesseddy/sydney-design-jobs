@@ -439,6 +439,19 @@
   },
   "jobs": [
     {
+      "id": "workable:propeller:5157D58CA4",
+      "company": "Propeller Aero",
+      "title": "Product Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/5157D58CA4",
+      "posted_at": "2026-12-07",
+      "updated_at": null,
+      "first_seen": "2026-12-07T19:24:28Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "workable"
+    },
+    {
       "id": "greenhouse:akqa:8311920",
       "company": "AKQA",
       "title": "Intermediate Designer",
@@ -538,7 +551,7 @@
       "posted_at": "2026-09-30",
       "updated_at": null,
       "first_seen": "2026-12-01T02:06:20Z",
-      "closed_at": null,
+      "closed_at": "2026-12-07T19:24:28Z",
       "seeded": true,
       "system": "workable"
     },
