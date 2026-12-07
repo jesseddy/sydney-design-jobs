@@ -794,7 +794,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Blinq,ok,7,,1
 2026-12-08,Block (Afterpay / Square),ok,16,,0
 2026-12-08,Brighte,ok,0,,0
-2026-12-08,Canva,ok,9,,0
+2026-12-08,Canva,ok,10,,0
 2026-12-08,Checkbox,ok,2,,0
 2026-12-08,Coates Group,ok,6,,0
 2026-12-08,Colonial First State,ok,4,,0
@@ -813,12 +813,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Fabric Group,ok,3,,1
 2026-12-08,Fitness Passport,ok,2,,0
 2026-12-08,Go1,ok,1,,0
-2026-12-08,Google (Sydney),ok,38,,0
+2026-12-08,Google (Sydney),ok,37,,0
 2026-12-08,Harrison.ai,ok,2,,0
 2026-12-08,HCF,ok,8,yes,0
 2026-12-08,Heidi Health,ok,3,,0
 2026-12-08,hipages,ok,4,,0
-2026-12-08,IAG,ok,9,,1
+2026-12-08,IAG,ok,10,,2
 2026-12-08,Immutable,ok,3,,0
 2026-12-08,Iress,ok,3,yes,1
 2026-12-08,Judo Bank,ok,6,,0
@@ -833,7 +833,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Lyka,ok,8,,0
 2026-12-08,Mable,ok,16,,1
 2026-12-08,Macquarie,ok,22,,7
-2026-12-08,Mantel Group,ok,20,,0
+2026-12-08,Mantel Group,ok,19,,0
 2026-12-08,MECCA,ok,16,yes,0
 2026-12-08,Megaport,ok,7,,0
 2026-12-08,MONEYME,ok,3,,0
@@ -871,8 +871,8 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Sonder,ok,8,,0
 2026-12-08,Stake,ok,3,,0
 2026-12-08,Stripe,ok,17,,0
-2026-12-08,Suncorp,ok,24,,0
-2026-12-08,TAL,ok,13,yes,0
+2026-12-08,Suncorp,ok,26,,0
+2026-12-08,TAL,ok,14,yes,0
 2026-12-08,TEG,ok,5,,0
 2026-12-08,Telstra,ok,7,yes,0
 2026-12-08,THE ICONIC,ok,10,,0

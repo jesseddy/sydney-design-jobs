@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-07T21:17:12Z",
+  "checked_at": "2026-12-07T22:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -295,13 +295,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.lifeatcanva.com/en/jobs/",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -645,13 +645,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 38,
+      "city_jobs": 37,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 38,
+      "sydney_jobs": 37,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -995,13 +995,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1681,13 +1681,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": true
     },
     {
