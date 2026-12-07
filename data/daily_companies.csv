@@ -762,7 +762,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Sonder,ok,8,,0
 2026-12-07,Stake,ok,3,,0
 2026-12-07,Stripe,ok,17,,0
-2026-12-07,Suncorp,ok,26,,0
+2026-12-07,Suncorp,ok,25,,0
 2026-12-07,TAL,ok,13,yes,0
 2026-12-07,TEG,ok,5,,0
 2026-12-07,Telstra,ok,7,yes,0
@@ -778,4 +778,4 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-07,Xero,ok,27,,0
 2026-12-07,Zendesk,ok,1,yes,0
 2026-12-07,Zip Co,ok,6,,0
-2026-12-07,Zurich,ok,17,,1
+2026-12-07,Zurich,ok,18,,1
