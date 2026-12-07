@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-07T22:17:11Z",
+  "checked_at": "2026-12-07T23:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -855,13 +855,13 @@ window.JOBS_DATA = {
       "type": "Legal tech",
       "careers_url": "https://careers.leaplegalsoftware.com/",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -995,13 +995,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1317,13 +1317,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 22,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 22,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 81,
+      "city_jobs": 82,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 81,
+      "sydney_jobs": 82,
       "sydney_jobs_min": false
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.xero.com/about/careers/",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 24,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false
     },
     {
@@ -1933,13 +1933,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -2204,16 +2204,6 @@ window.JOBS_DATA = {
       "location": "Sydney Office",
       "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24455",
       "posted_at": "2026-10-15",
-      "updated_at": null,
-      "first_seen": "2026-11-28T05:31:44Z",
-      "seeded": true
-    },
-    {
-      "company": "LEAP Legal Software",
-      "title": "Visual Designer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://apply.workable.com/j/FC497894E0",
-      "posted_at": "2026-10-14",
       "updated_at": null,
       "first_seen": "2026-11-28T05:31:44Z",
       "seeded": true

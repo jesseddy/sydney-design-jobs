@@ -818,13 +818,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,HCF,ok,8,yes,0
 2026-12-08,Heidi Health,ok,3,,0
 2026-12-08,hipages,ok,4,,0
-2026-12-08,IAG,ok,10,,2
+2026-12-08,IAG,ok,9,,1
 2026-12-08,Immutable,ok,3,,0
 2026-12-08,Iress,ok,3,yes,1
 2026-12-08,Judo Bank,ok,6,,0
 2026-12-08,Karbon,ok,1,,0
 2026-12-08,Koala,ok,3,,0
-2026-12-08,LEAP Legal Software,ok,5,,1
+2026-12-08,LEAP Legal Software,ok,3,,0
 2026-12-08,Lendlease,ok,,,0
 2026-12-08,Lightspeed,ok,1,,0
 2026-12-08,Linktree,ok,9,,2
@@ -833,7 +833,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Lyka,ok,8,,0
 2026-12-08,Mable,ok,16,,1
 2026-12-08,Macquarie,ok,22,,7
-2026-12-08,Mantel Group,ok,19,,0
+2026-12-08,Mantel Group,ok,18,,0
 2026-12-08,MECCA,ok,16,yes,0
 2026-12-08,Megaport,ok,7,,0
 2026-12-08,MONEYME,ok,3,,0
@@ -851,7 +851,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Propeller Aero,ok,9,,1
 2026-12-08,Prospa,ok,8,,0
 2026-12-08,Q-CTRL,ok,12,,0
-2026-12-08,Qantas,ok,22,,2
+2026-12-08,Qantas,ok,23,,2
 2026-12-08,Quantium,ok,16,,0
 2026-12-08,REA Group,ok,1,yes,0
 2026-12-08,Relevance AI,ok,1,,0
@@ -881,10 +881,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Tyro,ok,8,,0
 2026-12-08,Versent,ok,,,0
 2026-12-08,Weel,ok,4,,0
-2026-12-08,Westpac,ok,81,,1
+2026-12-08,Westpac,ok,82,,1
 2026-12-08,Woolworths Group,ok,14,,0
 2026-12-08,Workyard,ok,2,,1
-2026-12-08,Xero,ok,27,,0
+2026-12-08,Xero,ok,24,,0
 2026-12-08,Zendesk,ok,1,yes,0
-2026-12-08,Zip Co,ok,6,,0
+2026-12-08,Zip Co,ok,7,,0
 2026-12-08,Zurich,ok,18,,1
