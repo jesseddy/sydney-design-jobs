@@ -996,7 +996,7 @@
       padding: 0.375rem 0.5rem 0.375rem 0.875rem; border-bottom: 1px solid var(--line-color);
       font-size: 0.75rem; font-weight: 500; color: var(--pico-muted-color);
     }
-    .copy-card-body { margin: 0; padding: 0.75rem 0.875rem 0.875rem; font-size: 0.875rem; line-height: 1.55; color: var(--pico-h4-color); overflow-wrap: anywhere; }
+    .copy-card-body { margin: 0; padding: 0.75rem 0.875rem 0.875rem; font-size: 0.875rem; line-height: 1.55; color: var(--pico-h4-color); overflow-wrap: anywhere; white-space: pre-line; }  /* the prompt is numbered lines */
     /* The feed: one line, like a search field, with Copy joined to its right edge. */
     .copy-field {
       display: flex; align-items: center; gap: 0.5rem;
@@ -1785,8 +1785,14 @@
       const base = PUBLIC_URL ? PUBLIC_URL.replace(/\/?$/, "/")
         : local ? "https://[site address]/"
         : location.href.replace(/[?#].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/");
-      document.getElementById("updates-prompt").textContent =
-        `Every weekday at 9am, check ${base}new.json and tell me about any design roles added since your last check: the title, company, location and link for each. If there’s nothing new, say so in one line.`;
+      // Written once by the visitor, so ChatGPT adds the date itself on each run: the unique
+      // ?check= value makes it fetch a fresh copy instead of one it saved before (seen 7 Dec 2026).
+      document.getElementById("updates-prompt").textContent = [
+        "Every weekday at 9am, check for new Sydney design jobs:",
+        `1. Open ${base}new.json and add “?check=” plus today’s date and the current time to the end of the address, so you always get a fresh copy instead of one you saved before.`,
+        "2. Tell me the “checked_at” time from the file. If it’s more than a few hours old, try once more with a different ?check= value.",
+        "3. List any design roles added since your last check: title, company, location and link for each. If there’s nothing new, say so in one line.",
+      ].join("\n");
       document.getElementById("updates-feed").textContent = `${base}feed.xml`;
       document.querySelectorAll("[data-copy]").forEach(button => {
         const label = button.querySelector(".copy-label");
