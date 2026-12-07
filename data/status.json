@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -174,10 +174,10 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 25,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 26,
+    "city_jobs": 25,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -490,7 +490,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "lever:envato-2": {
     "name": "Envato",
@@ -586,10 +586,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 85,
+    "sydney_jobs": 87,
     "design_jobs": 1,
     "sydney_jobs_min": false,
-    "city_jobs": 85,
+    "city_jobs": 87,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -626,9 +626,9 @@
     "name": "TPG Telecom",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -666,10 +666,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 18,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -821,7 +821,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 13
+    "consecutive_empty": 14
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -967,10 +967,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 47,
+    "sydney_jobs": 48,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 47,
+    "city_jobs": 48,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
@@ -1017,10 +1017,10 @@
     "name": "MECCA",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 17,
+    "city_jobs": 16,
     "city_jobs_min": true
   },
   "workday:nib.wd105.myworkdayjobs.com/careers": {
