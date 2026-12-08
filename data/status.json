@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 27,
+    "sydney_jobs": 28,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 27,
+    "city_jobs": 28,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 41
+    "consecutive_empty": 42
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -294,10 +294,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 36,
+    "sydney_jobs": 34,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 36,
+    "city_jobs": 34,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -334,10 +334,10 @@
     "name": "Eucalyptus",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "design_jobs": 1,
     "sydney_jobs_min": false,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "greenhouse:go1au": {
@@ -414,10 +414,10 @@
     "name": "Stripe",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 17,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "greenhouse:theiconic": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 41
+    "consecutive_empty": 42
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -515,10 +515,10 @@
     "name": "Envato",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 5,
     "sydney_jobs_min": false,
-    "design_jobs": 2,
-    "city_jobs": 6,
+    "design_jobs": 1,
+    "city_jobs": 5,
     "city_jobs_min": false
   },
   "lever:immutable": {
@@ -675,10 +675,10 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 10,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 13,
+    "city_jobs": 10,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
@@ -745,10 +745,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 24,
     "design_jobs": 3,
     "sydney_jobs_min": false,
-    "city_jobs": 25,
+    "city_jobs": 24,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -765,20 +765,20 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 19,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 27,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 27,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 38
+    "consecutive_empty": 39
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -986,10 +986,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 47,
+    "sydney_jobs": 42,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 47,
+    "city_jobs": 42,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
@@ -1066,10 +1066,10 @@
     "name": "ResMed",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 23,
+    "sydney_jobs": 22,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 23,
+    "city_jobs": 22,
     "city_jobs_min": true
   },
   "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
@@ -1086,9 +1086,9 @@
     "name": "TAL",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 16,
+    "city_jobs": 13,
     "city_jobs_min": true,
-    "sydney_jobs": 16,
+    "sydney_jobs": 13,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },

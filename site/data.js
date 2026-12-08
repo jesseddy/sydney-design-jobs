@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T08:17:10Z",
+  "checked_at": "2026-12-08T19:17:13Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 28,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 28,
       "sydney_jobs_min": false
     },
     {
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 47,
+      "city_jobs": 42,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 47,
+      "sydney_jobs": 42,
       "sydney_jobs_min": true
     },
     {
@@ -547,13 +547,13 @@ window.JOBS_DATA = {
       "type": "Creative tech / Marketplace",
       "careers_url": "https://jobs.lever.co/envato-2",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Consumer health",
       "careers_url": "https://www.eucalyptus.health/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -645,13 +645,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 36,
+      "city_jobs": 34,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 36,
+      "sydney_jobs": 34,
       "sydney_jobs_min": false
     },
     {
@@ -1219,13 +1219,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -1317,13 +1317,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 24,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 3,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false
     },
     {
@@ -1401,13 +1401,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 22,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 22,
       "sydney_jobs_min": true
     },
     {
@@ -1667,13 +1667,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://stripe.com/careers",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 13,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 13,
       "sydney_jobs_min": true
     },
     {
@@ -2100,16 +2100,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-11-12T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-11-29T19:52:20Z",
-      "seeded": true
-    },
-    {
-      "company": "Envato",
-      "title": "Product Designer - Visual Craft & AI",
-      "location": "Australia & New Zealand",
-      "url": "https://jobs.lever.co/envato-2/8a43d593-8341-4bb8-ab61-6c03a12ca1fe",
-      "posted_at": "2026-10-05T18:29:35+00:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T22:02:22Z",
       "seeded": true
     },
     {
