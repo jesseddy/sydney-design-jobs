@@ -4,8 +4,17 @@
   "site": "https://jesseddy.github.io/sydney-design-jobs",
   "checked_at": "2026-12-08T04:00:22Z",
   "days": 14,
-  "count": 5,
+  "count": 6,
   "roles": [
+    {
+      "id": "jobadder:jobs.hireup.link/xml/:1137142",
+      "title": "Lead Product Designer (Contract)",
+      "company": "Hireup",
+      "location": "Sydney",
+      "url": "https://apply.jobadder.com/18231/1137142/ro53hripep2eddgtkopc66ld2m?site=au3",
+      "posted_at": "2026-12-07",
+      "first_seen": "2026-12-08T04:00:22Z"
+    },
     {
       "id": "workable:propeller:5157D58CA4",
       "title": "Product Designer",

@@ -1966,7 +1966,7 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-07",
       "updated_at": "2026-12-07T00:21:09Z",
       "first_seen": "2026-12-08T04:00:22Z",
-      "seeded": true
+      "seeded": false
     },
     {
       "company": "Propeller Aero",

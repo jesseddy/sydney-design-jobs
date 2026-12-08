@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from tracker import cities, feeds, filters, healthcheck, http, sitegen, snapshot
-from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, record_for
+from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, just_posted, record_for
 from tracker.models import Company, Job
 from tracker.sources import jobadder, rss, sitemap, workday
 
@@ -439,6 +439,21 @@ class TestJobAdderSource(unittest.TestCase):
     def test_single_job_not_in_a_list(self):
         feed = dict(self.FEED, Job=self.FEED["Job"][0])
         self.assertEqual(len(jobadder.parse(feed)), 1)
+
+
+class TestJustPosted(unittest.TestCase):
+    """On a company's first check, roles it posted in the last 2 days still count as new."""
+
+    def job(self, posted_at):
+        return Job(id="1", title="Product Designer", url="https://example.com/1", posted_at=posted_at)
+
+    def test_recent_posting_counts_as_new(self):
+        self.assertTrue(just_posted(self.job("2026-12-07"), "2026-12-08T04:00:22Z"))
+        self.assertTrue(just_posted(self.job("2026-12-06T09:00:00Z"), "2026-12-08T04:00:22Z"))
+
+    def test_older_or_undated_posting_is_seeded(self):
+        self.assertFalse(just_posted(self.job("2026-12-05"), "2026-12-08T04:00:22Z"))
+        self.assertFalse(just_posted(self.job(None), "2026-12-08T04:00:22Z"))
 
 
 if __name__ == "__main__":

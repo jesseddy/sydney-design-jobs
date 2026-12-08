@@ -22,7 +22,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import replace
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import feeds, filters, sitegen, snapshot
@@ -144,6 +144,18 @@ def write_csv(path: Path, jobs: list[dict]) -> None:
         w.writerows(jobs)
 
 
+# On a company's first check, a role the company says it posted this recently still counts as
+# new: it went up just before we started watching, so it isn't a months-old role.
+JUST_POSTED_DAYS = 2
+
+
+def just_posted(job: Job, seen_at: str) -> bool:
+    if not job.posted_at:
+        return False
+    since = (datetime.fromisoformat(seen_at.replace("Z", "+00:00")) - timedelta(days=JUST_POSTED_DAYS)).date()
+    return job.posted_at[:10] >= since.isoformat()
+
+
 def record_for(company: Company, job: Job, seen_at: str, seeded: bool) -> dict:
     rec = {
         "id": f"{company.key}:{job.id}",
@@ -257,11 +269,11 @@ def apply_feeds_for_city(
             matched_ids.add(rid)
             rec = by_id.get(rid)
             if rec is None:
-                rec = record_for(c, job, seen_at, seeding)
+                rec = record_for(c, job, seen_at, seeding and not just_posted(job, seen_at))
                 by_id[rid] = rec
                 db["jobs"].append(rec)
                 new_count += 1
-                tag = "seed" if seeding else "NEW "
+                tag = "seed" if rec["seeded"] else "NEW "
                 print(f"{prefix}{tag}  {c.name:<28} {job.title}  [{rec['location']}]", flush=True)
             else:
                 rec["closed_at"] = None  # back up again after being taken down
