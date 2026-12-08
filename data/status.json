@@ -53,10 +53,10 @@
     "name": "BJAK",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 45,
+    "sydney_jobs": 38,
     "sydney_jobs_min": false,
     "design_jobs": 4,
-    "city_jobs": 45,
+    "city_jobs": 38,
     "city_jobs_min": false
   },
   "ashby:dovetail": {
@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 38
+    "consecutive_empty": 39
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -374,10 +374,10 @@
     "name": "Prospa",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 7,
+    "sydney_jobs": 8,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 7,
+    "city_jobs": 8,
     "city_jobs_min": false
   },
   "greenhouse:quantium": {
@@ -450,6 +450,16 @@
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
+  "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
+    "name": "Ubank",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 2,
+    "city_jobs_min": false,
+    "sydney_jobs": 2,
+    "sydney_jobs_min": false,
+    "design_jobs": 0
+  },
   "lever:blinq": {
     "name": "Blinq",
     "consecutive_failures": 0,
@@ -469,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 38
+    "consecutive_empty": 39
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -830,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 35
+    "consecutive_empty": 36
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",

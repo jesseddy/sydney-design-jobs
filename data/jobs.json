@@ -439,6 +439,10 @@
     "jobadder:jobs.hireup.link/xml/": {
       "name": "Hireup",
       "first_checked": "2026-12-08T04:00:22Z"
+    },
+    "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
+      "name": "Ubank",
+      "first_checked": "2026-12-08T06:39:48Z"
     }
   },
   "jobs": [

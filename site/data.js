@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T06:17:12Z",
+  "checked_at": "2026-12-08T06:39:48Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -218,7 +218,7 @@ window.JOBS_DATA = {
       "type": "Fintech / Insurtech",
       "careers_url": "https://jobs.ashbyhq.com/bjakcareer",
       "tracked": true,
-      "city_jobs": 45,
+      "city_jobs": 38,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 4,
@@ -231,7 +231,7 @@ window.JOBS_DATA = {
         "source_date": "about Oct 2026",
         "added": "2026-11-30"
       },
-      "sydney_jobs": 45,
+      "sydney_jobs": 38,
       "sydney_jobs_min": false
     },
     {
@@ -1289,13 +1289,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.prospa.com/about-us/careers",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1814,6 +1814,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 8,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Ubank",
+      "type": "Bank (owned by NAB)",
+      "careers_url": "https://www.ubank.com.au/why-ubank/join-our-team",
+      "tracked": true,
+      "city_jobs": 2,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
