@@ -435,9 +435,26 @@
     "rss:careers.sbs.com.au/adlogic-jobs/rss": {
       "name": "SBS",
       "first_checked": "2026-12-06T01:37:44Z"
+    },
+    "jobadder:jobs.hireup.link/xml/": {
+      "name": "Hireup",
+      "first_checked": "2026-12-08T04:00:22Z"
     }
   },
   "jobs": [
+    {
+      "id": "jobadder:jobs.hireup.link/xml/:1137142",
+      "company": "Hireup",
+      "title": "Lead Product Designer (Contract)",
+      "location": "Sydney",
+      "url": "https://apply.jobadder.com/18231/1137142/ro53hripep2eddgtkopc66ld2m?site=au3",
+      "posted_at": "2026-12-07",
+      "updated_at": "2026-12-07T00:21:09Z",
+      "first_seen": "2026-12-08T04:00:22Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "jobadder"
+    },
     {
       "id": "workable:propeller:5157D58CA4",
       "company": "Propeller Aero",

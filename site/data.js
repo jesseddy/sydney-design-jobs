@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T03:17:12Z",
+  "checked_at": "2026-12-08T04:00:22Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 47,
+      "city_jobs": 48,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 47,
+      "sydney_jobs": 48,
       "sydney_jobs_min": true
     },
     {
@@ -435,13 +435,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 69,
+      "city_jobs": 70,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 69,
+      "sydney_jobs": 70,
       "sydney_jobs_min": false
     },
     {
@@ -728,14 +728,14 @@ window.JOBS_DATA = {
       "name": "Hireup",
       "type": "Health / Disability support",
       "careers_url": "https://hireup.com.au/careers/",
-      "tracked": false,
-      "city_jobs": null,
+      "tracked": true,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": null,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": null,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -1345,13 +1345,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 16,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 16,
       "sydney_jobs_min": true
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 89,
+      "city_jobs": 90,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 89,
+      "sydney_jobs": 90,
       "sydney_jobs_min": false
     },
     {
@@ -1877,13 +1877,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -1947,17 +1947,27 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     }
   ],
   "jobs": [
+    {
+      "company": "Hireup",
+      "title": "Lead Product Designer (Contract)",
+      "location": "Sydney",
+      "url": "https://apply.jobadder.com/18231/1137142/ro53hripep2eddgtkopc66ld2m?site=au3",
+      "posted_at": "2026-12-07",
+      "updated_at": "2026-12-07T00:21:09Z",
+      "first_seen": "2026-12-08T04:00:22Z",
+      "seeded": true
+    },
     {
       "company": "Propeller Aero",
       "title": "Product Designer",
