@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 30
+    "consecutive_empty": 31
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -244,10 +244,10 @@
     "name": "Silicon Quantum Computing",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 10,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "ehjobs:cg7x81q355": {
@@ -384,10 +384,10 @@
     "name": "Quantium",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 16,
+    "city_jobs": 15,
     "city_jobs_min": false
   },
   "greenhouse:riotgames": {
@@ -459,7 +459,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 30
+    "consecutive_empty": 31
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -586,7 +586,7 @@
     "consecutive_failures": 0,
     "last_error": null,
     "sydney_jobs": 82,
-    "design_jobs": 1,
+    "design_jobs": 0,
     "sydney_jobs_min": false,
     "city_jobs": 82,
     "city_jobs_min": false
@@ -635,10 +635,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
-    "design_jobs": 1,
-    "city_jobs": 9,
+    "design_jobs": 2,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -665,10 +665,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 18,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 17,
+    "city_jobs": 18,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -725,10 +725,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 23,
+    "sydney_jobs": 24,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 23,
+    "city_jobs": 24,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -765,9 +765,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 67,
+    "city_jobs": 69,
     "city_jobs_min": false,
-    "sydney_jobs": 67,
+    "sydney_jobs": 69,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -820,7 +820,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 27
+    "consecutive_empty": 28
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -976,10 +976,10 @@
     "name": "Domain (CoStar)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 14,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {
@@ -1066,9 +1066,9 @@
     "name": "TAL",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 14,
+    "city_jobs": 15,
     "city_jobs_min": true,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },

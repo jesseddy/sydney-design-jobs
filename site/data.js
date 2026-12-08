@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-07T23:17:11Z",
+  "checked_at": "2026-12-08T00:21:00Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -435,13 +435,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 67,
+      "city_jobs": 69,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 67,
+      "sydney_jobs": 69,
       "sydney_jobs_min": false
     },
     {
@@ -477,13 +477,13 @@ window.JOBS_DATA = {
       "type": "Proptech / Marketplace",
       "careers_url": "https://costar.wd1.myworkdayjobs.com/CoStarCareers",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1093,13 +1093,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1317,13 +1317,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 24,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false
     },
     {
@@ -1345,13 +1345,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1555,13 +1555,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / Quantum",
       "careers_url": "https://sqc.com/careers",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 15,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 15,
       "sydney_jobs_min": true
     },
     {
@@ -1852,7 +1852,7 @@ window.JOBS_DATA = {
       "city_jobs": 82,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 82,
@@ -2234,16 +2234,6 @@ window.JOBS_DATA = {
       "location": "Sydney, New South Wales, Australia",
       "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001607847",
       "posted_at": "2026-11-25T22:30:33.984Z",
-      "updated_at": null,
-      "first_seen": "2026-11-28T05:19:30Z",
-      "seeded": true
-    },
-    {
-      "company": "Westpac",
-      "title": "Senior Experience Designer, Design System",
-      "location": "Sydney, NSW, Australia; Brisbane City, QLD, Australia; Melbourne, VIC, Australia",
-      "url": "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/74156",
-      "posted_at": "2026-11-24",
       "updated_at": null,
       "first_seen": "2026-11-28T05:19:30Z",
       "seeded": true
