@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 40
+    "consecutive_empty": 41
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -294,10 +294,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 37,
+    "sydney_jobs": 36,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 37,
+    "city_jobs": 36,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -384,10 +384,10 @@
     "name": "Quantium",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 14,
+    "city_jobs": 15,
     "city_jobs_min": false
   },
   "greenhouse:riotgames": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 40
+    "consecutive_empty": 41
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -605,10 +605,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 94,
+    "sydney_jobs": 95,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 94,
+    "city_jobs": 95,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -655,10 +655,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 10,
     "sydney_jobs_min": false,
-    "design_jobs": 0,
-    "city_jobs": 8,
+    "design_jobs": 1,
+    "city_jobs": 10,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 37
+    "consecutive_empty": 38
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
