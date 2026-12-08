@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T22:17:46Z",
+  "checked_at": "2026-12-08T23:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -176,13 +176,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 9,
       "city_jobs_min": true,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 9,
       "sydney_jobs_min": true
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 44,
+      "city_jobs": 45,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 44,
+      "sydney_jobs": 45,
       "sydney_jobs_min": true
     },
     {
@@ -1499,14 +1499,14 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 16,
-      "city_jobs_min": true,
-      "count_unknown": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "SBS",
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.siteminder.com/careers/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1709,13 +1709,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://careers.tyro.com/",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -2000,6 +2000,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Atlassian",
+      "title": "Principal Product Designer, Service Collection",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/27427",
+      "posted_at": null,
+      "updated_at": "2026-12-08",
+      "first_seen": "2026-12-08T23:17:10Z",
+      "seeded": false
+    },
     {
       "company": "Qantas",
       "title": "Senior Product Designer",

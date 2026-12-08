@@ -138,16 +138,16 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 45
+    "consecutive_empty": 46
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 3,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 4,
+    "city_jobs": 3,
     "city_jobs_min": false
   },
   "ashby:skip-loans": {
@@ -184,10 +184,10 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
-    "design_jobs": 1,
+    "sydney_jobs": 9,
+    "design_jobs": 2,
     "sydney_jobs_min": true,
-    "city_jobs": 8,
+    "city_jobs": 9,
     "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 45
+    "consecutive_empty": 46
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -635,10 +635,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 25,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -825,10 +825,10 @@
     "name": "Tyro",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 7,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 8,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "teamtailor:dius-1742167156.teamtailor.com": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 42
+    "consecutive_empty": 43
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -986,10 +986,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 44,
+    "sydney_jobs": 45,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 44,
+    "city_jobs": 45,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
@@ -1076,11 +1076,11 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": null,
     "design_jobs": 0,
-    "sydney_jobs_min": true,
-    "city_jobs": 16,
-    "city_jobs_min": true
+    "sydney_jobs_min": false,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",

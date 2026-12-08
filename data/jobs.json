@@ -447,6 +447,19 @@
   },
   "jobs": [
     {
+      "id": "atlassian:atlassian:27427",
+      "company": "Atlassian",
+      "title": "Principal Product Designer, Service Collection",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/27427",
+      "posted_at": null,
+      "updated_at": "2026-12-08",
+      "first_seen": "2026-12-08T23:17:10Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "atlassian"
+    },
+    {
       "id": "smartrecruiters:qantasgroup:6000000001636318",
       "company": "Qantas",
       "title": "Senior Product Designer",
