@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T19:17:13Z",
+  "checked_at": "2026-12-08T20:18:20Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1019,6 +1019,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Marsh McLennan",
+      "type": "Insurance broking / Consulting (Marsh Mercer Oliver Wyman)",
+      "careers_url": "https://careers.marsh.com/global/en",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "MECCA",
       "type": "Retail / consumer",
       "careers_url": "https://www.mecca.com/en-au/careers/",
@@ -1232,6 +1246,20 @@ window.JOBS_DATA = {
       "name": "Pet Circle",
       "type": "Ecommerce / Pet",
       "careers_url": "https://www.petcircle.com.au/careers",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Petbarn",
+      "type": "Pet retail",
+      "careers_url": "https://www.petbarn.com.au/careers",
       "tracked": false,
       "city_jobs": null,
       "city_jobs_min": false,
