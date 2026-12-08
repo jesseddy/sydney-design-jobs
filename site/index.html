@@ -979,7 +979,7 @@
       border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
     }
     .outline-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
-    /* "Get updates" sheet: two option cards, each with its thing to copy and Copy built in. */
+    /* "Get updates" sheet: an option card with its thing to copy and Copy built in. */
     .update-option {
       margin-top: 1rem; padding: 1.125rem 1.25rem 1.25rem;
       border: 1px solid var(--line-color); border-radius: 8px;
@@ -988,15 +988,6 @@
     .update-title { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.25rem; font-size: 1rem; font-weight: 500; color: var(--pico-h3-color); }
     .option-icon { flex: none; color: var(--pico-primary); }
     .update-text { margin: 0 0 0.875rem; font-size: 0.9rem; color: var(--pico-muted-color); }
-    .update-caption { margin: 0.5rem 0 0; font-size: 0.8125rem; color: var(--pico-muted-color); }
-    /* The prompt: a tinted card with a small header row (label, Copy). */
-    .copy-card { border-radius: 6px; background: var(--group-header-bg); overflow: hidden; }
-    .copy-card-head {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0.375rem 0.5rem 0.375rem 0.875rem; border-bottom: 1px solid var(--line-color);
-      font-size: 0.75rem; font-weight: 500; color: var(--pico-muted-color);
-    }
-    .copy-card-body { margin: 0; padding: 0.75rem 0.875rem 0.875rem; font-size: 0.875rem; line-height: 1.55; color: var(--pico-h4-color); overflow-wrap: anywhere; white-space: pre-line; }  /* the prompt is numbered lines */
     /* The feed: one line, like a search field, with Copy joined to its right edge. */
     .copy-field {
       display: flex; align-items: center; gap: 0.5rem;
@@ -1190,28 +1181,16 @@
     </article>
   </dialog>
 
-  <!-- "Get updates" sheet: how to hear about new roles (an assistant on a schedule, or RSS).
-       The site address in the prompt and feed link is filled in from the page's own address. -->
+  <!-- "Get updates" sheet: how to hear about new roles (RSS).
+       The site address in the feed link is filled in from the page's own address. -->
   <dialog class="sheet" id="updates" aria-labelledby="updates-title" data-open="false">
     <article class="sheet-panel t-panel-slide" data-open="false">
       <header class="sheet-header">
         <h2 id="updates-title" tabindex="-1" autofocus>Get updates on new roles</h2>
       </header>
       <p>The site checks company careers pages every hour. Instead of checking back, you can have new design roles come to you.</p>
-      <!-- Two ways, each a card: icon and title, one line, then the thing to copy with Copy built in.
-           Icons are Lucide "sparkles", "rss" and "copy" (lucide.dev, ISC licence). -->
-      <section class="update-option" aria-labelledby="updates-ai">
-        <h3 class="update-title" id="updates-ai"><svg class="option-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>Ask ChatGPT or Claude</h3>
-        <p class="update-text">Set up a scheduled task with this prompt.</p>
-        <div class="copy-card">
-          <div class="copy-card-head">
-            <span>Prompt</span>
-            <button type="button" class="copy-button" data-copy="updates-prompt"><svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-label">Copy</span></button>
-          </div>
-          <p class="copy-card-body" id="updates-prompt"></p>
-        </div>
-        <p class="update-caption">Needs an assistant that can run scheduled tasks. Change the time to suit you.</p>
-      </section>
+      <!-- A card: icon and title, one line, then the thing to copy with Copy built in.
+           Icons are Lucide "rss" and "copy" (lucide.dev, ISC licence). -->
       <section class="update-option" aria-labelledby="updates-rss">
         <h3 class="update-title" id="updates-rss"><svg class="option-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>Use a feed reader</h3>
         <p class="update-text">Add this feed to Feedly, NetNewsWire or Slack’s RSS app.</p>
@@ -1772,12 +1751,12 @@
       document.querySelectorAll("[data-open-about]").forEach(b => b.addEventListener("click", about.open));
     }
 
-    // The site's public address, for the "Get updates" prompt and feed link. Set it when the site
+    // The site's public address, for the "Get updates" feed link. Set it when the site
     // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
     // sheet shows a placeholder, never this computer's file path or localhost.
     const PUBLIC_URL = CITY.site_url || "https://jesseddy.github.io/sydney-design-jobs/";
 
-    // "Get updates": the prompt and feed link, with Copy buttons that say "Copied" for a moment.
+    // "Get updates": the feed link, with a Copy button that say "Copied" for a moment.
     function setupUpdates() {
       const sheet = makeSheet("updates");
       document.getElementById("updates-open").addEventListener("click", sheet.open);
@@ -1785,14 +1764,6 @@
       const base = PUBLIC_URL ? PUBLIC_URL.replace(/\/?$/, "/")
         : local ? "https://[site address]/"
         : location.href.replace(/[?#].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/");
-      // Written once by the visitor, so ChatGPT adds the date itself on each run: the unique
-      // ?check= value makes it fetch a fresh copy instead of one it saved before (seen 7 Dec 2026).
-      document.getElementById("updates-prompt").textContent = [
-        "Every weekday at 9am, check for new Sydney design jobs:",
-        `1. Open ${base}new.json and add “?check=” plus today’s date and the current time to the end of the address, so you always get a fresh copy instead of one you saved before.`,
-        "2. Tell me the “checked_at” time from the file. If it’s more than a few hours old, try once more with a different ?check= value.",
-        "3. List any design roles added since your last check: title, company, location and link for each. If there’s nothing new, say so in one line.",
-      ].join("\n");
       document.getElementById("updates-feed").textContent = `${base}feed.xml`;
       document.querySelectorAll("[data-copy]").forEach(button => {
         const label = button.querySelector(".copy-label");
