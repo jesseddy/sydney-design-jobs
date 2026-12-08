@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 35
+    "consecutive_empty": 36
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -469,7 +469,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 35
+    "consecutive_empty": 36
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -525,10 +525,10 @@
     "name": "Mable",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "design_jobs": 1,
     "sydney_jobs_min": false,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "lever:megaport": {
@@ -595,10 +595,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 90,
+    "sydney_jobs": 92,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 90,
+    "city_jobs": 92,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -783,8 +783,8 @@
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "IncompleteRead: IncompleteRead(2809686 bytes read)",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 1,
@@ -830,7 +830,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 32
+    "consecutive_empty": 33
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -976,10 +976,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 48,
+    "sydney_jobs": 47,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 48,
+    "city_jobs": 47,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {

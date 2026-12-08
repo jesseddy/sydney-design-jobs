@@ -798,7 +798,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Checkbox,ok,2,,0
 2026-12-08,Coates Group,ok,6,,0
 2026-12-08,Colonial First State,ok,4,,0
-2026-12-08,Commonwealth Bank,ok,48,yes,0
+2026-12-08,Commonwealth Bank,ok,47,yes,0
 2026-12-08,Constantinople,ok,9,,0
 2026-12-08,Culture Amp,ok,3,,0
 2026-12-08,Deloitte,ok,70,,0
@@ -832,7 +832,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Lorikeet,ok,6,,0
 2026-12-08,Luxury Escapes,ok,3,,0
 2026-12-08,Lyka,ok,8,,0
-2026-12-08,Mable,ok,16,,1
+2026-12-08,Mable,ok,17,,1
 2026-12-08,Macquarie,ok,22,,7
 2026-12-08,Mantel Group,ok,18,,0
 2026-12-08,MECCA,ok,16,yes,0
@@ -882,10 +882,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Tyro,ok,8,,0
 2026-12-08,Versent,ok,,,0
 2026-12-08,Weel,ok,4,,0
-2026-12-08,Westpac,ok,90,,0
+2026-12-08,Westpac,ok,92,,0
 2026-12-08,Woolworths Group,ok,14,,0
 2026-12-08,Workyard,ok,2,,1
 2026-12-08,Xero,ok,22,,0
 2026-12-08,Zendesk,ok,1,yes,0
 2026-12-08,Zip Co,ok,7,,0
-2026-12-08,Zurich,ok,20,,1
+2026-12-08,Zurich,failed,,,
