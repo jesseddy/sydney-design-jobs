@@ -909,7 +909,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,Checkbox,ok,2,,0
 2026-12-09,Coates Group,ok,6,,0
 2026-12-09,Colonial First State,ok,4,,0
-2026-12-09,Commonwealth Bank,ok,42,yes,0
+2026-12-09,Commonwealth Bank,ok,44,yes,0
 2026-12-09,Constantinople,ok,9,,0
 2026-12-09,Culture Amp,ok,3,,0
 2026-12-09,Deloitte,ok,70,,0
@@ -930,13 +930,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,Heidi Health,ok,4,,0
 2026-12-09,hipages,ok,4,,0
 2026-12-09,Hireup,ok,3,,1
-2026-12-09,IAG,ok,10,,1
+2026-12-09,IAG,ok,9,,1
 2026-12-09,Immutable,ok,3,,0
 2026-12-09,Iress,ok,3,yes,1
 2026-12-09,Judo Bank,ok,6,,0
 2026-12-09,Karbon,ok,1,,0
 2026-12-09,Koala,ok,3,,0
-2026-12-09,LEAP Legal Software,ok,3,,0
+2026-12-09,LEAP Legal Software,ok,2,,0
 2026-12-09,Lendlease,ok,,,0
 2026-12-09,Lightspeed,ok,1,,0
 2026-12-09,Linktree,ok,9,,2
@@ -972,13 +972,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,Rokt,ok,1,,0
 2026-12-09,SafetyCulture (Mitti),ok,3,,0
 2026-12-09,Safewill,ok,13,,1
-2026-12-09,Salesforce,ok,,,0
+2026-12-09,Salesforce,ok,16,yes,0
 2026-12-09,SBS,ok,7,,0
 2026-12-09,SEEK,ok,0,,0
 2026-12-09,Shippit,ok,0,,0
 2026-12-09,Silicon Quantum Computing,ok,12,,0
 2026-12-09,Sitemate,ok,0,,0
-2026-12-09,SiteMinder,ok,3,,0
+2026-12-09,SiteMinder,ok,4,,0
 2026-12-09,Skip Loans,ok,4,,0
 2026-12-09,Sonder,ok,8,,0
 2026-12-09,Stake,ok,3,,0
@@ -999,5 +999,5 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,Workyard,ok,2,,1
 2026-12-09,Xero,ok,22,,0
 2026-12-09,Zendesk,ok,1,yes,0
-2026-12-09,Zip Co,ok,7,,0
+2026-12-09,Zip Co,ok,8,,0
 2026-12-09,Zurich,ok,21,,1
