@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T06:39:48Z",
+  "checked_at": "2026-12-08T07:21:35Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 29,
+      "city_jobs": 27,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 29,
+      "sydney_jobs": 27,
       "sydney_jobs_min": false
     },
     {
@@ -218,7 +218,7 @@ window.JOBS_DATA = {
       "type": "Fintech / Insurtech",
       "careers_url": "https://jobs.ashbyhq.com/bjakcareer",
       "tracked": true,
-      "city_jobs": 38,
+      "city_jobs": 54,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 4,
@@ -231,7 +231,7 @@ window.JOBS_DATA = {
         "source_date": "about Oct 2026",
         "added": "2026-11-30"
       },
-      "sydney_jobs": 38,
+      "sydney_jobs": 54,
       "sydney_jobs_min": false
     },
     {
@@ -533,13 +533,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 101,
+      "city_jobs": 91,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 101,
+      "sydney_jobs": 91,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1471,14 +1471,14 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 17,
-      "city_jobs_min": true,
-      "count_unknown": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "SBS",
@@ -1681,13 +1681,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 26,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 26,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
@@ -1863,13 +1863,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 92,
+      "city_jobs": 94,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 92,
+      "sydney_jobs": 94,
       "sydney_jobs_min": false
     },
     {
@@ -2050,16 +2050,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-01T19:01:56.428Z",
       "updated_at": null,
       "first_seen": "2026-12-01T19:48:43Z",
-      "seeded": false
-    },
-    {
-      "company": "IAG",
-      "title": "Senior Designer, Experience Design",
-      "location": "Sydney, New South Wales; Melbourne, Victoria; Brisbane, Queensland; Adelaide, South Australia; Perth, Western Australia",
-      "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
-      "posted_at": "2026-11-13T06:06:56.498+0000",
-      "updated_at": null,
-      "first_seen": "2026-12-01T09:57:24Z",
       "seeded": false
     },
     {

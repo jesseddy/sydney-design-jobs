@@ -783,14 +783,14 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Accenture (AU),ok,,,0
 2026-12-08,AIA Australia,ok,,,0
 2026-12-08,Airtasker,ok,4,,0
-2026-12-08,Airwallex,ok,29,,2
+2026-12-08,Airwallex,ok,27,,2
 2026-12-08,AKQA,ok,5,,1
 2026-12-08,AMP,ok,16,,0
 2026-12-08,ANZ,ok,19,,0
 2026-12-08,Archistar,ok,3,,0
 2026-12-08,Atlassian,ok,8,yes,1
 2026-12-08,Betashares,ok,9,,0
-2026-12-08,BJAK,ok,38,,4
+2026-12-08,BJAK,ok,54,,4
 2026-12-08,Blinq,ok,7,,1
 2026-12-08,Block (Afterpay / Square),ok,15,,0
 2026-12-08,Brighte,ok,0,,0
@@ -807,7 +807,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Domain (CoStar),ok,11,,0
 2026-12-08,Dovetail,ok,2,,0
 2026-12-08,Employment Hero,ok,24,,0
-2026-12-08,Endeavour Group,ok,101,,0
+2026-12-08,Endeavour Group,ok,91,,0
 2026-12-08,Envato,ok,6,,2
 2026-12-08,Eucalyptus,ok,19,,1
 2026-12-08,Fabric Group,ok,3,,1
@@ -819,7 +819,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Heidi Health,ok,4,,0
 2026-12-08,hipages,ok,4,,0
 2026-12-08,Hireup,ok,3,,1
-2026-12-08,IAG,ok,12,,2
+2026-12-08,IAG,ok,8,,0
 2026-12-08,Immutable,ok,3,,0
 2026-12-08,Iress,ok,3,yes,1
 2026-12-08,Judo Bank,ok,6,,0
@@ -861,7 +861,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Rokt,ok,1,,0
 2026-12-08,SafetyCulture (Mitti),ok,3,,0
 2026-12-08,Safewill,ok,13,,1
-2026-12-08,Salesforce,ok,17,yes,0
+2026-12-08,Salesforce,ok,,,0
 2026-12-08,SBS,ok,7,,0
 2026-12-08,SEEK,ok,0,,0
 2026-12-08,Shippit,ok,0,,0
@@ -872,7 +872,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Sonder,ok,8,,0
 2026-12-08,Stake,ok,3,,0
 2026-12-08,Stripe,ok,17,,0
-2026-12-08,Suncorp,ok,26,,0
+2026-12-08,Suncorp,ok,25,,0
 2026-12-08,TAL,ok,16,yes,0
 2026-12-08,TEG,ok,5,,0
 2026-12-08,Telstra,ok,7,yes,0
@@ -883,7 +883,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-08,Ubank,ok,2,,0
 2026-12-08,Versent,ok,,,0
 2026-12-08,Weel,ok,4,,0
-2026-12-08,Westpac,ok,92,,0
+2026-12-08,Westpac,ok,94,,0
 2026-12-08,Woolworths Group,ok,14,,0
 2026-12-08,Workyard,ok,2,,1
 2026-12-08,Xero,ok,22,,0

@@ -43,20 +43,20 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 29,
+    "sydney_jobs": 27,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 29,
+    "city_jobs": 27,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
     "name": "BJAK",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 38,
+    "sydney_jobs": 54,
     "sydney_jobs_min": false,
     "design_jobs": 4,
-    "city_jobs": 38,
+    "city_jobs": 54,
     "city_jobs_min": false
   },
   "ashby:dovetail": {
@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 39
+    "consecutive_empty": 40
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -194,10 +194,10 @@
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 101,
+    "sydney_jobs": 91,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 101,
+    "city_jobs": 91,
     "city_jobs_min": false
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 39
+    "consecutive_empty": 40
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -605,10 +605,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 92,
+    "sydney_jobs": 94,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 92,
+    "city_jobs": 94,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -635,10 +635,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 25,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 26,
+    "city_jobs": 25,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -655,10 +655,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 2,
-    "city_jobs": 12,
+    "design_jobs": 0,
+    "city_jobs": 8,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 36
+    "consecutive_empty": 37
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1076,11 +1076,11 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": null,
     "design_jobs": 0,
-    "sydney_jobs_min": true,
-    "city_jobs": 17,
-    "city_jobs_min": true
+    "sydney_jobs_min": false,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
