@@ -2,10 +2,19 @@
   "about": "New UX and product design roles in Sydney, from company careers pages. Lists roles first seen in the last 14 days that are still open, newest first. To report only what's new since your last check, compare each role's id or first_seen.",
   "city": "sydney",
   "site": "https://jesseddy.github.io/sydney-design-jobs",
-  "checked_at": "2026-12-08T05:18:24Z",
+  "checked_at": "2026-12-08T06:17:12Z",
   "days": 14,
-  "count": 6,
+  "count": 7,
   "roles": [
+    {
+      "id": "smartrecruiters:qantasgroup:6000000001636318",
+      "title": "Senior Product Designer",
+      "company": "Qantas",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001636318",
+      "posted_at": "2026-12-08T05:34:35.537Z",
+      "first_seen": "2026-12-08T06:17:12Z"
+    },
     {
       "id": "jobadder:jobs.hireup.link/xml/:1137142",
       "title": "Lead Product Designer (Contract)",

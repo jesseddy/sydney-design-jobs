@@ -53,10 +53,10 @@
     "name": "BJAK",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 54,
+    "sydney_jobs": 45,
     "sydney_jobs_min": false,
     "design_jobs": 4,
-    "city_jobs": 54,
+    "city_jobs": 45,
     "city_jobs_min": false
   },
   "ashby:dovetail": {
@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 37
+    "consecutive_empty": 38
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -469,7 +469,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 37
+    "consecutive_empty": 38
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -483,8 +483,8 @@
   },
   "lever:cxnpl": {
     "name": "Constantinople",
-    "consecutive_failures": 1,
-    "last_error": "TimeoutError: The read operation timed out",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -595,10 +595,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 96,
+    "sydney_jobs": 92,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 96,
+    "city_jobs": 92,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -713,8 +713,8 @@
   },
   "smartrecruiters:canva": {
     "name": "Canva",
-    "consecutive_failures": 1,
-    "last_error": "IncompleteRead: IncompleteRead(0 bytes read)",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 10,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -736,7 +736,7 @@
     "consecutive_failures": 0,
     "last_error": null,
     "sydney_jobs": 25,
-    "design_jobs": 2,
+    "design_jobs": 3,
     "sydney_jobs_min": false,
     "city_jobs": 25,
     "city_jobs_min": false
@@ -783,12 +783,12 @@
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 2,
-    "last_error": "IncompleteRead: IncompleteRead(2515138 bytes read)",
-    "sydney_jobs": 20,
+    "consecutive_failures": 0,
+    "last_error": null,
+    "sydney_jobs": 21,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 20,
+    "city_jobs": 21,
     "city_jobs_min": false
   },
   "teamtailor:careers.mantelgroup.com.au": {
@@ -830,7 +830,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 34
+    "consecutive_empty": 35
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1066,10 +1066,10 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {

@@ -443,6 +443,19 @@
   },
   "jobs": [
     {
+      "id": "smartrecruiters:qantasgroup:6000000001636318",
+      "company": "Qantas",
+      "title": "Senior Product Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001636318",
+      "posted_at": "2026-12-08T05:34:35.537Z",
+      "updated_at": null,
+      "first_seen": "2026-12-08T06:17:12Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "smartrecruiters"
+    },
+    {
       "id": "jobadder:jobs.hireup.link/xml/:1137142",
       "company": "Hireup",
       "title": "Lead Product Designer (Contract)",

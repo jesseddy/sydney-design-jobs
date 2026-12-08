@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-08T05:18:24Z",
+  "checked_at": "2026-12-08T06:17:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -218,7 +218,7 @@ window.JOBS_DATA = {
       "type": "Fintech / Insurtech",
       "careers_url": "https://jobs.ashbyhq.com/bjakcareer",
       "tracked": true,
-      "city_jobs": 54,
+      "city_jobs": 45,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 4,
@@ -231,7 +231,7 @@ window.JOBS_DATA = {
         "source_date": "about Oct 2026",
         "added": "2026-11-30"
       },
-      "sydney_jobs": 54,
+      "sydney_jobs": 45,
       "sydney_jobs_min": false
     },
     {
@@ -1320,7 +1320,7 @@ window.JOBS_DATA = {
       "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 3,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 25,
@@ -1471,13 +1471,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 17,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 17,
       "sydney_jobs_min": true
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 96,
+      "city_jobs": 92,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 96,
+      "sydney_jobs": 92,
       "sydney_jobs_min": false
     },
     {
@@ -1947,17 +1947,27 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     }
   ],
   "jobs": [
+    {
+      "company": "Qantas",
+      "title": "Senior Product Designer",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001636318",
+      "posted_at": "2026-12-08T05:34:35.537Z",
+      "updated_at": null,
+      "first_seen": "2026-12-08T06:17:12Z",
+      "seeded": false
+    },
     {
       "company": "Hireup",
       "title": "Lead Product Designer (Contract)",
