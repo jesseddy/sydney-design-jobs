@@ -16,7 +16,7 @@ from unittest import mock
 from tracker import cities, feeds, filters, healthcheck, http, sitegen, snapshot
 from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, record_for
 from tracker.models import Company, Job
-from tracker.sources import rss, sitemap, workday
+from tracker.sources import jobadder, rss, sitemap, workday
 
 
 class TestHttpChallengeAndPacing(unittest.TestCase):
@@ -407,6 +407,38 @@ class TestReviewFixes(unittest.TestCase):
         self.assertTrue(http.CURL_SITES <= set(http.SITES))
         self.assertIn(http._site_key("acme.wd5.myworkdayjobs.com"), http.CURL_SITES)
         self.assertNotIn(http._site_key("boards-api.greenhouse.io"), http.CURL_SITES)
+
+
+class TestJobAdderSource(unittest.TestCase):
+    FEED = {
+        "Fields": {"Field": [
+            {"@attributes": {"name": "Category"}, "Values": {"Value": [{"@attributes": {"name": "Accounting"}}]}},
+            {"@attributes": {"name": "Location"}, "Values": {"Value": [
+                {"@attributes": {"name": "Sydney"}}, {"@attributes": {"name": "Melbourne"}}]}},
+        ]},
+        "Job": [
+            {"@attributes": {"jid": "1137142", "datePosted": "2026-12-07"},
+             "Title": "Lead Product Designer (Contract)",
+             "Classifications": {"Classification": ["Accounting", "Accountant - Chartered / CPA", "Sydney", "Contract or Temp"]},
+             "Apply": {"Url": "https://apply.jobadder.com/18231/1137142/abc"}},
+            {"@attributes": {"jid": "1136553"}, "Title": "L&D Specialist",
+             "Classifications": {"Classification": ["Accounting", "Sydney / Melbourne"]},
+             "Apply": {"Url": "https://apply.jobadder.com/18231/1136553/abc"}},
+            {"@attributes": {"jid": "1"}, "Title": "No link, skipped"},
+        ],
+    }
+
+    def test_parses_jobs_and_places(self):
+        jobs = jobadder.parse(self.FEED)
+        self.assertEqual([j.id for j in jobs], ["1137142", "1136553"])
+        self.assertEqual(jobs[0].locations, ["Sydney"])  # category names aren't places
+        self.assertEqual(jobs[0].posted_at, "2026-12-07")
+        self.assertEqual(jobs[1].locations, ["Sydney", "Melbourne"])
+        self.assertTrue(filters.matches(jobs[0]))
+
+    def test_single_job_not_in_a_list(self):
+        feed = dict(self.FEED, Job=self.FEED["Job"][0])
+        self.assertEqual(len(jobadder.parse(feed)), 1)
 
 
 if __name__ == "__main__":
