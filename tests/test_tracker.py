@@ -16,7 +16,7 @@ from unittest import mock
 from tracker import cities, feeds, filters, healthcheck, http, sitegen, snapshot
 from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, just_posted, record_for
 from tracker.models import Company, Job
-from tracker.sources import jobadder, rss, sitemap, workday
+from tracker.sources import jobadder, jobadderwidget, rss, sitemap, workday
 
 
 class TestHttpChallengeAndPacing(unittest.TestCase):
@@ -454,6 +454,30 @@ class TestJustPosted(unittest.TestCase):
     def test_older_or_undated_posting_is_seeded(self):
         self.assertFalse(just_posted(self.job("2026-12-05"), "2026-12-08T04:00:22Z"))
         self.assertFalse(just_posted(self.job(None), "2026-12-08T04:00:22Z"))
+
+
+class TestJobAdderWidgetSource(unittest.TestCase):
+    HTML = """ <div class="ja-job-list-container"> <div class="ja-job-list">
+      <div class="job"> <h2 class="title"> <a data-job-id="940261" href="#" title="Senior Product Designer">Senior Product Designer</a> </h2>
+        <div class="meta"> <ul class="classifications"> <li data-id="1"> Banking &amp; Finance </li> <li data-id="2"> Mortgages / Lending </li>
+        <li data-id="3"> Sydney / Melbourne </li> <li data-id="4"> Permanent / Full Time </li> </ul>
+        <p class="date-posted"> 4/12/2026 </p> </div> </div>
+      <div class="job"> <h2 class="title"> <a href="#">No id, skipped</a> </h2> </div>
+    </div> </div>"""
+
+    def test_parses_jobs(self):
+        jobs = jobadderwidget.parse(self.HTML, "https://www.example.com.au/careers")
+        self.assertEqual(len(jobs), 1)
+        job = jobs[0]
+        self.assertEqual(job.id, "940261")
+        self.assertEqual(job.title, "Senior Product Designer")
+        self.assertEqual(job.url, "https://www.example.com.au/careers?ja-job=940261")
+        self.assertEqual(job.locations, ["Sydney", "Melbourne"])  # "Mortgages / Lending" isn't a place
+        self.assertEqual(job.posted_at, "2026-12-04")
+        self.assertTrue(filters.matches(job))
+
+    def test_unwraps_jsonp(self):
+        self.assertEqual(jobadderwidget._unwrap('cb(" \\u003cdiv\\u003e");'), " <div>")
 
 
 if __name__ == "__main__":
