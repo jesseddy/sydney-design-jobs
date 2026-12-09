@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-09T20:17:13Z",
+  "checked_at": "2026-12-09T21:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1625,13 +1625,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.siteminder.com/careers/",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {

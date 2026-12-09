@@ -138,16 +138,16 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 58
+    "consecutive_empty": 59
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 2,
+    "sydney_jobs": 1,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 2,
+    "city_jobs": 1,
     "city_jobs_min": false
   },
   "ashby:skip-loans": {
@@ -489,7 +489,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 58
+    "consecutive_empty": 59
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -693,7 +693,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -850,7 +850,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 55
+    "consecutive_empty": 56
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -964,8 +964,8 @@
   },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": null,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -974,8 +974,8 @@
   },
   "workday:aett.wd3.myworkdayjobs.com/Versent": {
     "name": "Versent",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "city_jobs": 4,
     "city_jobs_min": true,
     "sydney_jobs": 4,
@@ -984,8 +984,8 @@
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
-    "consecutive_failures": 1,
-    "last_error": "HTTPError: HTTP Error 429: ",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": null,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -994,8 +994,8 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 43,
     "design_jobs": 0,
     "sydney_jobs_min": true,
@@ -1004,8 +1004,8 @@
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
     "name": "Domain (CoStar)",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 10,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -1024,8 +1024,8 @@
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
     "name": "Iress",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 3,
     "sydney_jobs_min": true,
     "design_jobs": 1,
@@ -1034,8 +1034,8 @@
   },
   "workday:lendlease.wd3.myworkdayjobs.com/LendleaseCareers": {
     "name": "Lendlease",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "city_jobs": null,
     "city_jobs_min": false,
     "sydney_jobs": null,
@@ -1054,8 +1054,8 @@
   },
   "workday:nib.wd105.myworkdayjobs.com/careers": {
     "name": "nib",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "city_jobs": 0,
     "city_jobs_min": false,
     "sydney_jobs": 0,
@@ -1064,8 +1064,8 @@
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 1,
     "sydney_jobs_min": true,
     "design_jobs": 0,
@@ -1074,8 +1074,8 @@
   },
   "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
     "name": "ResMed",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 21,
     "sydney_jobs_min": true,
     "design_jobs": 0,
@@ -1094,8 +1094,8 @@
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "city_jobs": 12,
     "city_jobs_min": true,
     "sydney_jobs": 12,
@@ -1104,8 +1104,8 @@
   },
   "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
     "name": "Telstra",
-    "consecutive_failures": 1,
-    "last_error": "RefusedThisRun: myworkdayjobs.com refused requests earlier in this run; skipped until next run",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 6,
     "sydney_jobs_min": true,
     "design_jobs": 0,
