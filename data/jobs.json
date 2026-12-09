@@ -447,6 +447,19 @@
   },
   "jobs": [
     {
+      "id": "lever:coatesgroup:9cea4e5a-3ba2-4957-93d8-46f790c533e1",
+      "company": "Coates Group",
+      "title": "UX Design Engineer",
+      "location": "Sydney",
+      "url": "https://jobs.lever.co/coatesgroup/9cea4e5a-3ba2-4957-93d8-46f790c533e1",
+      "posted_at": "2026-12-09T04:48:36+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-09T05:17:11Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "lever"
+    },
+    {
       "id": "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:4329",
       "company": "Colonial First State",
       "title": "Product Designer",
