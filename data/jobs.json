@@ -443,9 +443,39 @@
     "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
       "name": "Ubank",
       "first_checked": "2026-12-08T06:39:48Z"
+    },
+    "ehjobs:resonate-solutions-pty-limited-129yr": {
+      "name": "Resonate",
+      "first_checked": "2026-12-09T06:55:33Z"
     }
   },
   "jobs": [
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:4b2d9d44-52f6-4c11-990d-e6e9b661463e",
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/4b2d9d44-52f6-4c11-990d-e6e9b661463e",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:ab945022-9ef2-449e-9f34-a04d2a9610ba",
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/ab945022-9ef2-449e-9f34-a04d2a9610ba",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
     {
       "id": "lever:coatesgroup:9cea4e5a-3ba2-4957-93d8-46f790c533e1",
       "company": "Coates Group",
@@ -675,7 +705,7 @@
       "url": "https://weel-1739407808.teamtailor.com/jobs/8785254-product-designer",
       "posted_at": "2026-11-24T15:49:45+11:00",
       "first_seen": "2026-11-28T22:02:22Z",
-      "closed_at": "2026-12-07T01:17:11Z",
+      "closed_at": null,
       "seeded": true,
       "system": "teamtailor",
       "updated_at": null

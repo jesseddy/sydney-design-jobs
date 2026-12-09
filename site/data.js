@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-09T06:17:10Z",
+  "checked_at": "2026-12-09T06:55:33Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1439,6 +1439,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": true
     },
     {
+      "name": "Resonate",
+      "type": "CX / SaaS",
+      "careers_url": "https://www.resonate.cx/careers/",
+      "tracked": true,
+      "city_jobs": 5,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 2,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 5,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Riot Games",
       "type": "Gaming",
       "careers_url": "https://www.riotgames.com/en/work-with-us/jobs",
@@ -1877,13 +1891,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://letsweel.com/careers",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -1891,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 102,
+      "city_jobs": 101,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 102,
+      "sydney_jobs": 101,
       "sydney_jobs_min": false
     },
     {
@@ -2000,6 +2014,26 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/4b2d9d44-52f6-4c11-990d-e6e9b661463e",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/ab945022-9ef2-449e-9f34-a04d2a9610ba",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
+      "seeded": false
+    },
     {
       "company": "Coates Group",
       "title": "UX Design Engineer",
@@ -2158,6 +2192,16 @@ window.JOBS_DATA = {
       "posted_at": "2026-11-12T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-11-29T19:52:20Z",
+      "seeded": true
+    },
+    {
+      "company": "Weel",
+      "title": "Product Designer",
+      "location": "Sydney",
+      "url": "https://weel-1739407808.teamtailor.com/jobs/8785254-product-designer",
+      "posted_at": "2026-11-24T15:49:45+11:00",
+      "updated_at": null,
+      "first_seen": "2026-11-28T22:02:22Z",
       "seeded": true
     },
     {
