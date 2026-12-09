@@ -133,12 +133,11 @@
     "name": "Sitemate",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 0,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 0,
-    "city_jobs_min": false,
-    "consecutive_empty": 59
+    "city_jobs": 2,
+    "city_jobs_min": false
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -489,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 59
+    "consecutive_empty": 60
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -565,10 +564,10 @@
     "name": "MYOB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 16,
+    "city_jobs": 15,
     "city_jobs_min": false
   },
   "lever:pexa": {
@@ -665,10 +664,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 8,
     "sydney_jobs_min": false,
-    "design_jobs": 1,
-    "city_jobs": 9,
+    "design_jobs": 0,
+    "city_jobs": 8,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -693,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -850,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 56
+    "consecutive_empty": 57
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",

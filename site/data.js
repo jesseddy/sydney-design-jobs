@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-09T21:17:11Z",
+  "checked_at": "2026-12-09T22:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1093,13 +1093,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Construction tech / SaaS",
       "careers_url": "https://sitemate.com/au/resources/careers/",
       "tracked": true,
-      "city_jobs": 0,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -2142,16 +2142,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-01T19:01:56.428Z",
       "updated_at": null,
       "first_seen": "2026-12-01T19:48:43Z",
-      "seeded": false
-    },
-    {
-      "company": "IAG",
-      "title": "Senior Designer, Experience Design",
-      "location": "Sydney, New South Wales; Melbourne, Victoria; Brisbane, Queensland; Adelaide, South Australia; Perth, Western Australia",
-      "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
-      "posted_at": "2026-11-13T06:06:56.498+0000",
-      "updated_at": null,
-      "first_seen": "2026-12-01T09:57:24Z",
       "seeded": false
     },
     {
