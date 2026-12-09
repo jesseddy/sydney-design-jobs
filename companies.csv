@@ -161,6 +161,8 @@ SBS,Media / Broadcaster,https://careers.sbs.com.au/,rss,careers.sbs.com.au/adlog
 # ---- Added 8 Dec 2026 ----
 Hireup,Health / Disability support,https://hireup.com.au/careers/,jobadder,jobs.hireup.link/xml/,The feed its careers page reads (JobAdder)
 Ubank,Bank (owned by NAB),https://www.ubank.com.au/why-ubank/join-our-team,jobadderwidget,AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team,JobAdder widget on its careers page; roles aren’t on NAB’s board
+# ---- Added 9 Dec 2026 ----
+Resonate,CX / SaaS,https://www.resonate.cx/careers/,ehjobs,resonate-solutions-pty-limited-129yr,Careers page redirects to its Employment Hero jobs board
 # ---- Not tracked yet ----
 Clove,Consumer app / Cooking,https://clove.kitchen/,,,No careers page or job board found (checked 7 Dec 2026)
 News Corp Australia,Media,https://www.newscorpaustralia.com/careers/,,,Workday board dowjones.wd1.myworkdayjobs.com/News_Corp_Australia_Careers found but its jobs had no readable locations; check before tracking (6 Dec 2026)
