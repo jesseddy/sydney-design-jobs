@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-09T06:55:33Z",
+  "checked_at": "2026-12-09T07:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -533,13 +533,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 91,
+      "city_jobs": 89,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 91,
+      "sydney_jobs": 89,
       "sydney_jobs_min": false
     },
     {
@@ -1723,13 +1723,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
