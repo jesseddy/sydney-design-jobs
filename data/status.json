@@ -173,10 +173,10 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 18,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 19,
+    "city_jobs": 18,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
@@ -303,10 +303,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 35,
+    "sydney_jobs": 34,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 35,
+    "city_jobs": 34,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 60
+    "consecutive_empty": 61
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -644,10 +644,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 24,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -684,15 +684,15 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 8,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -754,10 +754,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 26,
     "design_jobs": 3,
     "sydney_jobs_min": false,
-    "city_jobs": 25,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -784,10 +784,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 25,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 57
+    "consecutive_empty": 58
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
