@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 50
+    "consecutive_empty": 51
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -364,10 +364,10 @@
     "name": "Karbon",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 1,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 1,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "greenhouse:prospa": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 50
+    "consecutive_empty": 51
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -775,10 +775,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 27,
+    "sydney_jobs": 28,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 27,
+    "city_jobs": 28,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 47
+    "consecutive_empty": 48
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -966,9 +966,9 @@
     "name": "Versent",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 3,
+    "city_jobs": 4,
     "city_jobs_min": true,
-    "sydney_jobs": 3,
+    "sydney_jobs": 4,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },
@@ -986,10 +986,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 45,
+    "sydney_jobs": 46,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 45,
+    "city_jobs": 46,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
