@@ -447,6 +447,19 @@
   },
   "jobs": [
     {
+      "id": "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:4329",
+      "company": "Colonial First State",
+      "title": "Product Designer",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4329",
+      "posted_at": "2026-12-09",
+      "updated_at": null,
+      "first_seen": "2026-12-09T02:17:10Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "oracle"
+    },
+    {
       "id": "atlassian:atlassian:27427",
       "company": "Atlassian",
       "title": "Principal Product Designer, Service Collection",

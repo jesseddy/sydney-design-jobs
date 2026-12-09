@@ -138,16 +138,16 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 48
+    "consecutive_empty": 49
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 3,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "ashby:skip-loans": {
@@ -214,10 +214,10 @@
     "name": "Macquarie",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 20,
     "design_jobs": 7,
     "sydney_jobs_min": false,
-    "city_jobs": 21,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "bamboohr:shippit": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 48
+    "consecutive_empty": 49
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -605,20 +605,20 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 97,
+    "sydney_jobs": 99,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 97,
+    "city_jobs": 99,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "Colonial First State",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 5,
     "sydney_jobs_min": false,
-    "design_jobs": 0,
-    "city_jobs": 4,
+    "design_jobs": 1,
+    "city_jobs": 5,
     "city_jobs_min": false
   },
   "oracle:fa-esow-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -685,10 +685,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -775,10 +775,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 27,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 26,
+    "city_jobs": 27,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 45
+    "consecutive_empty": 46
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
