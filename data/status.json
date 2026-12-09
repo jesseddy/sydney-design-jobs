@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 52
+    "consecutive_empty": 53
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 52
+    "consecutive_empty": 53
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -625,9 +625,9 @@
     "name": "AMP",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 16,
+    "city_jobs": 15,
     "city_jobs_min": false,
-    "sydney_jobs": 16,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -645,9 +645,9 @@
     "name": "TPG Telecom",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 18,
+    "city_jobs": 19,
     "city_jobs_min": false,
-    "sydney_jobs": 18,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -745,10 +745,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 26,
     "design_jobs": 3,
     "sydney_jobs_min": false,
-    "city_jobs": 25,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 49
+    "consecutive_empty": 50
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1006,10 +1006,10 @@
     "name": "HCF",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 7,
+    "sydney_jobs": 6,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 7,
+    "city_jobs": 6,
     "city_jobs_min": true
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {

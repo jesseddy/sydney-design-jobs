@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-09T05:17:11Z",
+  "checked_at": "2026-12-09T06:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -120,13 +120,13 @@ window.JOBS_DATA = {
       "type": "Financial services / Super",
       "careers_url": "https://www.amp.com.au/about-amp/careers",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -687,13 +687,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": true
     },
     {
@@ -1345,13 +1345,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 3,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
