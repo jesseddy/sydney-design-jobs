@@ -905,11 +905,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,Blinq,ok,7,,1
 2026-12-09,Block (Afterpay / Square),ok,15,,0
 2026-12-09,Brighte,ok,0,,0
-2026-12-09,Canva,ok,10,,0
+2026-12-09,Canva,ok,11,,0
 2026-12-09,Checkbox,ok,2,,0
 2026-12-09,Coates Group,ok,6,,0
 2026-12-09,Colonial First State,ok,5,,1
-2026-12-09,Commonwealth Bank,ok,46,yes,0
+2026-12-09,Commonwealth Bank,ok,45,yes,0
 2026-12-09,Constantinople,ok,9,,0
 2026-12-09,Culture Amp,ok,2,,0
 2026-12-09,Deloitte,ok,70,,0
@@ -949,7 +949,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,MECCA,ok,16,yes,0
 2026-12-09,Megaport,ok,7,,0
 2026-12-09,MONEYME,ok,3,,0
-2026-12-09,MYOB,ok,15,,1
+2026-12-09,MYOB,ok,16,,1
 2026-12-09,NAB,ok,20,,0
 2026-12-09,Neara,ok,15,,0
 2026-12-09,Nearmap,ok,2,,0
@@ -981,20 +981,20 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-09,SiteMinder,ok,2,,0
 2026-12-09,Skip Loans,ok,4,,0
 2026-12-09,Sonder,ok,8,,0
-2026-12-09,Stake,ok,3,,0
+2026-12-09,Stake,ok,2,,0
 2026-12-09,Stripe,ok,16,,0
 2026-12-09,Suncorp,ok,26,,0
 2026-12-09,TAL,ok,13,yes,0
 2026-12-09,TEG,ok,4,,0
 2026-12-09,Telstra,ok,7,yes,0
-2026-12-09,THE ICONIC,ok,10,,0
+2026-12-09,THE ICONIC,ok,9,,0
 2026-12-09,Thoughtworks,ok,0,,0
-2026-12-09,TPG Telecom,ok,20,,0
+2026-12-09,TPG Telecom,ok,19,,0
 2026-12-09,Tyro,ok,7,,0
 2026-12-09,Ubank,ok,2,,0
 2026-12-09,Versent,ok,3,yes,0
 2026-12-09,Weel,ok,4,,0
-2026-12-09,Westpac,ok,99,,0
+2026-12-09,Westpac,ok,100,,0
 2026-12-09,Woolworths Group,ok,14,,0
 2026-12-09,Workyard,ok,2,,1
 2026-12-09,Xero,ok,21,,0
