@@ -138,7 +138,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 47
+    "consecutive_empty": 48
   },
   "ashby:siteminder": {
     "name": "SiteMinder",
@@ -214,10 +214,10 @@
     "name": "Macquarie",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 22,
+    "sydney_jobs": 21,
     "design_jobs": 7,
     "sydney_jobs_min": false,
-    "city_jobs": 22,
+    "city_jobs": 21,
     "city_jobs_min": false
   },
   "bamboohr:shippit": {
@@ -274,10 +274,10 @@
     "name": "Employment Hero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 23,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 24,
+    "city_jobs": 23,
     "city_jobs_min": false
   },
   "gem:linktree": {
@@ -324,10 +324,10 @@
     "name": "Culture Amp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 3,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "greenhouse:eucalyptus": {
@@ -384,10 +384,10 @@
     "name": "Quantium",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "greenhouse:riotgames": {
@@ -479,7 +479,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 47
+    "consecutive_empty": 48
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -605,10 +605,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 96,
+    "sydney_jobs": 97,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 96,
+    "city_jobs": 97,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -840,7 +840,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 44
+    "consecutive_empty": 45
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1076,10 +1076,10 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
