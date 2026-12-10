@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-10T04:17:10Z",
+  "checked_at": "2026-12-10T06:17:13Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -365,13 +365,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Superannuation",
       "careers_url": "https://www.cfs.com.au/about-us/cfs-careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -435,13 +435,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 71,
+      "city_jobs": 72,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 71,
+      "sydney_jobs": 72,
       "sydney_jobs_min": false
     },
     {
@@ -855,13 +855,13 @@ window.JOBS_DATA = {
       "type": "Legal tech",
       "careers_url": "https://careers.leaplegalsoftware.com/",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 100,
+      "city_jobs": 97,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 100,
+      "sydney_jobs": 97,
       "sydney_jobs_min": false
     },
     {

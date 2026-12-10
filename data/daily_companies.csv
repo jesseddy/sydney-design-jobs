@@ -1020,11 +1020,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Canva,ok,11,,0
 2026-12-10,Checkbox,ok,2,,0
 2026-12-10,Coates Group,ok,8,,1
-2026-12-10,Colonial First State,ok,5,,1
+2026-12-10,Colonial First State,ok,3,,1
 2026-12-10,Commonwealth Bank,ok,45,yes,1
 2026-12-10,Constantinople,ok,9,,0
 2026-12-10,Culture Amp,ok,2,,0
-2026-12-10,Deloitte,ok,71,,0
+2026-12-10,Deloitte,ok,72,,0
 2026-12-10,Deputy,ok,1,,0
 2026-12-10,DiUS,ok,0,,0
 2026-12-10,Domain (CoStar),ok,11,,0
@@ -1048,7 +1048,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Judo Bank,ok,6,,0
 2026-12-10,Karbon,ok,2,,0
 2026-12-10,Koala,ok,3,,0
-2026-12-10,LEAP Legal Software,ok,2,,0
+2026-12-10,LEAP Legal Software,ok,3,,0
 2026-12-10,Lendlease,ok,,,0
 2026-12-10,Lightspeed,ok,1,,0
 2026-12-10,Linktree,ok,9,,2
@@ -1107,7 +1107,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Ubank,ok,2,,0
 2026-12-10,Versent,ok,4,yes,0
 2026-12-10,Weel,ok,5,,1
-2026-12-10,Westpac,ok,100,,0
+2026-12-10,Westpac,ok,97,,0
 2026-12-10,Woolworths Group,ok,15,,0
 2026-12-10,Workyard,ok,2,,1
 2026-12-10,Xero,ok,19,,0

@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 64
+    "consecutive_empty": 65
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -614,20 +614,20 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 100,
+    "sydney_jobs": 97,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 100,
+    "city_jobs": 97,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "Colonial First State",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 5,
+    "city_jobs": 3,
     "city_jobs_min": false
   },
   "oracle:fa-esow-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -794,9 +794,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 71,
+    "city_jobs": 72,
     "city_jobs_min": false,
-    "sydney_jobs": 71,
+    "sydney_jobs": 72,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 61
+    "consecutive_empty": 62
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -915,10 +915,10 @@
     "name": "LEAP Legal Software",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 2,
+    "sydney_jobs": 3,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 2,
+    "city_jobs": 3,
     "city_jobs_min": false
   },
   "workable:lyka": {
