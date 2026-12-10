@@ -103,10 +103,10 @@
     "name": "Neara",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "ashby:openai-deployment-company": {
@@ -173,10 +173,10 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 19,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 18,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 63
+    "consecutive_empty": 64
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 99,
+    "sydney_jobs": 100,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 99,
+    "city_jobs": 100,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -684,15 +684,15 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 14,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 12,
+    "city_jobs": 14,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 60
+    "consecutive_empty": 61
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
