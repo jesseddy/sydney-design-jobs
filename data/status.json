@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 32,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 31,
+    "city_jobs": 32,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 69
+    "consecutive_empty": 70
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 94,
+    "sydney_jobs": 92,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 94,
+    "city_jobs": 92,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -644,10 +644,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 26,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 24,
+    "city_jobs": 26,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -754,10 +754,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 27,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 25,
+    "city_jobs": 27,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 66
+    "consecutive_empty": 67
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1005,10 +1005,10 @@
     "name": "Domain (CoStar)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 10,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "workday:hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site": {

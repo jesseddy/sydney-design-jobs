@@ -1118,7 +1118,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Accenture (AU),ok,,,0
 2026-12-11,AIA Australia,ok,,,0
 2026-12-11,Airtasker,ok,4,,0
-2026-12-11,Airwallex,ok,31,,2
+2026-12-11,Airwallex,ok,32,,2
 2026-12-11,AKQA,ok,5,,1
 2026-12-11,AMP,ok,15,,0
 2026-12-11,ANZ,ok,14,,0
@@ -1139,7 +1139,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Deloitte,ok,70,,0
 2026-12-11,Deputy,ok,1,,0
 2026-12-11,DiUS,ok,0,,0
-2026-12-11,Domain (CoStar),ok,10,,0
+2026-12-11,Domain (CoStar),ok,9,,0
 2026-12-11,Dovetail,ok,1,,0
 2026-12-11,Employment Hero,ok,23,,0
 2026-12-11,Endeavour Group,ok,89,,0
@@ -1187,7 +1187,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Propeller Aero,ok,9,,1
 2026-12-11,Prospa,ok,8,,0
 2026-12-11,Q-CTRL,ok,12,,0
-2026-12-11,Qantas,ok,25,,2
+2026-12-11,Qantas,ok,27,,2
 2026-12-11,Quantium,ok,15,,0
 2026-12-11,REA Group,ok,1,yes,0
 2026-12-11,Relevance AI,ok,1,,0
@@ -1208,7 +1208,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Sonder,ok,8,,0
 2026-12-11,Stake,ok,2,,0
 2026-12-11,Stripe,ok,16,,0
-2026-12-11,Suncorp,ok,24,,0
+2026-12-11,Suncorp,ok,26,,0
 2026-12-11,TAL,ok,12,yes,0
 2026-12-11,TEG,ok,4,,0
 2026-12-11,Telstra,ok,5,yes,0
@@ -1219,7 +1219,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Ubank,ok,2,,0
 2026-12-11,Versent,ok,4,yes,0
 2026-12-11,Weel,ok,5,,1
-2026-12-11,Westpac,ok,94,,0
+2026-12-11,Westpac,ok,92,,0
 2026-12-11,Woolworths Group,ok,14,,0
 2026-12-11,Workyard,ok,2,,1
 2026-12-11,Xero,ok,19,,0
