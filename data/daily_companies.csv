@@ -1015,19 +1015,19 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Betashares,ok,9,,0
 2026-12-10,BJAK,ok,54,,4
 2026-12-10,Blinq,ok,7,,1
-2026-12-10,Block (Afterpay / Square),ok,14,,0
+2026-12-10,Block (Afterpay / Square),ok,15,,0
 2026-12-10,Brighte,ok,0,,0
 2026-12-10,Canva,ok,11,,0
 2026-12-10,Checkbox,ok,2,,0
 2026-12-10,Coates Group,ok,7,,1
 2026-12-10,Colonial First State,ok,5,,1
-2026-12-10,Commonwealth Bank,ok,43,yes,0
+2026-12-10,Commonwealth Bank,ok,44,yes,1
 2026-12-10,Constantinople,ok,9,,0
 2026-12-10,Culture Amp,ok,2,,0
 2026-12-10,Deloitte,ok,70,,0
 2026-12-10,Deputy,ok,1,,0
 2026-12-10,DiUS,ok,0,,0
-2026-12-10,Domain (CoStar),ok,10,,0
+2026-12-10,Domain (CoStar),ok,11,,0
 2026-12-10,Dovetail,ok,1,,0
 2026-12-10,Employment Hero,ok,23,,0
 2026-12-10,Endeavour Group,ok,89,,0
@@ -1036,15 +1036,15 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Fabric Group,ok,3,,1
 2026-12-10,Fitness Passport,ok,2,,0
 2026-12-10,Go1,ok,1,,0
-2026-12-10,Google (Sydney),ok,34,,0
-2026-12-10,Harrison.ai,ok,2,,0
+2026-12-10,Google (Sydney),ok,35,,0
+2026-12-10,Harrison.ai,ok,1,,0
 2026-12-10,HCF,ok,6,yes,0
 2026-12-10,Heidi Health,ok,4,,0
 2026-12-10,hipages,ok,4,,0
 2026-12-10,Hireup,ok,3,,1
 2026-12-10,IAG,ok,8,,0
 2026-12-10,Immutable,ok,3,,0
-2026-12-10,Iress,ok,3,yes,1
+2026-12-10,Iress,ok,4,yes,1
 2026-12-10,Judo Bank,ok,6,,0
 2026-12-10,Karbon,ok,2,,0
 2026-12-10,Koala,ok,3,,0
@@ -1060,7 +1060,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Mantel Group,ok,18,,0
 2026-12-10,MECCA,ok,16,yes,0
 2026-12-10,Megaport,ok,7,,0
-2026-12-10,MONEYME,ok,3,,0
+2026-12-10,MONEYME,ok,2,,0
 2026-12-10,MYOB,ok,15,,1
 2026-12-10,NAB,failed,,,
 2026-12-10,Neara,ok,15,,0
@@ -1076,7 +1076,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Prospa,ok,8,,0
 2026-12-10,Q-CTRL,ok,12,,0
 2026-12-10,Qantas,ok,26,,3
-2026-12-10,Quantium,ok,16,,0
+2026-12-10,Quantium,ok,17,,0
 2026-12-10,REA Group,ok,1,yes,0
 2026-12-10,Relevance AI,ok,1,,0
 2026-12-10,ResMed,ok,21,yes,0
@@ -1085,7 +1085,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Rokt,ok,1,,0
 2026-12-10,SafetyCulture (Mitti),ok,3,,0
 2026-12-10,Safewill,ok,13,,1
-2026-12-10,Salesforce,ok,16,yes,0
+2026-12-10,Salesforce,ok,17,yes,0
 2026-12-10,SBS,ok,7,,0
 2026-12-10,SEEK,ok,0,,0
 2026-12-10,Shippit,ok,0,,0
@@ -1107,7 +1107,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-10,Ubank,ok,2,,0
 2026-12-10,Versent,ok,4,yes,0
 2026-12-10,Weel,ok,5,,1
-2026-12-10,Westpac,ok,98,,0
+2026-12-10,Westpac,ok,100,,0
 2026-12-10,Woolworths Group,ok,15,,0
 2026-12-10,Workyard,ok,2,,1
 2026-12-10,Xero,ok,18,,0

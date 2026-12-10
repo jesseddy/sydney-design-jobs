@@ -451,6 +451,19 @@
   },
   "jobs": [
     {
+      "id": "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers:/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",
+      "company": "Commonwealth Bank",
+      "title": "Senior Product Designer, PaidIt",
+      "location": "Sydney CBD Area",
+      "url": "https://cba.wd3.myworkdayjobs.com/CommBank_Careers/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",
+      "posted_at": "2026-12-10",
+      "updated_at": null,
+      "first_seen": "2026-12-10T00:17:09Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "workday"
+    },
+    {
       "id": "ehjobs:resonate-solutions-pty-limited-129yr:4b2d9d44-52f6-4c11-990d-e6e9b661463e",
       "company": "Resonate",
       "title": "Product Designer (Intern)",
