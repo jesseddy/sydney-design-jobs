@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 66
+    "consecutive_empty": 67
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 10,
+    "consecutive_failures": 11,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 63
+    "consecutive_empty": 64
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
