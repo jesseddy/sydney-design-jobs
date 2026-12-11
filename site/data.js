@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-11T02:17:10Z",
+  "checked_at": "2026-12-11T03:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -995,13 +995,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1037,13 +1037,13 @@ window.JOBS_DATA = {
       "type": "Retail / consumer",
       "careers_url": "https://www.mecca.com/en-au/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": true
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Investing",
       "careers_url": "https://hellostake.com/au/careers",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1751,13 +1751,13 @@ window.JOBS_DATA = {
       "type": "Ticketing / Live entertainment",
       "careers_url": "https://www.teg.com.au/teg-careers/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://careers.tyro.com/",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 86,
+      "city_jobs": 84,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 86,
+      "sydney_jobs": 84,
       "sydney_jobs_min": false
     },
     {
