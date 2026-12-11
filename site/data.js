@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-11T04:17:11Z",
+  "checked_at": "2026-12-11T05:32:22Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 41,
+      "city_jobs": 42,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 41,
+      "sydney_jobs": 42,
       "sydney_jobs_min": true
     },
     {
@@ -687,13 +687,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 6,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 6,
       "sydney_jobs_min": true
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -1093,13 +1093,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / SaaS",
       "careers_url": "https://q-ctrl.com/careers",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1345,13 +1345,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 29,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 29,
       "sydney_jobs_min": false
     },
     {
@@ -1387,13 +1387,13 @@ window.JOBS_DATA = {
       "type": "Proptech / Marketplace",
       "careers_url": "https://www.rea-group.com/careers/jobs/",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 2,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 2,
       "sydney_jobs_min": true
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "CX / SaaS",
       "careers_url": "https://www.resonate.cx/careers/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1765,13 +1765,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.telstra.com.au/careers",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": true
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 83,
+      "city_jobs": 80,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 83,
+      "sydney_jobs": 80,
       "sydney_jobs_min": false
     },
     {
@@ -2015,6 +2015,26 @@ window.JOBS_DATA = {
   ],
   "jobs": [
     {
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/45a30bb5-62e5-4467-bab4-1e36ab702871",
+      "posted_at": "2026-12-11",
+      "updated_at": null,
+      "first_seen": "2026-12-11T05:32:22Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/6a2ce809-236e-4cea-90c3-fc1c60e8a140",
+      "posted_at": "2026-12-11",
+      "updated_at": null,
+      "first_seen": "2026-12-11T05:32:22Z",
+      "seeded": false
+    },
+    {
       "company": "Commonwealth Bank",
       "title": "Senior Product Designer, PaidIt",
       "location": "Sydney CBD Area",
@@ -2022,26 +2042,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-10",
       "updated_at": null,
       "first_seen": "2026-12-10T00:17:09Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/4b2d9d44-52f6-4c11-990d-e6e9b661463e",
-      "posted_at": "2026-12-08",
-      "updated_at": null,
-      "first_seen": "2026-12-09T06:55:33Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/ab945022-9ef2-449e-9f34-a04d2a9610ba",
-      "posted_at": "2026-12-08",
-      "updated_at": null,
-      "first_seen": "2026-12-09T06:55:33Z",
       "seeded": false
     },
     {

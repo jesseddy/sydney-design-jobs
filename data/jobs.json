@@ -451,6 +451,32 @@
   },
   "jobs": [
     {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:45a30bb5-62e5-4467-bab4-1e36ab702871",
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/45a30bb5-62e5-4467-bab4-1e36ab702871",
+      "posted_at": "2026-12-11",
+      "updated_at": null,
+      "first_seen": "2026-12-11T05:32:22Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:6a2ce809-236e-4cea-90c3-fc1c60e8a140",
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/6a2ce809-236e-4cea-90c3-fc1c60e8a140",
+      "posted_at": "2026-12-11",
+      "updated_at": null,
+      "first_seen": "2026-12-11T05:32:22Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
       "id": "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers:/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",
       "company": "Commonwealth Bank",
       "title": "Senior Product Designer, PaidIt",
@@ -472,7 +498,7 @@
       "posted_at": "2026-12-08",
       "updated_at": null,
       "first_seen": "2026-12-09T06:55:33Z",
-      "closed_at": null,
+      "closed_at": "2026-12-11T05:32:22Z",
       "seeded": false,
       "system": "ehjobs"
     },
@@ -485,7 +511,7 @@
       "posted_at": "2026-12-08",
       "updated_at": null,
       "first_seen": "2026-12-09T06:55:33Z",
-      "closed_at": null,
+      "closed_at": "2026-12-11T05:32:22Z",
       "seeded": false,
       "system": "ehjobs"
     },

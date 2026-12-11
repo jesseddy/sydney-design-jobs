@@ -273,9 +273,9 @@
     "name": "Resonate",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 3,
+    "city_jobs": 4,
     "city_jobs_min": false,
-    "sydney_jobs": 3,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 2
   },
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 75
+    "consecutive_empty": 76
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -564,10 +564,10 @@
     "name": "MYOB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 14,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "lever:pexa": {
@@ -594,15 +594,15 @@
     "name": "Q-CTRL",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 12,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 83,
+    "sydney_jobs": 80,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 83,
+    "city_jobs": 80,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -664,10 +664,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 7,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 6,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -754,10 +754,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 27,
+    "sydney_jobs": 29,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 27,
+    "city_jobs": 29,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 72
+    "consecutive_empty": 73
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -995,10 +995,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 41,
+    "sydney_jobs": 42,
     "design_jobs": 1,
     "sydney_jobs_min": true,
-    "city_jobs": 41,
+    "city_jobs": 42,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
@@ -1015,10 +1015,10 @@
     "name": "HCF",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 6,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 6,
     "city_jobs_min": true
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
@@ -1065,10 +1065,10 @@
     "name": "REA Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 1,
+    "sydney_jobs": 2,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 1,
+    "city_jobs": 2,
     "city_jobs_min": true
   },
   "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
@@ -1105,10 +1105,10 @@
     "name": "Telstra",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 3,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 4,
+    "city_jobs": 3,
     "city_jobs_min": true
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
