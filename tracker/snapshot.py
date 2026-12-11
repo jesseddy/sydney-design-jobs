@@ -221,6 +221,41 @@ def record(
     }
     replace_day(daily_path, daily_fields, day_str, [row])
     replace_day(daily_companies_path, company_fields, day_str, company_rows)
+    if city is not None:  # tracker runs always pass the city; tests that patch DAILY don't
+        write_site_trends(active_city, daily_path)
+
+
+# What the trends page (site/trends.html) charts, from daily.csv. Written into the site folder on
+# every full run, since the site can't read data/.
+TREND_FIELDS = [
+    "open_design_roles", "open_design_lead", "open_design_staff", "open_design_senior", "open_design_designer",
+    "new_design_roles", "closed_design_roles", "companies_hiring_designers", "median_days_design_open",
+    "median_days_to_first_seen", "companies_tracked", "companies_failing",
+]
+
+
+def _number(value: str):
+    if value in ("", None):
+        return None
+    n = float(value)
+    return int(n) if n.is_integer() else n
+
+
+def write_site_trends(city: City, daily_path: Path | None = None) -> Path:
+    daily_path = daily_path or city.daily_csv
+    prefix = city.count_field_prefix
+    fields = TREND_FIELDS + [f"all_{prefix}_roles", f"design_share_of_{prefix}_pct"]
+    days = []
+    for r in read_rows(daily_path):
+        day = {"date": r["date"], "backfilled": r.get("source") == "backfilled"}
+        for f in fields:
+            key = f.replace(f"_{prefix}", "_city")  # same keys for every city
+            day[key] = _number(r.get(f, ""))
+        days.append(day)
+    out = city.site_dir / "trends.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"city": city.name, "days": days}, indent=1) + "\n")
+    return out
 
 
 def backfill(jobs_path: Path, *, city: City | None = None) -> list[str]:
