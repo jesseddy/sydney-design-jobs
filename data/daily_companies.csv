@@ -1154,7 +1154,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Heidi Health,ok,4,,0
 2026-12-11,hipages,ok,4,,0
 2026-12-11,Hireup,ok,3,,1
-2026-12-11,IAG,ok,5,,0
+2026-12-11,IAG,ok,7,,0
 2026-12-11,Immutable,ok,3,,0
 2026-12-11,Iress,ok,3,yes,1
 2026-12-11,Judo Bank,ok,6,,0
@@ -1184,10 +1184,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Optus & amaysim (Singtel),ok,22,,0
 2026-12-11,PEXA,ok,0,,0
 2026-12-11,Procreate,ok,6,,1
-2026-12-11,Propeller Aero,ok,9,,1
+2026-12-11,Propeller Aero,ok,10,,1
 2026-12-11,Prospa,ok,8,,0
 2026-12-11,Q-CTRL,ok,11,,0
-2026-12-11,Qantas,ok,29,,2
+2026-12-11,Qantas,ok,30,,2
 2026-12-11,Quantium,ok,15,,0
 2026-12-11,REA Group,ok,2,yes,0
 2026-12-11,Relevance AI,ok,1,,0
@@ -1208,7 +1208,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Sonder,ok,8,,0
 2026-12-11,Stake,ok,2,,0
 2026-12-11,Stripe,ok,16,,0
-2026-12-11,Suncorp,ok,25,,0
+2026-12-11,Suncorp,ok,22,,0
 2026-12-11,TAL,ok,12,yes,0
 2026-12-11,TEG,ok,5,,0
 2026-12-11,Telstra,ok,3,yes,0
@@ -1219,7 +1219,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Ubank,ok,2,,0
 2026-12-11,Versent,ok,4,yes,0
 2026-12-11,Weel,ok,5,,1
-2026-12-11,Westpac,ok,80,,0
+2026-12-11,Westpac,ok,79,,0
 2026-12-11,Woolworths Group,ok,14,,0
 2026-12-11,Workyard,failed,,,
 2026-12-11,Xero,ok,19,,0
