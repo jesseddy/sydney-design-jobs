@@ -53,10 +53,10 @@
     "name": "BJAK",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 54,
+    "sydney_jobs": 52,
     "sydney_jobs_min": false,
-    "design_jobs": 4,
-    "city_jobs": 54,
+    "design_jobs": 3,
+    "city_jobs": 52,
     "city_jobs_min": false
   },
   "ashby:dovetail": {
@@ -183,10 +183,10 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 10,
     "design_jobs": 2,
     "sydney_jobs_min": true,
-    "city_jobs": 9,
+    "city_jobs": 10,
     "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
@@ -213,10 +213,10 @@
     "name": "Macquarie",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
-    "design_jobs": 7,
+    "sydney_jobs": 19,
+    "design_jobs": 6,
     "sydney_jobs_min": false,
-    "city_jobs": 20,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "bamboohr:shippit": {
@@ -323,10 +323,10 @@
     "name": "Block (Afterpay / Square)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "greenhouse:cultureamp": {
@@ -443,10 +443,10 @@
     "name": "Zip Co",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 8,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "jobadder:jobs.hireup.link/xml/": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 72
+    "consecutive_empty": 73
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -504,10 +504,10 @@
     "name": "Constantinople",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 8,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 9,
+    "city_jobs": 8,
     "city_jobs_min": false
   },
   "lever:deputy": {
@@ -602,8 +602,8 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 1,
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 87,
+    "sydney_jobs": 86,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 87,
+    "city_jobs": 86,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -664,10 +664,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 5,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 6,
+    "city_jobs": 5,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -774,10 +774,10 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 14,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 69
+    "consecutive_empty": 70
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",

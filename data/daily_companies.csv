@@ -1121,20 +1121,20 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Airwallex,ok,32,,2
 2026-12-11,AKQA,ok,5,,1
 2026-12-11,AMP,ok,15,,0
-2026-12-11,ANZ,ok,14,,0
+2026-12-11,ANZ,ok,16,,0
 2026-12-11,Archistar,ok,3,,0
-2026-12-11,Atlassian,ok,9,yes,2
+2026-12-11,Atlassian,ok,10,yes,2
 2026-12-11,Betashares,ok,9,,0
-2026-12-11,BJAK,ok,54,,4
+2026-12-11,BJAK,ok,52,,3
 2026-12-11,Blinq,ok,7,,1
-2026-12-11,Block (Afterpay / Square),ok,15,,0
+2026-12-11,Block (Afterpay / Square),ok,16,,0
 2026-12-11,Brighte,ok,0,,0
 2026-12-11,Canva,ok,11,,0
 2026-12-11,Checkbox,ok,2,,0
 2026-12-11,Coates Group,ok,8,,1
 2026-12-11,Colonial First State,ok,3,,1
 2026-12-11,Commonwealth Bank,ok,41,yes,1
-2026-12-11,Constantinople,ok,9,,0
+2026-12-11,Constantinople,ok,8,,0
 2026-12-11,Culture Amp,ok,2,,0
 2026-12-11,Deloitte,ok,73,,0
 2026-12-11,Deputy,ok,1,,0
@@ -1154,7 +1154,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Heidi Health,ok,4,,0
 2026-12-11,hipages,ok,4,,0
 2026-12-11,Hireup,ok,3,,1
-2026-12-11,IAG,ok,6,,0
+2026-12-11,IAG,ok,5,,0
 2026-12-11,Immutable,ok,3,,0
 2026-12-11,Iress,ok,4,yes,1
 2026-12-11,Judo Bank,ok,6,,0
@@ -1168,7 +1168,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Luxury Escapes,ok,3,,0
 2026-12-11,Lyka,ok,8,,0
 2026-12-11,Mable,ok,18,,1
-2026-12-11,Macquarie,ok,20,,7
+2026-12-11,Macquarie,ok,19,,6
 2026-12-11,Mantel Group,ok,17,,0
 2026-12-11,MECCA,ok,16,yes,0
 2026-12-11,Megaport,ok,7,,0
@@ -1219,10 +1219,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Ubank,ok,2,,0
 2026-12-11,Versent,ok,4,yes,0
 2026-12-11,Weel,ok,5,,1
-2026-12-11,Westpac,ok,87,,0
+2026-12-11,Westpac,ok,86,,0
 2026-12-11,Woolworths Group,ok,14,,0
-2026-12-11,Workyard,ok,2,,1
+2026-12-11,Workyard,failed,,,
 2026-12-11,Xero,ok,19,,0
 2026-12-11,Zendesk,ok,1,yes,0
-2026-12-11,Zip Co,ok,8,,0
+2026-12-11,Zip Co,ok,9,,0
 2026-12-11,Zurich,ok,17,,0

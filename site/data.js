@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-11T01:17:13Z",
+  "checked_at": "2026-12-11T02:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -176,13 +176,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 10,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 10,
       "sydney_jobs_min": true
     },
     {
@@ -218,10 +218,10 @@ window.JOBS_DATA = {
       "type": "Fintech / Insurtech",
       "careers_url": "https://jobs.ashbyhq.com/bjakcareer",
       "tracked": true,
-      "city_jobs": 54,
+      "city_jobs": 52,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 4,
+      "design_jobs": 3,
       "search_only": false,
       "caution": {
         "heading": "Candidates have reported concerns about BJAK’s hiring process",
@@ -231,7 +231,7 @@ window.JOBS_DATA = {
         "source_date": "about Oct 2026",
         "added": "2026-11-30"
       },
-      "sydney_jobs": 54,
+      "sydney_jobs": 52,
       "sydney_jobs_min": false
     },
     {
@@ -253,13 +253,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://block.xyz/careers/jobs",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -393,13 +393,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://www.cxnpl.com/about-us/careers",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -981,13 +981,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://recruitment.macquarie.com/en_US/careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 7,
+      "design_jobs": 6,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 87,
+      "city_jobs": 86,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 87,
+      "sydney_jobs": 86,
       "sydney_jobs_min": false
     },
     {
@@ -1989,13 +1989,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -2135,16 +2135,6 @@ window.JOBS_DATA = {
       "seeded": false
     },
     {
-      "company": "Macquarie",
-      "title": "Product Designer",
-      "location": "Sydney Office",
-      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24871",
-      "posted_at": "2026-12-04",
-      "updated_at": null,
-      "first_seen": "2026-12-04T06:04:09Z",
-      "seeded": false
-    },
-    {
       "company": "Linktree",
       "title": "UX/UI Designer (Web), 6-Month Contract",
       "location": "Australia - Remote; Australia | Remote.; Melbourne, VIC; Sydney, NSW; Australia; Remote, Australia",
@@ -2240,16 +2230,6 @@ window.JOBS_DATA = {
       "location": "Sydney, Australia",
       "url": "https://jobs.ashbyhq.com/bjakcareer/53403e44-7982-42cb-9b1b-cc81f3665a6e",
       "posted_at": "2026-11-23T09:07:58.609+00:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T21:14:54Z",
-      "seeded": true
-    },
-    {
-      "company": "BJAK",
-      "title": "Motions Design Lead",
-      "location": "Sydney, Australia",
-      "url": "https://jobs.ashbyhq.com/bjakcareer/67ebd2d3-b8e6-4b47-a4b6-dfb57cf304f1",
-      "posted_at": "2026-11-23T09:03:39.207+00:00",
       "updated_at": null,
       "first_seen": "2026-11-28T21:14:54Z",
       "seeded": true
