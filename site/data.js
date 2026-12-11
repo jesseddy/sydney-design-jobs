@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-11T08:17:11Z",
+  "checked_at": "2026-12-11T09:17:08Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -393,13 +393,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://www.cxnpl.com/about-us/careers",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -1513,13 +1513,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 18,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 18,
       "sydney_jobs_min": true
     },
     {

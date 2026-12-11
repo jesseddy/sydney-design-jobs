@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 79
+    "consecutive_empty": 80
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -504,10 +504,10 @@
     "name": "Constantinople",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 8,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "lever:deputy": {
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 76
+    "consecutive_empty": 77
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1085,10 +1085,10 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 18,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 17,
+    "city_jobs": 18,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
