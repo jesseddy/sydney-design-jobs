@@ -1119,9 +1119,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,AIA Australia,ok,,,0
 2026-12-11,Airtasker,ok,4,,0
 2026-12-11,Airwallex,ok,32,,2
-2026-12-11,AKQA,ok,5,,1
+2026-12-11,AKQA,ok,4,,1
 2026-12-11,AMP,ok,15,,0
-2026-12-11,ANZ,ok,16,,0
+2026-12-11,ANZ,ok,17,,0
 2026-12-11,Archistar,ok,3,,0
 2026-12-11,Atlassian,ok,10,yes,2
 2026-12-11,Betashares,ok,9,,0
@@ -1136,7 +1136,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Commonwealth Bank,ok,41,yes,1
 2026-12-11,Constantinople,ok,8,,0
 2026-12-11,Culture Amp,ok,2,,0
-2026-12-11,Deloitte,ok,73,,0
+2026-12-11,Deloitte,ok,72,,0
 2026-12-11,Deputy,ok,1,,0
 2026-12-11,DiUS,ok,0,,0
 2026-12-11,Domain (CoStar),ok,9,,0
@@ -1156,7 +1156,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Hireup,ok,3,,1
 2026-12-11,IAG,ok,6,,0
 2026-12-11,Immutable,ok,3,,0
-2026-12-11,Iress,ok,4,yes,1
+2026-12-11,Iress,ok,3,yes,1
 2026-12-11,Judo Bank,ok,6,,0
 2026-12-11,Karbon,ok,2,,0
 2026-12-11,Koala,ok,3,,0
@@ -1165,7 +1165,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Lightspeed,ok,1,,0
 2026-12-11,Linktree,ok,9,,2
 2026-12-11,Lorikeet,ok,6,,0
-2026-12-11,Luxury Escapes,ok,3,,0
+2026-12-11,Luxury Escapes,ok,2,,0
 2026-12-11,Lyka,ok,8,,0
 2026-12-11,Mable,ok,18,,1
 2026-12-11,Macquarie,ok,19,,6
@@ -1192,7 +1192,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,REA Group,ok,1,yes,0
 2026-12-11,Relevance AI,ok,1,,0
 2026-12-11,ResMed,ok,21,yes,0
-2026-12-11,Resonate,ok,5,,2
+2026-12-11,Resonate,ok,3,,2
 2026-12-11,Riot Games,ok,13,,1
 2026-12-11,Rokt,ok,1,,0
 2026-12-11,SafetyCulture (Mitti),ok,3,,0
@@ -1206,12 +1206,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,SiteMinder,ok,1,,0
 2026-12-11,Skip Loans,ok,4,,0
 2026-12-11,Sonder,ok,8,,0
-2026-12-11,Stake,ok,3,,0
+2026-12-11,Stake,ok,2,,0
 2026-12-11,Stripe,ok,16,,0
 2026-12-11,Suncorp,ok,26,,0
 2026-12-11,TAL,ok,12,yes,0
 2026-12-11,TEG,ok,5,,0
-2026-12-11,Telstra,ok,5,yes,0
+2026-12-11,Telstra,ok,4,yes,0
 2026-12-11,THE ICONIC,ok,9,,0
 2026-12-11,Thoughtworks,ok,0,,0
 2026-12-11,TPG Telecom,ok,20,,0
@@ -1219,7 +1219,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Ubank,ok,2,,0
 2026-12-11,Versent,ok,4,yes,0
 2026-12-11,Weel,ok,5,,1
-2026-12-11,Westpac,ok,84,,0
+2026-12-11,Westpac,ok,83,,0
 2026-12-11,Woolworths Group,ok,14,,0
 2026-12-11,Workyard,failed,,,
 2026-12-11,Xero,ok,19,,0

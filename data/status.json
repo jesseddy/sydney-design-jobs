@@ -233,10 +233,10 @@
     "name": "Stake",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 3,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "careerspage:sqc.com/careers": {
@@ -273,9 +273,9 @@
     "name": "Resonate",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 5,
+    "city_jobs": 3,
     "city_jobs_min": false,
-    "sydney_jobs": 5,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 2
   },
@@ -313,9 +313,9 @@
     "name": "AKQA",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 5,
+    "city_jobs": 4,
     "city_jobs_min": false,
-    "sydney_jobs": 5,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 74
+    "consecutive_empty": 75
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 84,
+    "sydney_jobs": 83,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 84,
+    "city_jobs": 83,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 18,
+    "consecutive_failures": 19,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -714,10 +714,10 @@
     "name": "Luxury Escapes",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 3,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "smartrecruiters:Nearmap": {
@@ -774,10 +774,10 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
@@ -794,9 +794,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 73,
+    "city_jobs": 72,
     "city_jobs_min": false,
-    "sydney_jobs": 73,
+    "sydney_jobs": 72,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 71
+    "consecutive_empty": 72
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1025,10 +1025,10 @@
     "name": "Iress",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 3,
     "sydney_jobs_min": true,
     "design_jobs": 1,
-    "city_jobs": 4,
+    "city_jobs": 3,
     "city_jobs_min": true
   },
   "workday:lendlease.wd3.myworkdayjobs.com/LendleaseCareers": {
@@ -1105,10 +1105,10 @@
     "name": "Telstra",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 4,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 4,
     "city_jobs_min": true
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
