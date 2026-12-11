@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 76
+    "consecutive_empty": 77
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -624,19 +624,19 @@
     "name": "Colonial First State",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 3,
+    "city_jobs": 2,
     "city_jobs_min": false
   },
   "oracle:fa-esow-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
     "name": "AMP",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 15,
+    "city_jobs": 13,
     "city_jobs_min": false,
-    "sydney_jobs": 15,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -644,10 +644,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 25,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 26,
+    "city_jobs": 25,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -664,10 +664,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 7,
+    "sydney_jobs": 5,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 7,
+    "city_jobs": 5,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 20,
+    "consecutive_failures": 21,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 73
+    "consecutive_empty": 74
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -995,10 +995,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 42,
+    "sydney_jobs": 41,
     "design_jobs": 1,
     "sydney_jobs_min": true,
-    "city_jobs": 42,
+    "city_jobs": 41,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
