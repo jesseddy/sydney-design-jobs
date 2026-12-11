@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-10T23:30:26Z",
+  "checked_at": "2026-12-11T00:21:02Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -435,13 +435,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 70,
+      "city_jobs": 71,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 70,
+      "sydney_jobs": 71,
       "sydney_jobs_min": false
     },
     {
@@ -981,13 +981,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://recruitment.macquarie.com/en_US/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 7,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1527,13 +1527,13 @@ window.JOBS_DATA = {
       "type": "Media / Broadcaster",
       "careers_url": "https://careers.sbs.com.au/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1905,13 +1905,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 92,
+      "city_jobs": 90,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 92,
+      "sydney_jobs": 90,
       "sydney_jobs_min": false
     },
     {
@@ -2003,13 +2003,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     }
   ],

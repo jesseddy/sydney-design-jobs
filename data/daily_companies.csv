@@ -1136,7 +1136,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Commonwealth Bank,ok,40,yes,1
 2026-12-11,Constantinople,ok,9,,0
 2026-12-11,Culture Amp,ok,2,,0
-2026-12-11,Deloitte,ok,70,,0
+2026-12-11,Deloitte,ok,71,,0
 2026-12-11,Deputy,ok,1,,0
 2026-12-11,DiUS,ok,0,,0
 2026-12-11,Domain (CoStar),ok,9,,0
@@ -1168,7 +1168,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Luxury Escapes,ok,3,,0
 2026-12-11,Lyka,ok,8,,0
 2026-12-11,Mable,ok,18,,1
-2026-12-11,Macquarie,ok,19,,7
+2026-12-11,Macquarie,ok,20,,7
 2026-12-11,Mantel Group,ok,17,,0
 2026-12-11,MECCA,ok,16,yes,0
 2026-12-11,Megaport,ok,7,,0
@@ -1198,7 +1198,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,SafetyCulture (Mitti),ok,3,,0
 2026-12-11,Safewill,ok,13,,1
 2026-12-11,Salesforce,ok,17,yes,0
-2026-12-11,SBS,ok,4,,0
+2026-12-11,SBS,ok,3,,0
 2026-12-11,SEEK,ok,0,,0
 2026-12-11,Shippit,ok,0,,0
 2026-12-11,Silicon Quantum Computing,ok,12,,0
@@ -1219,10 +1219,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-11,Ubank,ok,2,,0
 2026-12-11,Versent,ok,4,yes,0
 2026-12-11,Weel,ok,5,,1
-2026-12-11,Westpac,ok,92,,0
+2026-12-11,Westpac,ok,90,,0
 2026-12-11,Woolworths Group,ok,14,,0
 2026-12-11,Workyard,ok,2,,1
 2026-12-11,Xero,ok,19,,0
 2026-12-11,Zendesk,ok,1,yes,0
 2026-12-11,Zip Co,ok,8,,0
-2026-12-11,Zurich,ok,17,,0
+2026-12-11,Zurich,ok,16,,0

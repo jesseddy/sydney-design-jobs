@@ -213,10 +213,10 @@
     "name": "Macquarie",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "design_jobs": 7,
     "sydney_jobs_min": false,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "bamboohr:shippit": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 70
+    "consecutive_empty": 71
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 92,
+    "sydney_jobs": 90,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 92,
+    "city_jobs": 90,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -674,9 +674,9 @@
     "name": "SBS",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 4,
+    "city_jobs": 3,
     "city_jobs_min": false,
-    "sydney_jobs": 4,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -692,7 +692,7 @@
   },
   "sitemap:careers.nab.com.au": {
     "name": "NAB",
-    "consecutive_failures": 14,
+    "consecutive_failures": 15,
     "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "sydney_jobs": 20,
     "sydney_jobs_min": false,
@@ -794,9 +794,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 70,
+    "city_jobs": 71,
     "city_jobs_min": false,
-    "sydney_jobs": 70,
+    "sydney_jobs": 71,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -804,10 +804,10 @@
     "name": "Zurich",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 17,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "teamtailor:careers.mantelgroup.com.au": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 67
+    "consecutive_empty": 68
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
