@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 84
+    "consecutive_empty": 85
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 12,
+    "consecutive_failures": 13,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 81
+    "consecutive_empty": 82
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -1085,10 +1085,10 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 18,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 17,
+    "city_jobs": 18,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
