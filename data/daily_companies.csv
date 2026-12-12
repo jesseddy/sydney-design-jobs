@@ -1338,3 +1338,115 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-12,Zendesk,failed,,,
 2026-12-12,Zip Co,ok,9,,0
 2026-12-12,Zurich,ok,14,,0
+2026-12-13,ABC,ok,13,,0
+2026-12-13,Accenture (AU),ok,,,0
+2026-12-13,AIA Australia,ok,0,yes,0
+2026-12-13,Airtasker,ok,4,,0
+2026-12-13,Airwallex,ok,32,,2
+2026-12-13,AKQA,ok,4,,1
+2026-12-13,AMP,ok,13,,0
+2026-12-13,ANZ,ok,17,,0
+2026-12-13,Archistar,ok,3,,0
+2026-12-13,Atlassian,ok,10,yes,2
+2026-12-13,Betashares,ok,9,,0
+2026-12-13,BJAK,ok,52,,3
+2026-12-13,Blinq,ok,7,,1
+2026-12-13,Block (Afterpay / Square),ok,16,,0
+2026-12-13,Brighte,ok,0,,0
+2026-12-13,Canva,ok,11,,0
+2026-12-13,Checkbox,ok,2,,0
+2026-12-13,Coates Group,ok,8,,1
+2026-12-13,Colonial First State,ok,2,,1
+2026-12-13,Commonwealth Bank,ok,34,yes,1
+2026-12-13,Constantinople,ok,9,,0
+2026-12-13,Culture Amp,ok,2,,0
+2026-12-13,Deloitte,ok,72,,0
+2026-12-13,Deputy,ok,1,,0
+2026-12-13,DiUS,ok,0,,0
+2026-12-13,Domain (CoStar),ok,9,,0
+2026-12-13,Dovetail,ok,1,,0
+2026-12-13,Employment Hero,ok,24,,0
+2026-12-13,Endeavour Group,ok,86,,0
+2026-12-13,Envato,ok,5,,1
+2026-12-13,Eucalyptus,ok,20,,1
+2026-12-13,Fabric Group,ok,3,,1
+2026-12-13,Fitness Passport,ok,2,,0
+2026-12-13,Go1,ok,1,,0
+2026-12-13,Google (Sydney),ok,38,,0
+2026-12-13,Harrison.ai,ok,1,,0
+2026-12-13,HCF,ok,6,yes,0
+2026-12-13,Heidi Health,ok,4,,0
+2026-12-13,hipages,ok,4,,0
+2026-12-13,Hireup,ok,3,,1
+2026-12-13,IAG,ok,7,,0
+2026-12-13,Immutable,ok,3,,0
+2026-12-13,Iress,ok,3,yes,1
+2026-12-13,Judo Bank,ok,6,,0
+2026-12-13,Karbon,ok,2,,0
+2026-12-13,Koala,ok,3,,0
+2026-12-13,LEAP Legal Software,ok,3,,0
+2026-12-13,Lendlease,ok,,,0
+2026-12-13,Lightspeed,ok,1,,0
+2026-12-13,Linktree,ok,8,,2
+2026-12-13,Lorikeet,ok,6,,0
+2026-12-13,Luxury Escapes,ok,2,,0
+2026-12-13,Lyka,ok,8,,0
+2026-12-13,Mable,ok,18,,1
+2026-12-13,Macquarie,ok,19,,6
+2026-12-13,Mantel Group,ok,15,,0
+2026-12-13,MECCA,ok,15,yes,0
+2026-12-13,Megaport,ok,7,,0
+2026-12-13,MONEYME,ok,2,,0
+2026-12-13,MYOB,ok,12,,1
+2026-12-13,NAB,ok,14,,0
+2026-12-13,Neara,ok,16,,0
+2026-12-13,Nearmap,ok,2,,0
+2026-12-13,nib,ok,0,,0
+2026-12-13,Nine,ok,12,,0
+2026-12-13,Nuix,ok,10,,0
+2026-12-13,OpenAI Deploy Co.,ok,2,,0
+2026-12-13,Optus & amaysim (Singtel),ok,20,,0
+2026-12-13,PEXA,ok,0,,0
+2026-12-13,Procreate,ok,6,,1
+2026-12-13,Propeller Aero,ok,12,,1
+2026-12-13,Prospa,ok,8,,0
+2026-12-13,Q-CTRL,ok,11,,0
+2026-12-13,Qantas,ok,30,,2
+2026-12-13,Quantium,ok,15,,0
+2026-12-13,REA Group,ok,2,yes,0
+2026-12-13,Relevance AI,ok,1,,0
+2026-12-13,ResMed,ok,22,yes,0
+2026-12-13,Resonate,ok,4,,2
+2026-12-13,Riot Games,ok,13,,1
+2026-12-13,Rokt,ok,1,,0
+2026-12-13,SafetyCulture (Mitti),ok,3,,0
+2026-12-13,Safewill,ok,13,,1
+2026-12-13,Salesforce,ok,18,yes,0
+2026-12-13,SBS,ok,3,,0
+2026-12-13,SEEK,ok,0,,0
+2026-12-13,Shippit,ok,0,,0
+2026-12-13,Silicon Quantum Computing,ok,12,,0
+2026-12-13,Sitemate,ok,2,,0
+2026-12-13,SiteMinder,ok,1,,0
+2026-12-13,Skip Loans,ok,4,,0
+2026-12-13,Sonder,ok,8,,0
+2026-12-13,Stake,ok,2,,0
+2026-12-13,Stripe,ok,16,,0
+2026-12-13,Suncorp,ok,21,,0
+2026-12-13,TAL,ok,12,yes,0
+2026-12-13,TEG,ok,5,,0
+2026-12-13,Telstra,ok,3,yes,0
+2026-12-13,THE ICONIC,ok,9,,0
+2026-12-13,Thoughtworks,ok,0,,0
+2026-12-13,TPG Telecom,ok,19,,0
+2026-12-13,Tyro,ok,9,,0
+2026-12-13,Ubank,ok,2,,0
+2026-12-13,Versent,ok,4,yes,0
+2026-12-13,Weel,ok,5,,1
+2026-12-13,Westpac,ok,78,,0
+2026-12-13,Woolworths Group,ok,12,,0
+2026-12-13,Workyard,failed,,,
+2026-12-13,Xero,ok,19,,0
+2026-12-13,Zendesk,ok,1,yes,0
+2026-12-13,Zip Co,ok,9,,0
+2026-12-13,Zurich,ok,11,,0

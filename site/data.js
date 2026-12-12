@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-12T08:17:10Z",
+  "checked_at": "2026-12-12T20:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 17,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 17,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 36,
+      "city_jobs": 34,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 36,
+      "sydney_jobs": 34,
       "sydney_jobs_min": true
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -911,13 +911,13 @@ window.JOBS_DATA = {
       "type": "Consumer product",
       "careers_url": "https://jobs.gem.com/linktree",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1933,13 +1933,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -2003,13 +2003,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     }
   ],
