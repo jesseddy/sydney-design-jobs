@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 91
+    "consecutive_empty": 92
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -664,10 +664,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 6,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 6,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 88
+    "consecutive_empty": 89
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -973,7 +973,7 @@
   },
   "workday:aett.wd3.myworkdayjobs.com/Versent": {
     "name": "Versent",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "city_jobs": 4,
     "city_jobs_min": true,
@@ -983,7 +983,7 @@
   },
   "workday:aia.wd3.myworkdayjobs.com/external": {
     "name": "AIA Australia",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 0,
     "sydney_jobs_min": true,
@@ -993,7 +993,7 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 36,
     "design_jobs": 1,
@@ -1003,7 +1003,7 @@
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
     "name": "Domain (CoStar)",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
@@ -1023,7 +1023,7 @@
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
     "name": "Iress",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 3,
     "sydney_jobs_min": true,
@@ -1033,7 +1033,7 @@
   },
   "workday:lendlease.wd3.myworkdayjobs.com/LendleaseCareers": {
     "name": "Lendlease",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "city_jobs": null,
     "city_jobs_min": false,
@@ -1043,7 +1043,7 @@
   },
   "workday:mecca.wd3.myworkdayjobs.com/careers": {
     "name": "MECCA",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 15,
     "design_jobs": 0,
@@ -1063,7 +1063,7 @@
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 2,
     "sydney_jobs_min": true,
@@ -1073,7 +1073,7 @@
   },
   "workday:resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
     "name": "ResMed",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 22,
     "sydney_jobs_min": true,
@@ -1093,7 +1093,7 @@
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "city_jobs": 12,
     "city_jobs_min": true,
@@ -1103,7 +1103,7 @@
   },
   "workday:telstra.wd3.myworkdayjobs.com/Telstra_Careers": {
     "name": "Telstra",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 3,
     "sydney_jobs_min": true,
@@ -1113,7 +1113,7 @@
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
     "name": "Zendesk",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 1,
     "design_jobs": 0,
