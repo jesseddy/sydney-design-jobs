@@ -1378,7 +1378,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Heidi Health,ok,4,,0
 2026-12-13,hipages,ok,4,,0
 2026-12-13,Hireup,ok,3,,1
-2026-12-13,IAG,ok,7,,0
+2026-12-13,IAG,ok,5,,0
 2026-12-13,Immutable,ok,3,,0
 2026-12-13,Iress,ok,3,yes,1
 2026-12-13,Judo Bank,ok,6,,0
@@ -1438,7 +1438,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Telstra,ok,3,yes,0
 2026-12-13,THE ICONIC,ok,9,,0
 2026-12-13,Thoughtworks,ok,0,,0
-2026-12-13,TPG Telecom,ok,19,,0
+2026-12-13,TPG Telecom,failed,,,
 2026-12-13,Tyro,ok,9,,0
 2026-12-13,Ubank,ok,2,,0
 2026-12-13,Versent,ok,4,yes,0
