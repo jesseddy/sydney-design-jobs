@@ -1344,7 +1344,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Airtasker,ok,4,,0
 2026-12-13,Airwallex,ok,32,,2
 2026-12-13,AKQA,ok,4,,1
-2026-12-13,AMP,failed,,,
+2026-12-13,AMP,ok,13,,0
 2026-12-13,ANZ,ok,17,,0
 2026-12-13,Archistar,ok,3,,0
 2026-12-13,Atlassian,ok,10,yes,2
@@ -1432,7 +1432,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Sonder,ok,8,,0
 2026-12-13,Stake,ok,2,,0
 2026-12-13,Stripe,ok,16,,0
-2026-12-13,Suncorp,failed,,,
+2026-12-13,Suncorp,ok,21,,0
 2026-12-13,TAL,ok,12,yes,0
 2026-12-13,TEG,ok,5,,0
 2026-12-13,Telstra,ok,3,yes,0
@@ -1443,7 +1443,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Ubank,ok,2,,0
 2026-12-13,Versent,ok,4,yes,0
 2026-12-13,Weel,ok,5,,1
-2026-12-13,Westpac,failed,,,
+2026-12-13,Westpac,ok,77,,0
 2026-12-13,Woolworths Group,ok,12,,0
 2026-12-13,Workyard,failed,,,
 2026-12-13,Xero,ok,19,,0
