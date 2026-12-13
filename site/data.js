@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-13T22:17:05Z",
+  "checked_at": "2026-12-13T23:17:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -365,13 +365,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Superannuation",
       "careers_url": "https://www.cfs.com.au/about-us/cfs-careers",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 29,
+      "city_jobs": 28,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 29,
+      "sydney_jobs": 28,
       "sydney_jobs_min": true
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -897,13 +897,13 @@ window.JOBS_DATA = {
       "type": "Commerce SaaS",
       "careers_url": "https://www.lightspeedhq.com/careers/",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1065,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Lending",
       "careers_url": "https://jobs.moneyme.com.au/",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -1345,13 +1345,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 25,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 25,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -1373,13 +1373,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1793,13 +1793,13 @@ window.JOBS_DATA = {
       "type": "E-commerce",
       "careers_url": "https://job-boards.greenhouse.io/theiconic",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1961,13 +1961,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.xero.com/about/careers/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1975,13 +1975,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.zendesk.com/jobs/",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 2,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 2,
       "sydney_jobs_min": true
     },
     {
@@ -2014,6 +2014,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Lightspeed",
+      "title": "Senior Manager, Product Design",
+      "location": "Auckland; Remote in Australia",
+      "url": "https://jobs.ashbyhq.com/lightspeedhq/9cb1cda5-1b21-4d77-a71d-c7cae4216c10",
+      "posted_at": "2026-12-13T22:19:45.635+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-13T23:17:12Z",
+      "seeded": false
+    },
     {
       "company": "Resonate",
       "title": "Product Designer (Intern)",
