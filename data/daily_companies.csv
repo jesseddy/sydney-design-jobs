@@ -1354,9 +1354,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Block (Afterpay / Square),ok,16,,0
 2026-12-13,Brighte,ok,0,,0
 2026-12-13,Canva,ok,11,,0
-2026-12-13,Checkbox,ok,2,,0
+2026-12-13,Checkbox,ok,1,,0
 2026-12-13,Coates Group,ok,8,,1
-2026-12-13,Colonial First State,ok,2,,1
+2026-12-13,Colonial First State,failed,,,
 2026-12-13,Commonwealth Bank,ok,34,yes,1
 2026-12-13,Constantinople,ok,9,,0
 2026-12-13,Culture Amp,ok,2,,0
@@ -1378,7 +1378,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Heidi Health,ok,4,,0
 2026-12-13,hipages,ok,4,,0
 2026-12-13,Hireup,ok,3,,1
-2026-12-13,IAG,ok,5,,0
+2026-12-13,IAG,ok,7,,0
 2026-12-13,Immutable,ok,3,,0
 2026-12-13,Iress,ok,3,yes,1
 2026-12-13,Judo Bank,ok,6,,0
@@ -1443,7 +1443,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Ubank,ok,2,,0
 2026-12-13,Versent,ok,4,yes,0
 2026-12-13,Weel,ok,5,,1
-2026-12-13,Westpac,ok,78,,0
+2026-12-13,Westpac,ok,77,,0
 2026-12-13,Woolworths Group,ok,12,,0
 2026-12-13,Workyard,failed,,,
 2026-12-13,Xero,ok,19,,0
