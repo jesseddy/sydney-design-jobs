@@ -1356,7 +1356,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Canva,ok,11,,0
 2026-12-13,Checkbox,ok,1,,0
 2026-12-13,Coates Group,ok,8,,1
-2026-12-13,Colonial First State,failed,,,
+2026-12-13,Colonial First State,ok,2,,1
 2026-12-13,Commonwealth Bank,ok,34,yes,1
 2026-12-13,Constantinople,ok,9,,0
 2026-12-13,Culture Amp,ok,2,,0
