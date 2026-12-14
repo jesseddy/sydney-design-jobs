@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-14T00:17:10Z",
+  "checked_at": "2026-12-14T01:17:50Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -120,13 +120,13 @@ window.JOBS_DATA = {
       "type": "Financial services / Super",
       "careers_url": "https://www.amp.com.au/about-amp/careers",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 30,
+      "city_jobs": 31,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 30,
+      "sydney_jobs": 31,
       "sydney_jobs_min": true
     },
     {
@@ -967,13 +967,13 @@ window.JOBS_DATA = {
       "type": "Health / care marketplace",
       "careers_url": "https://jobs.lever.co/mable",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1033,6 +1033,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Matilda Migration",
+      "type": "Legal tech / Immigration",
+      "careers_url": "https://www.matildamigration.com/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "MECCA",
       "type": "Retail / consumer",
       "careers_url": "https://www.mecca.com/en-au/careers/",
@@ -1051,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Infrastructure SaaS",
       "careers_url": "https://www.megaport.com/careers/",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -1303,13 +1317,13 @@ window.JOBS_DATA = {
       "type": "Construction tech / SaaS",
       "careers_url": "https://www.propelleraero.com/careers/",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1345,13 +1359,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 26,
+      "city_jobs": 27,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 26,
+      "sydney_jobs": 27,
       "sydney_jobs_min": false
     },
     {
@@ -1681,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Health tech",
       "careers_url": "https://sonder.io/company/careers/",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -1835,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -2003,13 +2017,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     }
   ],
@@ -2340,16 +2354,6 @@ window.JOBS_DATA = {
       "location": "Melbourne, Victoria; Sydney, New South Wales",
       "url": "https://jobs.lever.co/blinq/5907ed9d-5642-42af-aea7-a7aa528680b6",
       "posted_at": "2026-04-20T06:27:41+00:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T05:19:30Z",
-      "seeded": true
-    },
-    {
-      "company": "Mable",
-      "title": "Senior Product Designer",
-      "location": "Sydney; Brisbane; Melbourne",
-      "url": "https://jobs.lever.co/mable/1422a32e-d28b-4ab4-9b6f-b9659e700045",
-      "posted_at": "2026-04-02T05:01:48+00:00",
       "updated_at": null,
       "first_seen": "2026-11-28T05:19:30Z",
       "seeded": true
