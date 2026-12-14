@@ -24,15 +24,18 @@ fi
 export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
 
 # After a sleep, launchd starts the missed run as soon as the Mac wakes, often before Wi-Fi is
-# back. Wait up to 2 minutes for GitHub to answer, rather than failing the run.
-for _ in $(seq 24); do
-    if curl -s -o /dev/null -m 5 https://github.com; then
+# back. Wait a few minutes for GitHub to answer, rather than failing the run. Each try asks only
+# for the headers and allows 20 seconds, since GitHub can be slow to answer on some connections
+# (seen 14 Dec 2026: 10-20 seconds while other sites were fine).
+github_up() { curl -sI -o /dev/null -m 20 https://github.com; }
+for _ in $(seq 8); do
+    if github_up; then
         break
     fi
     sleep 5
 done
-if ! curl -s -o /dev/null -m 5 https://github.com; then
-    echo "No connection to github.com after 2 minutes; skipping this run." >&2
+if ! github_up; then
+    echo "No connection to github.com after several tries; skipping this run." >&2
     exit 1
 fi
 
