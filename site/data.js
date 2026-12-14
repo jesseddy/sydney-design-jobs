@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-14T13:39:09Z",
+  "checked_at": "2026-12-14T20:24:46Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 28,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 28,
       "sydney_jobs_min": true
     },
     {
@@ -813,13 +813,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -2129,17 +2129,27 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     }
   ],
   "jobs": [
+    {
+      "company": "Teachers Health",
+      "title": "CRO UI/UX Designer",
+      "location": "Sydney",
+      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
+      "posted_at": "2026-12-02",
+      "updated_at": null,
+      "first_seen": "2026-12-14T20:24:46Z",
+      "seeded": false
+    },
     {
       "company": "AKQA",
       "title": "Design Lead",

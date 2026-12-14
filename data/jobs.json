@@ -463,6 +463,19 @@
   },
   "jobs": [
     {
+      "id": "jobadderwidget:AU6_rjwyqr2knlrejhrecbb6znynry@www.teachershealth.com.au/about-us/careers/current-opportunities/:933115",
+      "company": "Teachers Health",
+      "title": "CRO UI/UX Designer",
+      "location": "Sydney",
+      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
+      "posted_at": "2026-12-02",
+      "updated_at": null,
+      "first_seen": "2026-12-14T20:24:46Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "jobadderwidget"
+    },
+    {
       "id": "smartrecruiters:GuzmanYGomez:744000165672129",
       "company": "Guzman y Gomez",
       "title": "Product Designer (UX / UI)",
