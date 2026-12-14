@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-14T01:17:50Z",
+  "checked_at": "2026-12-14T04:20:20Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -120,13 +120,13 @@ window.JOBS_DATA = {
       "type": "Financial services / Super",
       "careers_url": "https://www.amp.com.au/about-amp/careers",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -218,7 +218,7 @@ window.JOBS_DATA = {
       "type": "Fintech / Insurtech",
       "careers_url": "https://jobs.ashbyhq.com/bjakcareer",
       "tracked": true,
-      "city_jobs": 52,
+      "city_jobs": 50,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 3,
@@ -231,7 +231,7 @@ window.JOBS_DATA = {
         "source_date": "about Oct 2026",
         "added": "2026-11-30"
       },
-      "sydney_jobs": 52,
+      "sydney_jobs": 50,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 34,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 34,
       "sydney_jobs_min": true
     },
     {
@@ -435,13 +435,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 71,
+      "city_jobs": 72,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 71,
+      "sydney_jobs": 72,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Lending",
       "careers_url": "https://jobs.moneyme.com.au/",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -1107,13 +1107,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1121,13 +1121,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1247,13 +1247,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -1359,13 +1359,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 29,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 29,
       "sydney_jobs_min": false
     },
     {
@@ -1387,13 +1387,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1513,13 +1513,13 @@ window.JOBS_DATA = {
       "type": "Legal tech",
       "careers_url": "https://safewill.teamtailor.com/jobs",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / Quantum",
       "careers_url": "https://sqc.com/careers",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1877,13 +1877,13 @@ window.JOBS_DATA = {
       "type": "Bank (owned by NAB)",
       "careers_url": "https://www.ubank.com.au/why-ubank/join-our-team",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1919,13 +1919,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 75,
+      "city_jobs": 72,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 75,
+      "sydney_jobs": 72,
       "sydney_jobs_min": false
     },
     {
@@ -2031,11 +2031,11 @@ window.JOBS_DATA = {
     {
       "company": "Lightspeed",
       "title": "Senior Manager, Product Design",
-      "location": "Auckland; Remote in Australia",
-      "url": "https://jobs.ashbyhq.com/lightspeedhq/9cb1cda5-1b21-4d77-a71d-c7cae4216c10",
-      "posted_at": "2026-12-13T22:19:45.635+00:00",
+      "location": "Melbourne; Sydney",
+      "url": "https://jobs.ashbyhq.com/lightspeedhq/878dbbdc-8977-4f8a-8040-431da25eb956",
+      "posted_at": "2026-12-14T02:07:11.830+00:00",
       "updated_at": null,
-      "first_seen": "2026-12-13T23:17:12Z",
+      "first_seen": "2026-12-14T04:20:20Z",
       "seeded": false
     },
     {

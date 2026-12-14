@@ -451,6 +451,19 @@
   },
   "jobs": [
     {
+      "id": "ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956",
+      "company": "Lightspeed",
+      "title": "Senior Manager, Product Design",
+      "location": "Melbourne; Sydney",
+      "url": "https://jobs.ashbyhq.com/lightspeedhq/878dbbdc-8977-4f8a-8040-431da25eb956",
+      "posted_at": "2026-12-14T02:07:11.830+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-14T04:20:20Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ashby"
+    },
+    {
       "id": "ashby:lightspeedhq:9cb1cda5-1b21-4d77-a71d-c7cae4216c10",
       "company": "Lightspeed",
       "title": "Senior Manager, Product Design",
@@ -459,7 +472,7 @@
       "posted_at": "2026-12-13T22:19:45.635+00:00",
       "updated_at": null,
       "first_seen": "2026-12-13T23:17:12Z",
-      "closed_at": null,
+      "closed_at": "2026-12-14T04:20:20Z",
       "seeded": false,
       "system": "ashby"
     },
