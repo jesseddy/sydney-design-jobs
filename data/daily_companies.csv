@@ -1603,10 +1603,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Heidi Health,ok,4,,0
 2026-12-15,hipages,ok,4,,0
 2026-12-15,Hireup,ok,3,,1
-2026-12-15,IAG,ok,3,,0
+2026-12-15,IAG,ok,4,,0
 2026-12-15,Immutable,ok,3,,0
 2026-12-15,Iress,ok,3,yes,1
-2026-12-15,Judo Bank,ok,6,,0
+2026-12-15,Judo Bank,ok,5,,0
 2026-12-15,Karbon,ok,2,,0
 2026-12-15,Koala,ok,3,,0
 2026-12-15,Latitude Financial,ok,1,yes,0
@@ -1617,7 +1617,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Lorikeet,ok,6,,0
 2026-12-15,Luxury Escapes,ok,2,,0
 2026-12-15,Lyka,ok,8,,0
-2026-12-15,Mable,ok,16,,0
+2026-12-15,Mable,ok,15,,0
 2026-12-15,Macquarie,ok,20,,6
 2026-12-15,Mantel Group,ok,15,,0
 2026-12-15,MECCA,ok,15,yes,0
@@ -1674,6 +1674,6 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Woolworths Group,ok,11,,0
 2026-12-15,Workyard,failed,,,
 2026-12-15,Xero,ok,20,,0
-2026-12-15,Zendesk,ok,2,yes,0
+2026-12-15,Zendesk,ok,1,yes,0
 2026-12-15,Zip Co,ok,9,,0
 2026-12-15,Zurich,ok,7,,0
