@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-14T22:20:58Z",
+  "checked_at": "2026-12-14T23:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 32,
+      "city_jobs": 31,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 32,
+      "sydney_jobs": 31,
       "sydney_jobs_min": false
     },
     {
@@ -253,13 +253,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://jobs.lever.co/blinq",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 28,
+      "city_jobs": 27,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 28,
+      "sydney_jobs": 27,
       "sydney_jobs_min": true
     },
     {
@@ -547,13 +547,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://employmenthero.com/careers/",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 316,
+      "city_jobs": 317,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 316,
+      "sydney_jobs": 317,
       "sydney_jobs_min": false
     },
     {
@@ -1205,13 +1205,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 16,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 16,
       "sydney_jobs_min": true
     },
     {
@@ -1625,13 +1625,13 @@ window.JOBS_DATA = {
       "type": "Media / Broadcaster",
       "careers_url": "https://careers.sbs.com.au/",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1779,13 +1779,13 @@ window.JOBS_DATA = {
       "type": "Health tech",
       "careers_url": "https://sonder.io/company/careers/",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -1961,13 +1961,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -2003,14 +2003,14 @@ window.JOBS_DATA = {
       "type": "Cloud / Digital consultancy",
       "careers_url": "https://versent.com.au/careers/",
       "tracked": true,
-      "city_jobs": 4,
-      "city_jobs_min": true,
-      "count_unknown": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "Weel",
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 54,
+      "city_jobs": 55,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 54,
+      "sydney_jobs": 55,
       "sydney_jobs_min": false
     },
     {
