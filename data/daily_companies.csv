@@ -1469,13 +1469,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Checkbox,ok,1,,0
 2026-12-14,Coates Group,ok,8,,1
 2026-12-14,Colonial First State,ok,3,,1
-2026-12-14,Commonwealth Bank,ok,28,yes,1
+2026-12-14,Commonwealth Bank,ok,30,yes,1
 2026-12-14,Constantinople,ok,9,,0
 2026-12-14,Culture Amp,ok,2,,0
 2026-12-14,Deloitte,ok,71,,0
 2026-12-14,Deputy,ok,1,,0
 2026-12-14,DiUS,ok,0,,0
-2026-12-14,Domain (CoStar),ok,9,,0
+2026-12-14,Domain (CoStar),ok,10,,0
 2026-12-14,Dovetail,ok,1,,0
 2026-12-14,Employment Hero,ok,24,,0
 2026-12-14,Endeavour Group,ok,86,,0
@@ -1490,7 +1490,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Heidi Health,ok,4,,0
 2026-12-14,hipages,ok,4,,0
 2026-12-14,Hireup,ok,3,,1
-2026-12-14,IAG,ok,4,,0
+2026-12-14,IAG,ok,5,,0
 2026-12-14,Immutable,ok,3,,0
 2026-12-14,Iress,ok,3,yes,1
 2026-12-14,Judo Bank,ok,6,,0
@@ -1504,7 +1504,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Luxury Escapes,ok,2,,0
 2026-12-14,Lyka,ok,8,,0
 2026-12-14,Mable,ok,17,,1
-2026-12-14,Macquarie,ok,19,,6
+2026-12-14,Macquarie,ok,20,,6
 2026-12-14,Mantel Group,ok,15,,0
 2026-12-14,MECCA,ok,15,yes,0
 2026-12-14,Megaport,ok,7,,0
@@ -1514,7 +1514,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Neara,ok,16,,0
 2026-12-14,Nearmap,ok,0,,0
 2026-12-14,nib,ok,0,,0
-2026-12-14,Nine,ok,12,,0
+2026-12-14,Nine,ok,11,,0
 2026-12-14,Nuix,ok,10,,0
 2026-12-14,OpenAI Deploy Co.,ok,2,,0
 2026-12-14,Optus & amaysim (Singtel),ok,20,,0
@@ -1522,7 +1522,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Procreate,ok,6,,1
 2026-12-14,Propeller Aero,ok,12,,1
 2026-12-14,Prospa,ok,8,,0
-2026-12-14,Q-CTRL,ok,11,,0
+2026-12-14,Q-CTRL,ok,10,,0
 2026-12-14,Qantas,ok,26,,2
 2026-12-14,Quantium,ok,16,,0
 2026-12-14,REA Group,ok,2,yes,0
@@ -1552,10 +1552,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Thoughtworks,ok,0,,0
 2026-12-14,TPG Telecom,ok,19,,0
 2026-12-14,Tyro,ok,9,,0
-2026-12-14,Ubank,ok,2,,0
+2026-12-14,Ubank,ok,3,,0
 2026-12-14,Versent,ok,4,yes,0
 2026-12-14,Weel,ok,5,,1
-2026-12-14,Westpac,ok,76,,0
+2026-12-14,Westpac,ok,75,,0
 2026-12-14,Woolworths Group,ok,11,,0
 2026-12-14,Workyard,failed,,,
 2026-12-14,Xero,ok,20,,0
