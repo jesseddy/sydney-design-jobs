@@ -476,6 +476,9 @@ class TestJobAdderWidgetSource(unittest.TestCase):
         self.assertEqual(job.posted_at, "2026-12-04")
         self.assertTrue(filters.matches(job))
 
+    def test_office_names_count_as_places(self):
+        self.assertEqual(jobadderwidget._places(["Insurance", "Sydney Office", "Brisbane Office"]), ["Sydney", "Brisbane"])
+
     def test_unwraps_jsonp(self):
         self.assertEqual(jobadderwidget._unwrap('cb(" \\u003cdiv\\u003e");'), " <div>")
 

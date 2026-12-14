@@ -54,6 +54,8 @@ def _date(text: str | None) -> str | None:
 def _places(classifications: list[str]) -> list[str]:
     places = []
     for c in classifications:
+        # Some boards name offices instead ("Sydney Office", e.g. Teachers Health): drop " Office".
+        c = re.sub(r"\s+office$", "", c, flags=re.I)
         parts = [p.strip() for p in c.split("/")]
         if c in PLACES or any(p in PLACES for p in parts):
             places.extend(p for p in parts if p)
