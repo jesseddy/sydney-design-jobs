@@ -1450,14 +1450,14 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-13,Zendesk,ok,1,yes,0
 2026-12-13,Zip Co,ok,9,,0
 2026-12-13,Zurich,ok,11,,0
-2026-12-14,ABC,ok,15,,0
+2026-12-14,ABC,ok,16,,0
 2026-12-14,Accenture (AU),ok,,,0
 2026-12-14,AIA Australia,ok,0,yes,0
 2026-12-14,Airtasker,ok,4,,0
 2026-12-14,Airwallex,ok,32,,2
 2026-12-14,AKQA,ok,4,,1
 2026-12-14,AMP,ok,14,,0
-2026-12-14,ANZ,ok,15,,0
+2026-12-14,ANZ,ok,16,,0
 2026-12-14,Archistar,ok,3,,0
 2026-12-14,Atlassian,ok,10,yes,2
 2026-12-14,Betashares,ok,9,,0
@@ -1524,7 +1524,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Prospa,ok,8,,0
 2026-12-14,Q-CTRL,ok,10,,0
 2026-12-14,Qantas,ok,29,,2
-2026-12-14,Quantium,ok,15,,0
+2026-12-14,Quantium,ok,16,,0
 2026-12-14,REA Group,ok,2,yes,0
 2026-12-14,Relevance AI,ok,1,,0
 2026-12-14,ResMed,ok,21,yes,0
@@ -1555,7 +1555,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-14,Ubank,ok,4,,0
 2026-12-14,Versent,ok,4,yes,0
 2026-12-14,Weel,ok,5,,1
-2026-12-14,Westpac,ok,72,,0
+2026-12-14,Westpac,ok,70,,0
 2026-12-14,Woolworths Group,ok,11,,0
 2026-12-14,Workyard,failed,,,
 2026-12-14,Xero,ok,20,,0

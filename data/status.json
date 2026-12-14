@@ -393,10 +393,10 @@
     "name": "Quantium",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "greenhouse:riotgames": {
@@ -488,7 +488,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 111
+    "consecutive_empty": 112
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -602,7 +602,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 39,
+    "consecutive_failures": 40,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -614,10 +614,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 72,
+    "sydney_jobs": 70,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 72,
+    "city_jobs": 70,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -684,10 +684,10 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
@@ -774,10 +774,10 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 15,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
@@ -849,7 +849,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 108
+    "consecutive_empty": 109
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -870,7 +870,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
