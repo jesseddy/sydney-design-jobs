@@ -2,10 +2,19 @@
   "about": "New UX and product design roles in Sydney, from company careers pages. Lists roles first seen in the last 14 days that are still open, newest first. To report only what's new since your last check, compare each role's id or first_seen.",
   "city": "sydney",
   "site": "https://jesseddy.github.io/sydney-design-jobs",
-  "checked_at": "2026-12-14T05:17:15Z",
+  "checked_at": "2026-12-14T13:39:09Z",
   "days": 14,
-  "count": 13,
+  "count": 14,
   "roles": [
+    {
+      "id": "greenhouse:akqa:8472455",
+      "title": "Design Lead",
+      "company": "AKQA",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.akqa.com/jobs/8472455/?gh_jid=8472455",
+      "posted_at": "2026-12-14T02:37:45-05:00",
+      "first_seen": "2026-12-14T13:39:09Z"
+    },
     {
       "id": "ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956",
       "title": "Senior Manager, Product Design",

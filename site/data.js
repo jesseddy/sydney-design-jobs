@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-14T05:17:15Z",
+  "checked_at": "2026-12-14T13:39:09Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -50,14 +50,14 @@ window.JOBS_DATA = {
       "type": "Insurance / Health",
       "careers_url": "https://aia.wd3.myworkdayjobs.com/external",
       "tracked": true,
-      "city_jobs": 0,
-      "city_jobs_min": true,
-      "count_unknown": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "Airtasker",
@@ -92,13 +92,13 @@ window.JOBS_DATA = {
       "type": "Design agency",
       "careers_url": "https://www.akqa.com/careers/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -189,6 +189,20 @@ window.JOBS_DATA = {
       "name": "Australian Institute of Company Directors",
       "type": "Member organisation",
       "careers_url": "https://www.aicd.com.au/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Avant Mutual",
+      "type": "Insurance (medical indemnity)",
+      "careers_url": "https://avant.org.au/careers-at-avant",
       "tracked": false,
       "city_jobs": null,
       "city_jobs_min": false,
@@ -347,6 +361,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "CMC Markets ANZ",
+      "type": "Fintech / Trading",
+      "careers_url": "https://www.cmcmarkets.com/group/careers",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Coates Group",
       "type": "Retail tech",
       "careers_url": "https://coatesgroup.com/careers/",
@@ -379,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 27,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 27,
       "sydney_jobs_min": true
     },
     {
@@ -435,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 72,
+      "city_jobs": 71,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 72,
+      "sydney_jobs": 71,
       "sydney_jobs_min": false
     },
     {
@@ -645,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 38,
+      "city_jobs": 37,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 38,
+      "sydney_jobs": 37,
       "sydney_jobs_min": false
     },
     {
@@ -669,6 +697,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Guzman y Gomez",
+      "type": "Food / Hospitality",
+      "careers_url": "https://www.guzmanygomez.com.au/careers/",
+      "tracked": true,
+      "city_jobs": 316,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 1,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 316,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "Harrison.ai",
       "type": "AI / health",
       "careers_url": "https://harrison.ai/careers/",
@@ -683,17 +725,31 @@ window.JOBS_DATA = {
       "sydney_jobs_min": false
     },
     {
+      "name": "Hatch",
+      "type": "Jobs marketplace (early careers)",
+      "careers_url": "https://hatch.team/company/hatch",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "HCF",
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": true
     },
     {
@@ -848,6 +904,34 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 3,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "Latitude Financial",
+      "type": "Fintech / Consumer finance",
+      "careers_url": "https://www.latitudefinancial.com.au/careers/",
+      "tracked": true,
+      "city_jobs": 1,
+      "city_jobs_min": true,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 1,
+      "sydney_jobs_min": true
+    },
+    {
+      "name": "Latitude IT",
+      "type": "Recruiter",
+      "careers_url": "https://www.linkedin.com/company/latitude-it/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
       "sydney_jobs_min": false
     },
     {
@@ -1191,13 +1275,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://ninecareers.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -1219,13 +1303,13 @@ window.JOBS_DATA = {
       "type": "Enterprise software",
       "careers_url": "https://careers.nuix.com/",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -1247,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1444,13 +1528,13 @@ window.JOBS_DATA = {
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
       "city_jobs": 21,
-      "city_jobs_min": true,
+      "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 21,
-      "sydney_jobs_min": true
+      "sydney_jobs_min": false
     },
     {
       "name": "Resonate",
@@ -1541,13 +1625,13 @@ window.JOBS_DATA = {
       "type": "Media / Broadcaster",
       "careers_url": "https://careers.sbs.com.au/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1695,13 +1779,13 @@ window.JOBS_DATA = {
       "type": "Health tech",
       "careers_url": "https://sonder.io/company/careers/",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -1761,6 +1845,20 @@ window.JOBS_DATA = {
       "sydney_jobs_min": true
     },
     {
+      "name": "Teachers Health",
+      "type": "Health insurance",
+      "careers_url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/",
+      "tracked": true,
+      "city_jobs": 6,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 0,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 6,
+      "sydney_jobs_min": false
+    },
+    {
       "name": "TEG",
       "type": "Ticketing / Live entertainment",
       "careers_url": "https://www.teg.com.au/teg-careers/",
@@ -1814,6 +1912,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 8,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "TheDriveGroup",
+      "type": "Recruiter",
+      "careers_url": "https://www.thedrivegroup.com.au/",
+      "tracked": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": null,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": null,
       "sydney_jobs_min": false
     },
     {
@@ -1919,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 70,
+      "city_jobs": 54,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 70,
+      "sydney_jobs": 54,
       "sydney_jobs_min": false
     },
     {
@@ -2028,6 +2140,26 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "AKQA",
+      "title": "Design Lead",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.akqa.com/jobs/8472455/?gh_jid=8472455",
+      "posted_at": "2026-12-14T02:37:45-05:00",
+      "updated_at": null,
+      "first_seen": "2026-12-14T13:39:09Z",
+      "seeded": false
+    },
+    {
+      "company": "Guzman y Gomez",
+      "title": "Product Designer (UX / UI)",
+      "location": "Surry Hills, NSW, Australia",
+      "url": "https://jobs.smartrecruiters.com/GuzmanYGomez/744000165672129",
+      "posted_at": "2026-12-07T04:31:21.066Z",
+      "updated_at": null,
+      "first_seen": "2026-12-14T13:39:09Z",
+      "seeded": true
+    },
     {
       "company": "Lightspeed",
       "title": "Senior Manager, Product Design",

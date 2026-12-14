@@ -447,9 +447,47 @@
     "ehjobs:resonate-solutions-pty-limited-129yr": {
       "name": "Resonate",
       "first_checked": "2026-12-09T06:55:33Z"
+    },
+    "smartrecruiters:GuzmanYGomez": {
+      "name": "Guzman y Gomez",
+      "first_checked": "2026-12-14T13:39:09Z"
+    },
+    "workday:latitudefinancial.wd3.myworkdayjobs.com/careers": {
+      "name": "Latitude Financial",
+      "first_checked": "2026-12-14T13:39:09Z"
+    },
+    "jobadderwidget:AU6_rjwyqr2knlrejhrecbb6znynry@www.teachershealth.com.au/about-us/careers/current-opportunities/": {
+      "name": "Teachers Health",
+      "first_checked": "2026-12-14T13:39:09Z"
     }
   },
   "jobs": [
+    {
+      "id": "smartrecruiters:GuzmanYGomez:744000165672129",
+      "company": "Guzman y Gomez",
+      "title": "Product Designer (UX / UI)",
+      "location": "Surry Hills, NSW, Australia",
+      "url": "https://jobs.smartrecruiters.com/GuzmanYGomez/744000165672129",
+      "posted_at": "2026-12-07T04:31:21.066Z",
+      "updated_at": null,
+      "first_seen": "2026-12-14T13:39:09Z",
+      "closed_at": null,
+      "seeded": true,
+      "system": "smartrecruiters"
+    },
+    {
+      "id": "greenhouse:akqa:8472455",
+      "company": "AKQA",
+      "title": "Design Lead",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.akqa.com/jobs/8472455/?gh_jid=8472455",
+      "posted_at": "2026-12-14T02:37:45-05:00",
+      "updated_at": null,
+      "first_seen": "2026-12-14T13:39:09Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "greenhouse"
+    },
     {
       "id": "ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956",
       "company": "Lightspeed",
