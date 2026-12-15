@@ -183,10 +183,10 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 12,
     "design_jobs": 2,
     "sydney_jobs_min": true,
-    "city_jobs": 9,
+    "city_jobs": 12,
     "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
@@ -273,9 +273,9 @@
     "name": "Resonate",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 4,
+    "city_jobs": 5,
     "city_jobs_min": false,
-    "sydney_jobs": 4,
+    "sydney_jobs": 5,
     "sydney_jobs_min": false,
     "design_jobs": 2
   },
@@ -413,10 +413,10 @@
     "name": "Sonder",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 6,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 6,
     "city_jobs_min": false
   },
   "greenhouse:stripe": {
@@ -498,7 +498,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 117
+    "consecutive_empty": 118
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -534,10 +534,10 @@
     "name": "Envato",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 5,
+    "city_jobs": 3,
     "city_jobs_min": false
   },
   "lever:immutable": {
@@ -604,15 +604,15 @@
     "name": "Q-CTRL",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 10,
+    "city_jobs": 9,
     "city_jobs_min": false
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -624,10 +624,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 55,
+    "sydney_jobs": 56,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 55,
+    "city_jobs": 56,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -704,10 +704,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 18,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -804,10 +804,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 18,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -869,7 +869,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 114
+    "consecutive_empty": 115
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -890,7 +890,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 7
+    "consecutive_empty": 8
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
