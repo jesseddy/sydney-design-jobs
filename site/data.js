@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T02:17:09Z",
+  "checked_at": "2026-12-15T04:06:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 30,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 30,
       "sydney_jobs_min": true
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 317,
+      "city_jobs": 318,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 317,
+      "sydney_jobs": 318,
       "sydney_jobs_min": false
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Health tech / AI",
       "careers_url": "https://jobs.ashbyhq.com/heidihealth.com.au",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -869,13 +869,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.judo.bank/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -1219,13 +1219,13 @@ window.JOBS_DATA = {
       "type": "Energy tech / SaaS",
       "careers_url": "https://jobs.ashbyhq.com/neara",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 29,
+      "city_jobs": 30,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 29,
+      "sydney_jobs": 30,
       "sydney_jobs_min": false
     },
     {
@@ -1471,13 +1471,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1779,13 +1779,13 @@ window.JOBS_DATA = {
       "type": "Health tech",
       "careers_url": "https://sonder.io/company/careers/",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
