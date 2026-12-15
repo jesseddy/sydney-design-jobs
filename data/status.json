@@ -610,16 +610,6 @@
     "city_jobs": 9,
     "city_jobs_min": false
   },
-  "manatal:workyard": {
-    "name": "Workyard",
-    "consecutive_failures": 54,
-    "last_error": "ValueError: no job list found (page layout may have changed)",
-    "sydney_jobs": 2,
-    "sydney_jobs_min": false,
-    "design_jobs": 1,
-    "city_jobs": 2,
-    "city_jobs_min": false
-  },
   "oracle:ebuu.fa.ap1.oraclecloud.com/CX": {
     "name": "Westpac",
     "consecutive_failures": 0,

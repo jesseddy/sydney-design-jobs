@@ -2073,13 +2073,13 @@ window.JOBS_DATA = {
       "type": "Construction SaaS",
       "careers_url": "https://www.workyard.com/careers",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": null,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": null,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": null,
       "sydney_jobs_min": false
     },
     {
@@ -2333,9 +2333,9 @@ window.JOBS_DATA = {
     {
       "company": "Workyard",
       "title": "Product Design Lead",
-      "location": "Sydney, Australia",
-      "url": "https://workyard.careers-page.com/jobs/cb55bcc6-3d18-4e57-80e0-18954cef3290",
-      "posted_at": null,
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/workyard/77223d74-fa1e-401e-ba15-bef9df10aa28",
+      "posted_at": "2026-12-09T03:27:00.796+00:00",
       "updated_at": null,
       "first_seen": "2026-11-30T05:08:36Z",
       "seeded": true

@@ -340,10 +340,6 @@
       "name": "Silicon Quantum Computing",
       "first_checked": "2026-11-30T02:12:46Z"
     },
-    "manatal:workyard": {
-      "name": "Workyard",
-      "first_checked": "2026-11-30T05:08:36Z"
-    },
     "greenhouse:prospa": {
       "name": "Prospa",
       "first_checked": "2026-11-30T21:55:38Z"
@@ -459,6 +455,10 @@
     "jobadderwidget:AU6_rjwyqr2knlrejhrecbb6znynry@www.teachershealth.com.au/about-us/careers/current-opportunities/": {
       "name": "Teachers Health",
       "first_checked": "2026-12-14T13:39:09Z"
+    },
+    "ashby:workyard": {
+      "name": "Workyard",
+      "first_checked": "2026-11-30T05:08:36Z"
     }
   },
   "jobs": [
@@ -827,16 +827,16 @@
       "system": "gem"
     },
     {
-      "id": "manatal:workyard:cb55bcc6-3d18-4e57-80e0-18954cef3290",
+      "id": "ashby:workyard:77223d74-fa1e-401e-ba15-bef9df10aa28",
       "company": "Workyard",
       "title": "Product Design Lead",
-      "location": "Sydney, Australia",
-      "url": "https://workyard.careers-page.com/jobs/cb55bcc6-3d18-4e57-80e0-18954cef3290",
-      "posted_at": null,
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/workyard/77223d74-fa1e-401e-ba15-bef9df10aa28",
+      "posted_at": "2026-12-09T03:27:00.796+00:00",
       "first_seen": "2026-11-30T05:08:36Z",
       "closed_at": null,
       "seeded": true,
-      "system": "manatal",
+      "system": "ashby",
       "updated_at": null
     },
     {
