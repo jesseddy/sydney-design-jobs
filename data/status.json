@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 32,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 31,
+    "city_jobs": 32,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -498,7 +498,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 119
+    "consecutive_empty": 120
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -612,7 +612,7 @@
   },
   "manatal:workyard": {
     "name": "Workyard",
-    "consecutive_failures": 47,
+    "consecutive_failures": 48,
     "last_error": "ValueError: no job list found (page layout may have changed)",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
@@ -624,10 +624,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 57,
+    "sydney_jobs": 58,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 57,
+    "city_jobs": 58,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -814,11 +814,11 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 71,
+    "city_jobs": 73,
     "city_jobs_min": false,
-    "sydney_jobs": 71,
+    "sydney_jobs": 73,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 1
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
@@ -869,7 +869,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 116
+    "consecutive_empty": 117
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -890,16 +890,16 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 3,
+    "city_jobs": 4,
     "city_jobs_min": false
   },
   "teamtailor:safewill.teamtailor.com": {

@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T01:17:09Z",
+  "checked_at": "2026-12-15T02:17:09Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 32,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 32,
       "sydney_jobs_min": false
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 71,
+      "city_jobs": 73,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 71,
+      "sydney_jobs": 73,
       "sydney_jobs_min": false
     },
     {
@@ -897,13 +897,13 @@ window.JOBS_DATA = {
       "type": "Consumer / Furniture",
       "careers_url": "https://careers.koala.com/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 57,
+      "city_jobs": 58,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 57,
+      "sydney_jobs": 58,
       "sydney_jobs_min": false
     },
     {
@@ -2140,6 +2140,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Deloitte",
+      "title": "Forward Deployed Experience Designer",
+      "location": "Sydney, NSW, AU",
+      "url": "https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "posted_at": "2026-12-15T00:00:00+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-15T02:17:09Z",
+      "seeded": false
+    },
     {
       "company": "Teachers Health",
       "title": "CRO UI/UX Designer",

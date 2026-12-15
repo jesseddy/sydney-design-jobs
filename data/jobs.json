@@ -463,6 +463,19 @@
   },
   "jobs": [
     {
+      "id": "successfactors:jobs.deloitte.com.au:https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "company": "Deloitte",
+      "title": "Forward Deployed Experience Designer",
+      "location": "Sydney, NSW, AU",
+      "url": "https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "posted_at": "2026-12-15T00:00:00+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-15T02:17:09Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "successfactors"
+    },
+    {
       "id": "jobadderwidget:AU6_rjwyqr2knlrejhrecbb6znynry@www.teachershealth.com.au/about-us/careers/current-opportunities/:933115",
       "company": "Teachers Health",
       "title": "CRO UI/UX Designer",

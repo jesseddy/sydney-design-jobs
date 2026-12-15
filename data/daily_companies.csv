@@ -1566,7 +1566,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Accenture (AU),ok,,,0
 2026-12-15,AIA Australia,ok,,,0
 2026-12-15,Airtasker,ok,4,,0
-2026-12-15,Airwallex,ok,31,,2
+2026-12-15,Airwallex,ok,32,,2
 2026-12-15,AKQA,ok,5,,2
 2026-12-15,AMP,ok,14,,0
 2026-12-15,ANZ,ok,14,,0
@@ -1584,7 +1584,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Commonwealth Bank,ok,27,yes,1
 2026-12-15,Constantinople,ok,9,,0
 2026-12-15,Culture Amp,ok,2,,0
-2026-12-15,Deloitte,ok,71,,0
+2026-12-15,Deloitte,ok,73,,1
 2026-12-15,Deputy,ok,1,,0
 2026-12-15,DiUS,ok,0,,0
 2026-12-15,Domain (CoStar),ok,10,,0
@@ -1608,7 +1608,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Iress,ok,3,yes,1
 2026-12-15,Judo Bank,ok,5,,0
 2026-12-15,Karbon,ok,2,,0
-2026-12-15,Koala,ok,3,,0
+2026-12-15,Koala,ok,4,,0
 2026-12-15,Latitude Financial,ok,1,yes,0
 2026-12-15,LEAP Legal Software,ok,3,,0
 2026-12-15,Lendlease,ok,,,0
@@ -1670,7 +1670,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Ubank,ok,4,,0
 2026-12-15,Versent,ok,,,0
 2026-12-15,Weel,ok,5,,1
-2026-12-15,Westpac,ok,57,,0
+2026-12-15,Westpac,ok,58,,0
 2026-12-15,Woolworths Group,ok,11,,0
 2026-12-15,Workyard,failed,,,
 2026-12-15,Xero,ok,20,,0
