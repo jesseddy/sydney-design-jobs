@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T06:21:31Z",
+  "checked_at": "2026-12-15T20:17:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 33,
+      "city_jobs": 31,
       "city_jobs_min": true,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 33,
+      "sydney_jobs": 31,
       "sydney_jobs_min": true
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 74,
+      "city_jobs": 70,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 74,
+      "sydney_jobs": 70,
       "sydney_jobs_min": false
     },
     {
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 86,
+      "city_jobs": 79,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 86,
+      "sydney_jobs": 79,
       "sydney_jobs_min": false
     },
     {
@@ -673,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 37,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 37,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 319,
+      "city_jobs": 320,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 319,
+      "sydney_jobs": 320,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1149,13 +1149,13 @@ window.JOBS_DATA = {
       "type": "Infrastructure SaaS",
       "careers_url": "https://www.megaport.com/careers/",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -1205,13 +1205,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -1527,13 +1527,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 10,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 10,
       "sydney_jobs_min": true
     },
     {
@@ -1877,13 +1877,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.telstra.com.au/careers",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 2,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": true
     },
     {
@@ -1975,13 +1975,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://careers.tyro.com/",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -2129,13 +2129,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     }
   ],
@@ -2208,16 +2208,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-14T02:07:11.830+00:00",
       "updated_at": null,
       "first_seen": "2026-12-14T04:20:20Z",
-      "seeded": false
-    },
-    {
-      "company": "Commonwealth Bank",
-      "title": "Senior Product Designer, PaidIt",
-      "location": "Sydney CBD Area",
-      "url": "https://cba.wd3.myworkdayjobs.com/CommBank_Careers/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",
-      "posted_at": "2026-12-10",
-      "updated_at": null,
-      "first_seen": "2026-12-10T00:17:09Z",
       "seeded": false
     },
     {
