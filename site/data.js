@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T20:29:45Z",
+  "checked_at": "2026-12-15T20:58:35Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -2073,13 +2073,13 @@ window.JOBS_DATA = {
       "type": "Construction SaaS",
       "careers_url": "https://www.workyard.com/careers",
       "tracked": true,
-      "city_jobs": null,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": null,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": null,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {

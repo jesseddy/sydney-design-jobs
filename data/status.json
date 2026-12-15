@@ -169,6 +169,16 @@
     "city_jobs": 0,
     "city_jobs_min": false
   },
+  "ashby:workyard": {
+    "name": "Workyard",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 1,
+    "city_jobs_min": false,
+    "sydney_jobs": 1,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
+  },
   "ashby:xero": {
     "name": "Xero",
     "consecutive_failures": 0,
@@ -443,10 +453,10 @@
     "name": "Zip Co",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 8,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 9,
+    "city_jobs": 8,
     "city_jobs_min": false
   },
   "jobadder:jobs.hireup.link/xml/": {
@@ -498,7 +508,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 126
+    "consecutive_empty": 127
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -859,7 +869,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 123
+    "consecutive_empty": 124
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -880,7 +890,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
