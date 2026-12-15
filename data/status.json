@@ -508,7 +508,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 127
+    "consecutive_empty": 128
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -664,9 +664,9 @@
     "name": "TPG Telecom",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 20,
+    "city_jobs": 19,
     "city_jobs_min": false,
-    "sydney_jobs": 20,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -694,10 +694,10 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
@@ -869,7 +869,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 124
+    "consecutive_empty": 125
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -890,7 +890,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 17
+    "consecutive_empty": 18
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
