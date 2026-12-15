@@ -2,10 +2,28 @@
   "about": "New UX and product design roles in Sydney, from company careers pages. Lists roles first seen in the last 14 days that are still open, newest first. To report only what's new since your last check, compare each role's id or first_seen.",
   "city": "sydney",
   "site": "https://jesseddy.github.io/sydney-design-jobs",
-  "checked_at": "2026-12-15T05:17:11Z",
+  "checked_at": "2026-12-15T06:21:31Z",
   "days": 14,
   "count": 16,
   "roles": [
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:d316e3d9-a776-4286-92f0-0044a51f20d9",
+      "title": "Product Designer (Intern)",
+      "company": "Resonate",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9",
+      "posted_at": "2026-12-15",
+      "first_seen": "2026-12-15T06:21:31Z"
+    },
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:2f13a01f-5294-4a8a-a641-63c12e949730",
+      "title": "Product Designer",
+      "company": "Resonate",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/2f13a01f-5294-4a8a-a641-63c12e949730",
+      "posted_at": "2026-12-15",
+      "first_seen": "2026-12-15T06:21:31Z"
+    },
     {
       "id": "successfactors:jobs.deloitte.com.au:https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
       "title": "Forward Deployed Experience Designer",
@@ -41,24 +59,6 @@
       "url": "https://jobs.ashbyhq.com/lightspeedhq/878dbbdc-8977-4f8a-8040-431da25eb956",
       "posted_at": "2026-12-14T02:07:11.830+00:00",
       "first_seen": "2026-12-14T04:20:20Z"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:45a30bb5-62e5-4467-bab4-1e36ab702871",
-      "title": "Product Designer (Intern)",
-      "company": "Resonate",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/45a30bb5-62e5-4467-bab4-1e36ab702871",
-      "posted_at": "2026-12-11",
-      "first_seen": "2026-12-11T05:32:22Z"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:6a2ce809-236e-4cea-90c3-fc1c60e8a140",
-      "title": "Product Designer",
-      "company": "Resonate",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/6a2ce809-236e-4cea-90c3-fc1c60e8a140",
-      "posted_at": "2026-12-11",
-      "first_seen": "2026-12-11T05:32:22Z"
     },
     {
       "id": "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers:/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",

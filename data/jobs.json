@@ -463,6 +463,32 @@
   },
   "jobs": [
     {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:d316e3d9-a776-4286-92f0-0044a51f20d9",
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9",
+      "posted_at": "2026-12-15",
+      "updated_at": null,
+      "first_seen": "2026-12-15T06:21:31Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:2f13a01f-5294-4a8a-a641-63c12e949730",
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/2f13a01f-5294-4a8a-a641-63c12e949730",
+      "posted_at": "2026-12-15",
+      "updated_at": null,
+      "first_seen": "2026-12-15T06:21:31Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
       "id": "successfactors:jobs.deloitte.com.au:https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
       "company": "Deloitte",
       "title": "Forward Deployed Experience Designer",
@@ -549,7 +575,7 @@
       "posted_at": "2026-12-11",
       "updated_at": null,
       "first_seen": "2026-12-11T05:32:22Z",
-      "closed_at": null,
+      "closed_at": "2026-12-15T06:21:31Z",
       "seeded": false,
       "system": "ehjobs"
     },
@@ -562,7 +588,7 @@
       "posted_at": "2026-12-11",
       "updated_at": null,
       "first_seen": "2026-12-11T05:32:22Z",
-      "closed_at": null,
+      "closed_at": "2026-12-15T06:21:31Z",
       "seeded": false,
       "system": "ehjobs"
     },

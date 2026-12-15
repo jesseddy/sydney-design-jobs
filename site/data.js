@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T05:17:11Z",
+  "checked_at": "2026-12-15T06:21:31Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 33,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 33,
       "sydney_jobs_min": true
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 73,
+      "city_jobs": 74,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 73,
+      "sydney_jobs": 74,
       "sydney_jobs_min": false
     },
     {
@@ -1303,13 +1303,13 @@ window.JOBS_DATA = {
       "type": "Enterprise software",
       "careers_url": "https://careers.nuix.com/",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1653,13 +1653,13 @@ window.JOBS_DATA = {
       "type": "Marketplace",
       "careers_url": "https://www.seek.com.au/about/careers",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 57,
+      "city_jobs": 56,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 57,
+      "sydney_jobs": 56,
       "sydney_jobs_min": false
     },
     {
@@ -2101,14 +2101,14 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.zendesk.com/jobs/",
       "tracked": true,
-      "city_jobs": 1,
-      "city_jobs_min": true,
-      "count_unknown": false,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "Zip Co",
@@ -2140,6 +2140,26 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9",
+      "posted_at": "2026-12-15",
+      "updated_at": null,
+      "first_seen": "2026-12-15T06:21:31Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/2f13a01f-5294-4a8a-a641-63c12e949730",
+      "posted_at": "2026-12-15",
+      "updated_at": null,
+      "first_seen": "2026-12-15T06:21:31Z",
+      "seeded": false
+    },
     {
       "company": "Deloitte",
       "title": "Forward Deployed Experience Designer",
@@ -2188,26 +2208,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-14T02:07:11.830+00:00",
       "updated_at": null,
       "first_seen": "2026-12-14T04:20:20Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/45a30bb5-62e5-4467-bab4-1e36ab702871",
-      "posted_at": "2026-12-11",
-      "updated_at": null,
-      "first_seen": "2026-12-11T05:32:22Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/6a2ce809-236e-4cea-90c3-fc1c60e8a140",
-      "posted_at": "2026-12-11",
-      "updated_at": null,
-      "first_seen": "2026-12-11T05:32:22Z",
       "seeded": false
     },
     {
