@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-15T04:17:10Z",
+  "checked_at": "2026-12-15T05:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 30,
+      "city_jobs": 31,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 30,
+      "sydney_jobs": 31,
       "sydney_jobs_min": true
     },
     {
@@ -505,13 +505,13 @@ window.JOBS_DATA = {
       "type": "Proptech / Marketplace",
       "careers_url": "https://costar.wd1.myworkdayjobs.com/CoStarCareers",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 318,
+      "city_jobs": 319,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 318,
+      "sydney_jobs": 319,
       "sydney_jobs_min": false
     },
     {
@@ -1191,13 +1191,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1415,13 +1415,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.prospa.com/about-us/careers",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 58,
+      "city_jobs": 57,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 58,
+      "sydney_jobs": 57,
       "sydney_jobs_min": false
     },
     {
@@ -2087,13 +2087,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.xero.com/about/careers/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {

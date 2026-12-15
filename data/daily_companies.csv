@@ -1581,13 +1581,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Checkbox,ok,1,,0
 2026-12-15,Coates Group,ok,8,,1
 2026-12-15,Colonial First State,ok,5,,1
-2026-12-15,Commonwealth Bank,ok,30,yes,1
+2026-12-15,Commonwealth Bank,ok,31,yes,1
 2026-12-15,Constantinople,ok,9,,0
 2026-12-15,Culture Amp,ok,2,,0
 2026-12-15,Deloitte,ok,73,,1
 2026-12-15,Deputy,ok,1,,0
 2026-12-15,DiUS,ok,0,,0
-2026-12-15,Domain (CoStar),ok,10,,0
+2026-12-15,Domain (CoStar),ok,9,,0
 2026-12-15,Dovetail,ok,1,,0
 2026-12-15,Employment Hero,ok,23,,0
 2026-12-15,Endeavour Group,ok,86,,0
@@ -1597,7 +1597,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Fitness Passport,ok,2,,0
 2026-12-15,Go1,ok,1,,0
 2026-12-15,Google (Sydney),ok,37,,0
-2026-12-15,Guzman y Gomez,ok,318,,1
+2026-12-15,Guzman y Gomez,ok,319,,1
 2026-12-15,Harrison.ai,ok,1,,0
 2026-12-15,HCF,ok,4,yes,0
 2026-12-15,Heidi Health,ok,5,,0
@@ -1623,7 +1623,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,MECCA,ok,15,yes,0
 2026-12-15,Megaport,ok,6,,0
 2026-12-15,MONEYME,ok,0,,0
-2026-12-15,MYOB,ok,11,,1
+2026-12-15,MYOB,ok,12,,1
 2026-12-15,NAB,ok,17,,0
 2026-12-15,Neara,ok,15,,0
 2026-12-15,Nearmap,ok,0,,0
@@ -1635,7 +1635,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,PEXA,ok,0,,0
 2026-12-15,Procreate,ok,6,,1
 2026-12-15,Propeller Aero,ok,11,,1
-2026-12-15,Prospa,ok,8,,0
+2026-12-15,Prospa,ok,7,,0
 2026-12-15,Q-CTRL,ok,9,,0
 2026-12-15,Qantas,ok,30,,2
 2026-12-15,Quantium,ok,15,,0
@@ -1670,10 +1670,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-15,Ubank,ok,4,,0
 2026-12-15,Versent,ok,,,0
 2026-12-15,Weel,ok,5,,1
-2026-12-15,Westpac,ok,58,,0
+2026-12-15,Westpac,ok,57,,0
 2026-12-15,Woolworths Group,ok,11,,0
 2026-12-15,Workyard,failed,,,
-2026-12-15,Xero,ok,19,,0
+2026-12-15,Xero,ok,18,,0
 2026-12-15,Zendesk,ok,1,yes,0
 2026-12-15,Zip Co,ok,9,,0
 2026-12-15,Zurich,ok,7,,0
