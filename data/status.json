@@ -313,10 +313,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 35,
+    "sydney_jobs": 34,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 35,
+    "city_jobs": 34,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -333,10 +333,10 @@
     "name": "Block (Afterpay / Square)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 16,
+    "sydney_jobs": 15,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 16,
+    "city_jobs": 15,
     "city_jobs_min": false
   },
   "greenhouse:cultureamp": {
@@ -508,7 +508,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 128
+    "consecutive_empty": 129
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -624,10 +624,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 56,
+    "sydney_jobs": 57,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 56,
+    "city_jobs": 57,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -674,10 +674,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 4,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 4,
+    "city_jobs": 3,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -869,7 +869,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 125
+    "consecutive_empty": 126
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -890,7 +890,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 18
+    "consecutive_empty": 19
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1076,10 +1076,10 @@
     "name": "MECCA",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 17,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 15,
+    "city_jobs": 17,
     "city_jobs_min": true
   },
   "workday:nib.wd105.myworkdayjobs.com/careers": {
