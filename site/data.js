@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T07:17:10Z",
+  "checked_at": "2026-12-16T08:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 79,
+      "city_jobs": 76,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 79,
+      "sydney_jobs": 76,
       "sydney_jobs_min": false
     },
     {
