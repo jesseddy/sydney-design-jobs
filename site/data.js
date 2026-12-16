@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T03:17:10Z",
+  "checked_at": "2026-12-16T04:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -176,13 +176,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 13,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": true
     },
     {
@@ -393,13 +393,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Superannuation",
       "careers_url": "https://www.cfs.com.au/about-us/cfs-careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 33,
+      "city_jobs": 34,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 33,
+      "sydney_jobs": 34,
       "sydney_jobs_min": true
     },
     {
@@ -547,13 +547,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://employmenthero.com/careers/",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 24,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 24,
       "sydney_jobs_min": false
     },
     {
@@ -743,13 +743,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": true
     },
     {
@@ -1065,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://recruitment.macquarie.com/en_US/careers",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 6,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 17,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 17,
       "sydney_jobs_min": true
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 9,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 9,
       "sydney_jobs_min": true
     },
     {
@@ -1863,13 +1863,13 @@ window.JOBS_DATA = {
       "type": "Ticketing / Live entertainment",
       "careers_url": "https://www.teg.com.au/teg-careers/",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1961,13 +1961,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 17,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 17,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 53,
+      "city_jobs": 52,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 53,
+      "sydney_jobs": 52,
       "sydney_jobs_min": false
     },
     {
