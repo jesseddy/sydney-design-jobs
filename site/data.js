@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T04:17:10Z",
+  "checked_at": "2026-12-16T06:17:39Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 32,
+      "city_jobs": 31,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 32,
+      "sydney_jobs": 31,
       "sydney_jobs_min": false
     },
     {
@@ -176,13 +176,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": true
     },
     {
@@ -757,13 +757,13 @@ window.JOBS_DATA = {
       "type": "Health tech / AI",
       "careers_url": "https://jobs.ashbyhq.com/heidihealth.com.au",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1037,13 +1037,13 @@ window.JOBS_DATA = {
       "type": "Consumer / Pet food",
       "careers_url": "https://lyka.com.au/careers",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -1205,13 +1205,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1219,13 +1219,13 @@ window.JOBS_DATA = {
       "type": "Energy tech / SaaS",
       "careers_url": "https://jobs.ashbyhq.com/neara",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 34,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 34,
       "sydney_jobs_min": false
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 7,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 7,
       "sydney_jobs_min": true
     },
     {
@@ -2140,6 +2140,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Neara",
+      "title": "Product Designer",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/neara/7000abfd-41d4-4b31-a258-349aaca72707",
+      "posted_at": "2026-12-16T05:16:07.962+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-16T06:17:39Z",
+      "seeded": false
+    },
     {
       "company": "Canva",
       "title": "Design Lead Content Creative Education",

@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 32,
+    "sydney_jobs": 31,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 32,
+    "city_jobs": 31,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -73,10 +73,10 @@
     "name": "Heidi Health",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 4,
     "city_jobs_min": false
   },
   "ashby:lightspeedhq": {
@@ -103,10 +103,10 @@
     "name": "Neara",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
-    "design_jobs": 0,
-    "city_jobs": 15,
+    "design_jobs": 1,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "ashby:openai-deployment-company": {
@@ -193,10 +193,10 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 14,
     "design_jobs": 2,
     "sydney_jobs_min": true,
-    "city_jobs": 13,
+    "city_jobs": 14,
     "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
@@ -468,7 +468,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 6
+    "consecutive_empty": 7
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -509,7 +509,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 135
+    "consecutive_empty": 136
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -705,10 +705,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 18,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 17,
+    "city_jobs": 18,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -775,10 +775,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 34,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 31,
+    "city_jobs": 34,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -805,10 +805,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 22,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 21,
+    "city_jobs": 22,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -870,7 +870,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 132
+    "consecutive_empty": 133
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -891,7 +891,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 25
+    "consecutive_empty": 26
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -947,10 +947,10 @@
     "name": "Lyka",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 7,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 8,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "workable:propeller": {
@@ -1091,7 +1091,8 @@
     "city_jobs_min": false,
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
-    "design_jobs": 0
+    "design_jobs": 0,
+    "consecutive_empty": 1
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
@@ -1127,9 +1128,9 @@
     "name": "TAL",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 9,
+    "city_jobs": 7,
     "city_jobs_min": true,
-    "sydney_jobs": 9,
+    "sydney_jobs": 7,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },

@@ -463,6 +463,19 @@
   },
   "jobs": [
     {
+      "id": "ashby:neara:7000abfd-41d4-4b31-a258-349aaca72707",
+      "company": "Neara",
+      "title": "Product Designer",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/neara/7000abfd-41d4-4b31-a258-349aaca72707",
+      "posted_at": "2026-12-16T05:16:07.962+00:00",
+      "updated_at": null,
+      "first_seen": "2026-12-16T06:17:39Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ashby"
+    },
+    {
       "id": "smartrecruiters:canva:6000000001653938",
       "company": "Canva",
       "title": "Design Lead Content Creative Education",
