@@ -463,6 +463,20 @@
   },
   "jobs": [
     {
+      "id": "smartrecruiters:canva:6000000001653938",
+      "company": "Canva",
+      "title": "Design Lead Content Creative Education",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://jobs.smartrecruiters.com/canva/6000000001653938",
+      "posted_at": "2026-12-16T02:30:17.467Z",
+      "updated_at": null,
+      "first_seen": "2026-12-16T03:17:10Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "smartrecruiters",
+      "remote": true
+    },
+    {
       "id": "ehjobs:resonate-solutions-pty-limited-129yr:d316e3d9-a776-4286-92f0-0044a51f20d9",
       "company": "Resonate",
       "title": "Product Designer (Intern)",
