@@ -1795,7 +1795,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,ABC,ok,18,,0
 2026-12-17,Accenture (AU),ok,,,0
 2026-12-17,AIA Australia,ok,,,0
-2026-12-17,Airtasker,ok,4,,0
+2026-12-17,Airtasker,ok,5,,0
 2026-12-17,Airwallex,ok,31,,2
 2026-12-17,AKQA,ok,5,,2
 2026-12-17,AMP,ok,14,,0
@@ -1833,7 +1833,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Heidi Health,ok,4,,0
 2026-12-17,hipages,ok,4,,0
 2026-12-17,Hireup,ok,0,,0
-2026-12-17,IAG,ok,4,,0
+2026-12-17,IAG,ok,3,,0
 2026-12-17,Immutable,ok,3,,0
 2026-12-17,Iress,ok,3,yes,1
 2026-12-17,Judo Bank,ok,6,,0
@@ -1853,7 +1853,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,MECCA,ok,17,yes,0
 2026-12-17,Megaport,ok,7,,0
 2026-12-17,MONEYME,ok,0,,0
-2026-12-17,MYOB,ok,10,,1
+2026-12-17,MYOB,ok,9,,1
 2026-12-17,NAB,ok,18,,0
 2026-12-17,Neara,ok,16,,1
 2026-12-17,Nearmap,ok,0,,0
@@ -1877,7 +1877,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Rokt,ok,1,,0
 2026-12-17,SafetyCulture (Mitti),ok,3,,0
 2026-12-17,Safewill,ok,11,,0
-2026-12-17,Salesforce,ok,18,yes,0
+2026-12-17,Salesforce,ok,19,yes,0
 2026-12-17,SBS,ok,3,,0
 2026-12-17,SEEK,ok,2,,0
 2026-12-17,Shippit,ok,0,,0
@@ -1890,12 +1890,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Stripe,ok,17,,0
 2026-12-17,Suncorp,ok,19,,0
 2026-12-17,TAL,ok,7,yes,0
-2026-12-17,Teachers Health,ok,5,,1
+2026-12-17,Teachers Health,ok,5,,0
 2026-12-17,TEG,ok,4,,0
 2026-12-17,Telstra,ok,2,yes,0
 2026-12-17,THE ICONIC,ok,8,,0
 2026-12-17,Thoughtworks,ok,0,,0
-2026-12-17,TPG Telecom,ok,17,,0
+2026-12-17,TPG Telecom,ok,16,,0
 2026-12-17,Tyro,ok,8,,0
 2026-12-17,Ubank,ok,5,,0
 2026-12-17,Versent,ok,,,0

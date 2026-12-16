@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T21:17:10Z",
+  "checked_at": "2026-12-16T22:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -64,13 +64,13 @@ window.JOBS_DATA = {
       "type": "Marketplace",
       "careers_url": "https://jobs.ashbyhq.com/airtasker",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -813,13 +813,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1191,13 +1191,13 @@ window.JOBS_DATA = {
       "type": "Fintech / SaaS",
       "careers_url": "https://jobs.lever.co/myob-2",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": true
     },
     {
@@ -1852,7 +1852,7 @@ window.JOBS_DATA = {
       "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 5,
@@ -1961,13 +1961,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -2188,16 +2188,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-15T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-12-15T02:17:09Z",
-      "seeded": false
-    },
-    {
-      "company": "Teachers Health",
-      "title": "CRO UI/UX Designer",
-      "location": "Sydney",
-      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
-      "posted_at": "2026-12-02",
-      "updated_at": null,
-      "first_seen": "2026-12-14T20:24:46Z",
       "seeded": false
     },
     {
