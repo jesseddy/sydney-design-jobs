@@ -6,7 +6,7 @@
     <atom:link href="https://jesseddy.github.io/sydney-design-jobs/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New UX and product design roles in Sydney, straight from company careers pages.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:17:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:17:11 +0000</lastBuildDate>
     <item>
       <title>Product Designer (Intern) at Resonate</title>
       <link>https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9</link>
@@ -78,13 +78,6 @@
       <description>Qantas · Sydney, New South Wales, Australia</description>
     </item>
     <item>
-      <title>Lead Product Designer (Contract) at Hireup</title>
-      <link>https://apply.jobadder.com/18231/1137142/ro53hripep2eddgtkopc66ld2m?site=au3</link>
-      <guid isPermaLink="false">jobadder:jobs.hireup.link/xml/:1137142</guid>
-      <pubDate>Tue, 08 Dec 2026 04:00:22 +0000</pubDate>
-      <description>Hireup · Sydney</description>
-    </item>
-    <item>
       <title>Product Designer at Propeller Aero</title>
       <link>https://apply.workable.com/j/5157D58CA4</link>
       <guid isPermaLink="false">workable:propeller:5157D58CA4</guid>
@@ -97,20 +90,6 @@
       <guid isPermaLink="false">smartrecruiters:qantasgroup:6000000001629540</guid>
       <pubDate>Fri, 04 Dec 2026 06:04:09 +0000</pubDate>
       <description>Qantas · Sydney, New South Wales, Australia</description>
-    </item>
-    <item>
-      <title>UX/UI Designer (Web), 6-Month Contract at Linktree</title>
-      <link>https://jobs.gem.com/linktree/am9icG9zdDrceYUBmzzBL71IJQdc6Dw4</link>
-      <guid isPermaLink="false">gem:linktree:am9icG9zdDrceYUBmzzBL71IJQdc6Dw4</guid>
-      <pubDate>Tue, 01 Dec 2026 19:48:43 +0000</pubDate>
-      <description>Linktree · Australia - Remote; Australia | Remote.; Melbourne, VIC; Sydney, NSW; Australia; Remote, Australia</description>
-    </item>
-    <item>
-      <title>Senior Product Designer, Design Systems at MYOB</title>
-      <link>https://jobs.lever.co/myob-2/d086a290-8cec-45d3-8c23-2b037eace025</link>
-      <guid isPermaLink="false">lever:myob-2:d086a290-8cec-45d3-8c23-2b037eace025</guid>
-      <pubDate>Tue, 01 Dec 2026 06:09:28 +0000</pubDate>
-      <description>MYOB · Melbourne, Australia; Sydney, Australia</description>
     </item>
   </channel>
 </rss>

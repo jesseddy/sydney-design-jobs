@@ -183,20 +183,20 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 19,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 18,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 14,
     "design_jobs": 2,
     "sydney_jobs_min": true,
-    "city_jobs": 13,
+    "city_jobs": 14,
     "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
@@ -468,7 +468,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -509,7 +509,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 130
+    "consecutive_empty": 131
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -585,10 +585,10 @@
     "name": "MYOB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 12,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "lever:pexa": {
@@ -625,10 +625,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 57,
+    "sydney_jobs": 56,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 57,
+    "city_jobs": 56,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -655,10 +655,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -870,7 +870,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 127
+    "consecutive_empty": 128
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -891,7 +891,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 20
+    "consecutive_empty": 21
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
