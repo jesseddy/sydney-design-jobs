@@ -1814,7 +1814,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Commonwealth Bank,ok,30,yes,0
 2026-12-17,Constantinople,ok,9,,0
 2026-12-17,Culture Amp,ok,2,,0
-2026-12-17,Deloitte,ok,68,,1
+2026-12-17,Deloitte,ok,70,,1
 2026-12-17,Deputy,ok,1,,0
 2026-12-17,DiUS,ok,0,,0
 2026-12-17,Domain (CoStar),ok,9,,0
@@ -1827,7 +1827,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Fitness Passport,ok,2,,0
 2026-12-17,Go1,ok,1,,0
 2026-12-17,Google (Sydney),ok,34,,0
-2026-12-17,Guzman y Gomez,ok,320,,1
+2026-12-17,Guzman y Gomez,ok,316,,1
 2026-12-17,Harrison.ai,ok,1,,0
 2026-12-17,HCF,ok,5,yes,0
 2026-12-17,Heidi Health,ok,4,,0
@@ -1868,7 +1868,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Prospa,ok,7,,0
 2026-12-17,Q-CTRL,ok,9,,0
 2026-12-17,Qantas,ok,35,,2
-2026-12-17,Quantium,ok,15,,0
+2026-12-17,Quantium,ok,12,,0
 2026-12-17,REA Group,ok,1,yes,0
 2026-12-17,Relevance AI,ok,1,,0
 2026-12-17,ResMed,ok,20,,0
@@ -1877,7 +1877,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Rokt,ok,1,,0
 2026-12-17,SafetyCulture (Mitti),ok,3,,0
 2026-12-17,Safewill,ok,11,,0
-2026-12-17,Salesforce,ok,19,yes,0
+2026-12-17,Salesforce,ok,18,yes,0
 2026-12-17,SBS,ok,3,,0
 2026-12-17,SEEK,ok,2,,0
 2026-12-17,Shippit,ok,0,,0
@@ -1896,11 +1896,11 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,THE ICONIC,ok,8,,0
 2026-12-17,Thoughtworks,ok,0,,0
 2026-12-17,TPG Telecom,ok,16,,0
-2026-12-17,Tyro,ok,8,,0
+2026-12-17,Tyro,ok,10,,0
 2026-12-17,Ubank,ok,5,,0
 2026-12-17,Versent,ok,,,0
 2026-12-17,Weel,ok,5,,1
-2026-12-17,Westpac,ok,49,,0
+2026-12-17,Westpac,ok,47,,0
 2026-12-17,Woolworths Group,ok,10,,0
 2026-12-17,Workyard,ok,1,,1
 2026-12-17,Xero,ok,18,,0
