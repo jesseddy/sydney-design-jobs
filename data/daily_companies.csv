@@ -1696,10 +1696,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Checkbox,ok,1,,0
 2026-12-16,Coates Group,ok,8,,1
 2026-12-16,Colonial First State,ok,5,,1
-2026-12-16,Commonwealth Bank,ok,32,yes,0
+2026-12-16,Commonwealth Bank,ok,33,yes,0
 2026-12-16,Constantinople,ok,9,,0
 2026-12-16,Culture Amp,ok,2,,0
-2026-12-16,Deloitte,ok,69,,1
+2026-12-16,Deloitte,ok,70,,1
 2026-12-16,Deputy,ok,1,,0
 2026-12-16,DiUS,ok,0,,0
 2026-12-16,Domain (CoStar),ok,9,,0
@@ -1723,8 +1723,8 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Iress,ok,3,yes,1
 2026-12-16,Judo Bank,ok,6,,0
 2026-12-16,Karbon,ok,2,,0
-2026-12-16,Koala,ok,4,,0
-2026-12-16,Latitude Financial,ok,1,yes,0
+2026-12-16,Koala,ok,3,,0
+2026-12-16,Latitude Financial,ok,0,yes,0
 2026-12-16,LEAP Legal Software,ok,3,,0
 2026-12-16,Lendlease,ok,,,0
 2026-12-16,Lightspeed,ok,2,,1
@@ -1738,12 +1738,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,MECCA,ok,17,yes,0
 2026-12-16,Megaport,ok,7,,0
 2026-12-16,MONEYME,ok,0,,0
-2026-12-16,MYOB,ok,11,,1
+2026-12-16,MYOB,ok,10,,1
 2026-12-16,NAB,ok,15,,0
 2026-12-16,Neara,ok,15,,0
 2026-12-16,Nearmap,ok,0,,0
 2026-12-16,nib,ok,0,,0
-2026-12-16,Nine,ok,11,,0
+2026-12-16,Nine,ok,12,,0
 2026-12-16,Nuix,ok,8,,0
 2026-12-16,OpenAI Deploy Co.,ok,2,,0
 2026-12-16,Optus & amaysim (Singtel),ok,21,,0
@@ -1752,9 +1752,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Propeller Aero,ok,11,,1
 2026-12-16,Prospa,ok,7,,0
 2026-12-16,Q-CTRL,ok,9,,0
-2026-12-16,Qantas,ok,30,,2
+2026-12-16,Qantas,ok,31,,2
 2026-12-16,Quantium,ok,15,,0
-2026-12-16,REA Group,ok,2,yes,0
+2026-12-16,REA Group,ok,1,yes,0
 2026-12-16,Relevance AI,ok,1,,0
 2026-12-16,ResMed,ok,20,,0
 2026-12-16,Resonate,ok,5,,2
@@ -1782,10 +1782,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Thoughtworks,ok,0,,0
 2026-12-16,TPG Telecom,ok,19,,0
 2026-12-16,Tyro,ok,8,,0
-2026-12-16,Ubank,ok,4,,0
+2026-12-16,Ubank,ok,5,,0
 2026-12-16,Versent,ok,,,0
 2026-12-16,Weel,ok,5,,1
-2026-12-16,Westpac,ok,56,,0
+2026-12-16,Westpac,ok,53,,0
 2026-12-16,Woolworths Group,ok,11,,0
 2026-12-16,Workyard,ok,1,,1
 2026-12-16,Xero,ok,19,,0
