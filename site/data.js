@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T08:17:10Z",
+  "checked_at": "2026-12-16T09:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -162,13 +162,13 @@ window.JOBS_DATA = {
       "type": "Proptech / SaaS",
       "careers_url": "https://www.archistar.ai/careers/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {

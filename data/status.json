@@ -468,7 +468,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -509,7 +509,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 138
+    "consecutive_empty": 139
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -870,7 +870,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 135
+    "consecutive_empty": 136
   },
   "teamtailor:fabricgroup-1734393624.teamtailor.com": {
     "name": "Fabric Group",
@@ -891,7 +891,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 28
+    "consecutive_empty": 29
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -927,10 +927,10 @@
     "name": "Archistar",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 3,
+    "city_jobs": 0,
     "city_jobs_min": false
   },
   "workable:leap-legal-software": {
@@ -1092,7 +1092,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
