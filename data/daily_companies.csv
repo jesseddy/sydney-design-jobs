@@ -1696,7 +1696,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Checkbox,ok,1,,0
 2026-12-16,Coates Group,ok,8,,1
 2026-12-16,Colonial First State,ok,6,,1
-2026-12-16,Commonwealth Bank,ok,34,yes,0
+2026-12-16,Commonwealth Bank,ok,35,yes,0
 2026-12-16,Constantinople,ok,9,,0
 2026-12-16,Culture Amp,ok,2,,0
 2026-12-16,Deloitte,ok,70,,1
@@ -1706,7 +1706,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Dovetail,ok,1,,0
 2026-12-16,Employment Hero,ok,24,,0
 2026-12-16,Endeavour Group,ok,79,,0
-2026-12-16,Envato,ok,3,,1
+2026-12-16,Envato,ok,2,,0
 2026-12-16,Eucalyptus,ok,19,,1
 2026-12-16,Fabric Group,ok,3,,1
 2026-12-16,Fitness Passport,ok,2,,0
@@ -1752,7 +1752,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Propeller Aero,ok,11,,1
 2026-12-16,Prospa,ok,7,,0
 2026-12-16,Q-CTRL,ok,9,,0
-2026-12-16,Qantas,ok,34,,2
+2026-12-16,Qantas,ok,35,,2
 2026-12-16,Quantium,ok,15,,0
 2026-12-16,REA Group,ok,1,yes,0
 2026-12-16,Relevance AI,ok,1,,0
@@ -1761,7 +1761,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Riot Games,ok,13,,1
 2026-12-16,Rokt,ok,1,,0
 2026-12-16,SafetyCulture (Mitti),ok,3,,0
-2026-12-16,Safewill,ok,12,,1
+2026-12-16,Safewill,ok,11,,0
 2026-12-16,Salesforce,ok,17,yes,0
 2026-12-16,SBS,ok,3,,0
 2026-12-16,SEEK,ok,2,,0
@@ -1773,7 +1773,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Sonder,ok,8,,0
 2026-12-16,Stake,ok,2,,0
 2026-12-16,Stripe,ok,17,,0
-2026-12-16,Suncorp,ok,22,,0
+2026-12-16,Suncorp,ok,19,,0
 2026-12-16,TAL,ok,7,yes,0
 2026-12-16,Teachers Health,ok,5,,1
 2026-12-16,TEG,ok,4,,0
@@ -1785,7 +1785,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-16,Ubank,ok,5,,0
 2026-12-16,Versent,ok,,,0
 2026-12-16,Weel,ok,5,,1
-2026-12-16,Westpac,ok,52,,0
+2026-12-16,Westpac,ok,51,,0
 2026-12-16,Woolworths Group,ok,11,,0
 2026-12-16,Workyard,ok,1,,1
 2026-12-16,Xero,ok,18,,0

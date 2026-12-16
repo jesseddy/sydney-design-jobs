@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T06:17:39Z",
+  "checked_at": "2026-12-16T07:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 35,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 35,
       "sydney_jobs_min": true
     },
     {
@@ -575,13 +575,13 @@ window.JOBS_DATA = {
       "type": "Creative tech / Marketplace",
       "careers_url": "https://jobs.lever.co/envato-2",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -1597,13 +1597,13 @@ window.JOBS_DATA = {
       "type": "Legal tech",
       "careers_url": "https://safewill.teamtailor.com/jobs",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 22,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 22,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 52,
+      "city_jobs": 51,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 52,
+      "sydney_jobs": 51,
       "sydney_jobs_min": false
     },
     {
@@ -2361,16 +2361,6 @@ window.JOBS_DATA = {
       "seeded": true
     },
     {
-      "company": "Envato",
-      "title": "Senior Product Designer - Visual Craft & AI",
-      "location": "Australia & New Zealand",
-      "url": "https://jobs.lever.co/envato-2/c9a30dd0-d820-4510-bf91-9dea1d3e3c4e",
-      "posted_at": "2026-10-05T18:24:23+00:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T22:02:22Z",
-      "seeded": true
-    },
-    {
       "company": "Riot Games",
       "title": "Senior UX Designer  –  Unpublished R&D Product",
       "location": "Sydney, Australia",
@@ -2428,16 +2418,6 @@ window.JOBS_DATA = {
       "posted_at": "2021-01-25T04:03:47+00:00",
       "updated_at": null,
       "first_seen": "2026-11-28T21:14:54Z",
-      "seeded": true
-    },
-    {
-      "company": "Safewill",
-      "title": "Lead Product Designer",
-      "location": "Sydney HQ",
-      "url": "https://careers.safewill.com/jobs/8724101-lead-product-designer",
-      "posted_at": "2026-11-13T15:55:39+11:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T21:05:43Z",
       "seeded": true
     },
     {
