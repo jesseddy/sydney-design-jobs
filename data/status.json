@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 1
+    "consecutive_empty": 2
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -314,10 +314,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 37,
+    "sydney_jobs": 36,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 37,
+    "city_jobs": 36,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 21
+    "consecutive_empty": 22
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 150
+    "consecutive_empty": 151
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 5
+    "consecutive_empty": 6
   },
   "lever:mable": {
     "name": "Mable",
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 40
+    "consecutive_empty": 41
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1093,7 +1093,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
@@ -1119,19 +1119,19 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 1,
+    "city_jobs": 2,
     "city_jobs_min": true,
-    "sydney_jobs": 1,
+    "sydney_jobs": 2,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },

@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T15:56:18Z",
+  "checked_at": "2026-12-17T18:18:16Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -673,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 37,
+      "city_jobs": 36,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 37,
+      "sydney_jobs": 36,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": true
     },
     {
@@ -1835,13 +1835,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://tal.wd3.myworkdayjobs.com/TAL-current-opportunities",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 2,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 2,
       "sydney_jobs_min": true
     },
     {
@@ -2231,16 +2231,6 @@ window.JOBS_DATA = {
       "seeded": false
     },
     {
-      "company": "Atlassian",
-      "title": "Principal Product Designer, Service Collection",
-      "location": "Sydney - Australia; Remote - Remote",
-      "url": "https://www.atlassian.com/company/careers/details/27427",
-      "posted_at": null,
-      "updated_at": "2026-12-16",
-      "first_seen": "2026-12-08T23:17:10Z",
-      "seeded": false
-    },
-    {
       "company": "Qantas",
       "title": "Senior Product Designer",
       "location": "Sydney, New South Wales, Australia",
@@ -2467,16 +2457,6 @@ window.JOBS_DATA = {
       "url": "https://jobs.lever.co/blinq/5907ed9d-5642-42af-aea7-a7aa528680b6",
       "posted_at": "2026-04-20T06:27:41+00:00",
       "updated_at": null,
-      "first_seen": "2026-11-28T05:19:30Z",
-      "seeded": true
-    },
-    {
-      "company": "Atlassian",
-      "title": "Design Lead",
-      "location": "Sydney - Australia; Remote - Remote",
-      "url": "https://www.atlassian.com/company/careers/details/28236",
-      "posted_at": null,
-      "updated_at": "2026-12-01",
       "first_seen": "2026-11-28T05:19:30Z",
       "seeded": true
     },

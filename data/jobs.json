@@ -719,7 +719,7 @@
       "posted_at": null,
       "updated_at": "2026-12-16",
       "first_seen": "2026-12-08T23:17:10Z",
-      "closed_at": null,
+      "closed_at": "2026-12-17T18:18:16Z",
       "seeded": false,
       "system": "atlassian"
     },
@@ -1357,7 +1357,7 @@
       "url": "https://www.atlassian.com/company/careers/details/28236",
       "posted_at": null,
       "first_seen": "2026-11-28T05:19:30Z",
-      "closed_at": null,
+      "closed_at": "2026-12-17T18:18:16Z",
       "seeded": true,
       "system": "atlassian",
       "updated_at": "2026-12-01"
