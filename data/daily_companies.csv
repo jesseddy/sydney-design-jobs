@@ -1796,12 +1796,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Accenture (AU),ok,,,0
 2026-12-17,AIA Australia,ok,,,0
 2026-12-17,Airtasker,ok,5,,0
-2026-12-17,Airwallex,ok,31,,2
-2026-12-17,AKQA,ok,5,,2
-2026-12-17,AMP,ok,15,,0
+2026-12-17,Airwallex,failed,,,
+2026-12-17,AKQA,ok,7,,2
+2026-12-17,AMP,ok,16,,0
 2026-12-17,ANZ,ok,16,,0
 2026-12-17,Archistar,ok,0,,0
-2026-12-17,Atlassian,ok,13,yes,2
+2026-12-17,Atlassian,ok,12,yes,2
 2026-12-17,Betashares,ok,9,,0
 2026-12-17,BJAK,ok,50,,3
 2026-12-17,Blinq,ok,8,,1
@@ -1809,9 +1809,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Brighte,ok,0,,0
 2026-12-17,Canva,ok,11,,1
 2026-12-17,Checkbox,ok,1,,0
-2026-12-17,Coates Group,ok,8,,1
-2026-12-17,Colonial First State,ok,7,,1
-2026-12-17,Commonwealth Bank,ok,30,yes,0
+2026-12-17,Coates Group,failed,,,
+2026-12-17,Colonial First State,ok,8,,1
+2026-12-17,Commonwealth Bank,ok,26,yes,0
 2026-12-17,Constantinople,ok,9,,0
 2026-12-17,Culture Amp,ok,3,,0
 2026-12-17,Deloitte,ok,69,,1
@@ -1819,15 +1819,15 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,DiUS,ok,1,,0
 2026-12-17,Domain (CoStar),ok,9,,0
 2026-12-17,Dovetail,ok,0,,0
-2026-12-17,Employment Hero,ok,24,,0
-2026-12-17,Endeavour Group,ok,76,,0
+2026-12-17,Employment Hero,ok,25,,0
+2026-12-17,Endeavour Group,ok,72,,0
 2026-12-17,Envato,ok,2,,0
 2026-12-17,Eucalyptus,ok,19,,1
 2026-12-17,Fabric Group,ok,3,,1
 2026-12-17,Fitness Passport,ok,2,,0
 2026-12-17,Go1,ok,1,,0
-2026-12-17,Google (Sydney),ok,34,,0
-2026-12-17,Guzman y Gomez,ok,306,,0
+2026-12-17,Google (Sydney),ok,37,,0
+2026-12-17,Guzman y Gomez,ok,305,,0
 2026-12-17,Harrison.ai,ok,1,,0
 2026-12-17,HCF,ok,6,yes,0
 2026-12-17,Heidi Health,ok,4,,0
@@ -1835,7 +1835,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Hireup,ok,0,,0
 2026-12-17,IAG,ok,5,,0
 2026-12-17,Immutable,ok,0,,0
-2026-12-17,Iress,ok,3,yes,1
+2026-12-17,Iress,ok,4,yes,1
 2026-12-17,Judo Bank,ok,6,,0
 2026-12-17,Karbon,ok,2,,0
 2026-12-17,Koala,ok,3,,0
@@ -1848,8 +1848,8 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Luxury Escapes,ok,2,,0
 2026-12-17,Lyka,ok,7,,0
 2026-12-17,Mable,ok,15,,0
-2026-12-17,Macquarie,ok,22,,6
-2026-12-17,Mantel Group,ok,15,,0
+2026-12-17,Macquarie,ok,23,,6
+2026-12-17,Mantel Group,ok,17,,0
 2026-12-17,MECCA,ok,17,yes,0
 2026-12-17,Megaport,ok,7,,0
 2026-12-17,MONEYME,ok,0,,0
@@ -1858,7 +1858,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Neara,ok,17,,1
 2026-12-17,Nearmap,ok,0,,0
 2026-12-17,nib,ok,0,,0
-2026-12-17,Nine,ok,12,,0
+2026-12-17,Nine,ok,10,,0
 2026-12-17,Nuix,ok,8,,0
 2026-12-17,OpenAI Deploy Co.,ok,2,,0
 2026-12-17,Optus & amaysim (Singtel),ok,21,,0
@@ -1871,7 +1871,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Quantium,ok,11,,0
 2026-12-17,REA Group,ok,1,yes,0
 2026-12-17,Relevance AI,ok,1,,0
-2026-12-17,ResMed,ok,21,,0
+2026-12-17,ResMed,ok,20,,0
 2026-12-17,Resonate,ok,5,,2
 2026-12-17,Riot Games,ok,12,,1
 2026-12-17,Rokt,ok,1,,0
@@ -1889,21 +1889,21 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Stake,ok,2,,0
 2026-12-17,Stripe,ok,17,,0
 2026-12-17,Suncorp,ok,19,,0
-2026-12-17,TAL,ok,7,yes,0
+2026-12-17,TAL,ok,1,yes,0
 2026-12-17,Teachers Health,ok,5,,0
 2026-12-17,TEG,ok,4,,0
 2026-12-17,Telstra,ok,2,yes,0
 2026-12-17,THE ICONIC,ok,8,,0
 2026-12-17,Thoughtworks,ok,0,,0
-2026-12-17,TPG Telecom,ok,15,,0
+2026-12-17,TPG Telecom,ok,18,,0
 2026-12-17,Tyro,ok,12,,0
 2026-12-17,Ubank,ok,4,,0
 2026-12-17,Versent,ok,,,0
 2026-12-17,Weel,ok,5,,1
-2026-12-17,Westpac,ok,44,,0
-2026-12-17,Woolworths Group,ok,10,,0
+2026-12-17,Westpac,ok,40,,0
+2026-12-17,Woolworths Group,ok,9,,0
 2026-12-17,Workyard,ok,1,,1
-2026-12-17,Xero,ok,18,,0
+2026-12-17,Xero,ok,19,,0
 2026-12-17,Zendesk,ok,,,0
 2026-12-17,Zip Co,ok,8,,0
 2026-12-17,Zurich,ok,5,,0
