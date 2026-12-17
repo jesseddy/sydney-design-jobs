@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T03:17:10Z",
+  "checked_at": "2026-12-17T04:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 29,
+      "city_jobs": 30,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 29,
+      "sydney_jobs": 30,
       "sydney_jobs_min": true
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 308,
+      "city_jobs": 306,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 308,
+      "sydney_jobs": 306,
       "sydney_jobs_min": false
     },
     {
@@ -813,13 +813,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 35,
+      "city_jobs": 34,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 35,
+      "sydney_jobs": 34,
       "sydney_jobs_min": false
     },
     {
@@ -1471,13 +1471,13 @@ window.JOBS_DATA = {
       "type": "Data & AI",
       "careers_url": "https://quantium.com/careers/",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {

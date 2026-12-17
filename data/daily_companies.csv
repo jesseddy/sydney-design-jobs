@@ -1811,7 +1811,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Checkbox,ok,1,,0
 2026-12-17,Coates Group,ok,8,,1
 2026-12-17,Colonial First State,ok,7,,1
-2026-12-17,Commonwealth Bank,ok,29,yes,0
+2026-12-17,Commonwealth Bank,ok,30,yes,0
 2026-12-17,Constantinople,ok,9,,0
 2026-12-17,Culture Amp,ok,3,,0
 2026-12-17,Deloitte,ok,69,,1
@@ -1827,13 +1827,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Fitness Passport,ok,2,,0
 2026-12-17,Go1,ok,1,,0
 2026-12-17,Google (Sydney),ok,34,,0
-2026-12-17,Guzman y Gomez,ok,308,,0
+2026-12-17,Guzman y Gomez,ok,306,,0
 2026-12-17,Harrison.ai,ok,1,,0
 2026-12-17,HCF,ok,6,yes,0
 2026-12-17,Heidi Health,ok,4,,0
 2026-12-17,hipages,ok,4,,0
 2026-12-17,Hireup,ok,0,,0
-2026-12-17,IAG,ok,4,,0
+2026-12-17,IAG,ok,5,,0
 2026-12-17,Immutable,ok,0,,0
 2026-12-17,Iress,ok,3,yes,1
 2026-12-17,Judo Bank,ok,6,,0
@@ -1849,7 +1849,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Lyka,ok,7,,0
 2026-12-17,Mable,ok,15,,0
 2026-12-17,Macquarie,ok,22,,6
-2026-12-17,Mantel Group,ok,14,,0
+2026-12-17,Mantel Group,ok,15,,0
 2026-12-17,MECCA,ok,17,yes,0
 2026-12-17,Megaport,ok,7,,0
 2026-12-17,MONEYME,ok,0,,0
@@ -1861,14 +1861,14 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-17,Nine,ok,12,,0
 2026-12-17,Nuix,ok,8,,0
 2026-12-17,OpenAI Deploy Co.,ok,2,,0
-2026-12-17,Optus & amaysim (Singtel),ok,20,,0
+2026-12-17,Optus & amaysim (Singtel),ok,21,,0
 2026-12-17,PEXA,ok,0,,0
 2026-12-17,Procreate,ok,6,,1
 2026-12-17,Propeller Aero,ok,11,,1
 2026-12-17,Prospa,ok,7,,0
 2026-12-17,Q-CTRL,ok,9,,0
-2026-12-17,Qantas,ok,35,,2
-2026-12-17,Quantium,ok,12,,0
+2026-12-17,Qantas,ok,34,,2
+2026-12-17,Quantium,ok,11,,0
 2026-12-17,REA Group,ok,1,yes,0
 2026-12-17,Relevance AI,ok,1,,0
 2026-12-17,ResMed,ok,21,,0
