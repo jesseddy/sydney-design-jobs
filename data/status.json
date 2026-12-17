@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 5
+    "consecutive_empty": 6
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -304,10 +304,10 @@
     "name": "Linktree",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 7,
+    "sydney_jobs": 6,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 7,
+    "city_jobs": 6,
     "city_jobs_min": false
   },
   "google:Sydney": {
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 25
+    "consecutive_empty": 26
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 154
+    "consecutive_empty": 155
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "lever:mable": {
     "name": "Mable",
@@ -627,10 +627,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 40,
+    "sydney_jobs": 38,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 40,
+    "city_jobs": 38,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -667,9 +667,9 @@
     "name": "TPG Telecom",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 18,
+    "city_jobs": 17,
     "city_jobs_min": false,
-    "sydney_jobs": 18,
+    "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -697,10 +697,10 @@
     "name": "ABC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 21,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 19,
+    "city_jobs": 21,
     "city_jobs_min": false
   },
   "sitemap:careers.nab.com.au": {
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 44
+    "consecutive_empty": 45
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1088,12 +1088,11 @@
     "name": "nib",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 0,
+    "city_jobs": null,
     "city_jobs_min": false,
-    "sydney_jobs": 0,
+    "sydney_jobs": null,
     "sydney_jobs_min": false,
-    "design_jobs": 0,
-    "consecutive_empty": 19
+    "design_jobs": 0
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",

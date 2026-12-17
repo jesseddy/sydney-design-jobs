@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T21:17:08Z",
+  "checked_at": "2026-12-17T22:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -995,13 +995,13 @@ window.JOBS_DATA = {
       "type": "Consumer product",
       "careers_url": "https://jobs.gem.com/linktree",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -1261,13 +1261,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.nib.com.au/careers",
       "tracked": true,
-      "city_jobs": 0,
+      "city_jobs": null,
       "city_jobs_min": false,
-      "count_unknown": false,
+      "count_unknown": true,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
+      "sydney_jobs": null,
       "sydney_jobs_min": false
     },
     {
@@ -1961,13 +1961,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://www.tpgtelecom.com.au/careers",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 17,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 17,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 40,
+      "city_jobs": 38,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 40,
+      "sydney_jobs": 38,
       "sydney_jobs_min": false
     },
     {
