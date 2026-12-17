@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T01:17:10Z",
+  "checked_at": "2026-12-17T02:17:18Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 70,
+      "city_jobs": 69,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 70,
+      "sydney_jobs": 69,
       "sydney_jobs_min": false
     },
     {
@@ -491,13 +491,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://dius.com.au/careers/",
       "tracked": true,
-      "city_jobs": 0,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 313,
+      "city_jobs": 309,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 313,
+      "sydney_jobs": 309,
       "sydney_jobs_min": false
     },
     {
@@ -743,13 +743,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.hcf.com.au/about-us/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 6,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 6,
       "sydney_jobs_min": true
     },
     {
@@ -841,13 +841,13 @@ window.JOBS_DATA = {
       "type": "Web3 / games",
       "careers_url": "https://www.immutable.com/careers",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -1527,13 +1527,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 44,
+      "city_jobs": 45,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 44,
+      "sydney_jobs": 45,
       "sydney_jobs_min": false
     },
     {
@@ -2141,6 +2141,26 @@ window.JOBS_DATA = {
   ],
   "jobs": [
     {
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
+      "posted_at": "2026-12-17",
+      "updated_at": null,
+      "first_seen": "2026-12-17T02:17:18Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
+      "posted_at": "2026-12-17",
+      "updated_at": null,
+      "first_seen": "2026-12-17T02:17:18Z",
+      "seeded": false
+    },
+    {
       "company": "Neara",
       "title": "Product Designer",
       "location": "Sydney",
@@ -2158,26 +2178,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-16T02:30:17.467Z",
       "updated_at": null,
       "first_seen": "2026-12-16T03:17:10Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9",
-      "posted_at": "2026-12-15",
-      "updated_at": null,
-      "first_seen": "2026-12-15T06:21:31Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/2f13a01f-5294-4a8a-a641-63c12e949730",
-      "posted_at": "2026-12-15",
-      "updated_at": null,
-      "first_seen": "2026-12-15T06:21:31Z",
       "seeded": false
     },
     {
@@ -2199,16 +2199,6 @@ window.JOBS_DATA = {
       "updated_at": null,
       "first_seen": "2026-12-14T13:39:09Z",
       "seeded": false
-    },
-    {
-      "company": "Guzman y Gomez",
-      "title": "Product Designer (UX / UI)",
-      "location": "Surry Hills, NSW, Australia",
-      "url": "https://jobs.smartrecruiters.com/GuzmanYGomez/744000165672129",
-      "posted_at": "2026-12-07T04:31:21.066Z",
-      "updated_at": null,
-      "first_seen": "2026-12-14T13:39:09Z",
-      "seeded": true
     },
     {
       "company": "Lightspeed",

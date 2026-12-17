@@ -463,6 +463,32 @@
   },
   "jobs": [
     {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:0453b847-d304-42d7-a633-57e53414e33d",
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
+      "posted_at": "2026-12-17",
+      "updated_at": null,
+      "first_seen": "2026-12-17T02:17:18Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:65c078b5-c597-428e-9c77-a2a948eaff05",
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
+      "posted_at": "2026-12-17",
+      "updated_at": null,
+      "first_seen": "2026-12-17T02:17:18Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "ehjobs"
+    },
+    {
       "id": "ashby:neara:7000abfd-41d4-4b31-a258-349aaca72707",
       "company": "Neara",
       "title": "Product Designer",
@@ -498,7 +524,7 @@
       "posted_at": "2026-12-15",
       "updated_at": null,
       "first_seen": "2026-12-15T06:21:31Z",
-      "closed_at": null,
+      "closed_at": "2026-12-17T02:17:18Z",
       "seeded": false,
       "system": "ehjobs"
     },
@@ -511,7 +537,7 @@
       "posted_at": "2026-12-15",
       "updated_at": null,
       "first_seen": "2026-12-15T06:21:31Z",
-      "closed_at": null,
+      "closed_at": "2026-12-17T02:17:18Z",
       "seeded": false,
       "system": "ehjobs"
     },
@@ -550,7 +576,7 @@
       "posted_at": "2026-12-07T04:31:21.066Z",
       "updated_at": null,
       "first_seen": "2026-12-14T13:39:09Z",
-      "closed_at": null,
+      "closed_at": "2026-12-17T02:17:18Z",
       "seeded": true,
       "system": "smartrecruiters"
     },
