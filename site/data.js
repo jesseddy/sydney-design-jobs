@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-16T23:17:11Z",
+  "checked_at": "2026-12-17T00:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -176,13 +176,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 14,
+      "city_jobs": 13,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 14,
+      "sydney_jobs": 13,
       "sydney_jobs_min": true
     },
     {
@@ -449,13 +449,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.cultureamp.com/careers",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 316,
+      "city_jobs": 312,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 316,
+      "sydney_jobs": 312,
       "sydney_jobs_min": false
     },
     {
@@ -813,13 +813,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -912,13 +912,13 @@ window.JOBS_DATA = {
       "careers_url": "https://www.latitudefinancial.com.au/careers/",
       "tracked": true,
       "city_jobs": 0,
-      "city_jobs_min": true,
+      "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 0,
-      "sydney_jobs_min": true
+      "sydney_jobs_min": false
     },
     {
       "name": "Latitude IT",
@@ -1555,13 +1555,13 @@ window.JOBS_DATA = {
       "type": "Gaming",
       "careers_url": "https://www.riotgames.com/en/work-with-us/jobs",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": true
     },
     {
@@ -1863,13 +1863,13 @@ window.JOBS_DATA = {
       "type": "Ticketing / Live entertainment",
       "careers_url": "https://www.teg.com.au/teg-careers/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -1975,13 +1975,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://careers.tyro.com/",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
