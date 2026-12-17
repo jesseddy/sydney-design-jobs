@@ -1941,7 +1941,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Fabric Group,ok,3,,1
 2026-12-18,Fitness Passport,ok,2,,0
 2026-12-18,Go1,ok,1,,0
-2026-12-18,Google (Sydney),ok,35,,0
+2026-12-18,Google (Sydney),ok,34,,0
 2026-12-18,Guzman y Gomez,ok,305,,0
 2026-12-18,Harrison.ai,ok,1,,0
 2026-12-18,HCF,ok,6,yes,0
@@ -2021,4 +2021,4 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Xero,ok,19,,0
 2026-12-18,Zendesk,ok,,,0
 2026-12-18,Zip Co,ok,8,,0
-2026-12-18,Zurich,ok,5,,0
+2026-12-18,Zurich,failed,,,
