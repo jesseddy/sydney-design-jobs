@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T22:17:10Z",
+  "checked_at": "2026-12-17T23:17:26Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 26,
+      "city_jobs": 28,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 26,
+      "sydney_jobs": 28,
       "sydney_jobs_min": true
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 305,
+      "city_jobs": 304,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 305,
+      "sydney_jobs": 304,
       "sydney_jobs_min": false
     },
     {
@@ -1051,13 +1051,13 @@ window.JOBS_DATA = {
       "type": "Health / care marketplace",
       "careers_url": "https://jobs.lever.co/mable",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -1065,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://recruitment.macquarie.com/en_US/careers",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 6,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -1275,13 +1275,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://ninecareers.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 38,
+      "city_jobs": 37,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 38,
+      "sydney_jobs": 37,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
