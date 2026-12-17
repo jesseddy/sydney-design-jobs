@@ -41,8 +41,8 @@
   },
   "ashby:airwallex": {
     "name": "Airwallex",
-    "consecutive_failures": 1,
-    "last_error": "IncompleteRead: IncompleteRead(4161518 bytes read, 4404788 more expected)",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 31,
     "design_jobs": 2,
     "sydney_jobs_min": false,
@@ -113,9 +113,9 @@
     "name": "OpenAI Deploy Co.",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 2,
+    "city_jobs": 3,
     "city_jobs_min": false,
-    "sydney_jobs": 2,
+    "sydney_jobs": 3,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -193,11 +193,12 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
-    "design_jobs": 2,
-    "sydney_jobs_min": true,
-    "city_jobs": 12,
-    "city_jobs_min": true
+    "sydney_jobs": 0,
+    "design_jobs": 0,
+    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": false,
+    "consecutive_empty": 1
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -468,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 20
+    "consecutive_empty": 21
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -509,12 +510,12 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 149
+    "consecutive_empty": 150
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
-    "consecutive_failures": 1,
-    "last_error": "RemoteDisconnected: Remote end closed connection without response",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 8,
     "design_jobs": 1,
     "sydney_jobs_min": false,
@@ -525,10 +526,10 @@
     "name": "Constantinople",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 7,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 9,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "lever:deputy": {
@@ -560,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 4
+    "consecutive_empty": 5
   },
   "lever:mable": {
     "name": "Mable",
@@ -776,10 +777,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 34,
+    "sydney_jobs": 32,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 34,
+    "city_jobs": 32,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -891,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 39
+    "consecutive_empty": 40
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1092,7 +1093,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 14
+    "consecutive_empty": 15
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
     "name": "REA Group",
@@ -1118,10 +1119,10 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 19,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 20,
+    "city_jobs": 19,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
