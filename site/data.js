@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-17T23:17:26Z",
+  "checked_at": "2026-12-18T00:18:22Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 28,
+      "city_jobs": 27,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 28,
+      "sydney_jobs": 27,
       "sydney_jobs_min": true
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 304,
+      "city_jobs": 305,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 304,
+      "sydney_jobs": 305,
       "sydney_jobs_min": false
     },
     {
@@ -715,13 +715,13 @@ window.JOBS_DATA = {
       "type": "AI / health",
       "careers_url": "https://harrison.ai/careers/",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -1037,13 +1037,13 @@ window.JOBS_DATA = {
       "type": "Consumer / Pet food",
       "careers_url": "https://lyka.com.au/careers",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -1205,13 +1205,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1527,13 +1527,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1989,13 +1989,13 @@ window.JOBS_DATA = {
       "type": "Bank (owned by NAB)",
       "careers_url": "https://www.ubank.com.au/why-ubank/join-our-team",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 37,
+      "city_jobs": 34,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 37,
+      "sydney_jobs": 34,
       "sydney_jobs_min": false
     },
     {
@@ -2059,13 +2059,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 10,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 10,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -2140,6 +2140,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Lyka",
+      "title": "Senior Designer",
+      "location": "Alexandria, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/8A37775B4A",
+      "posted_at": "2026-12-18",
+      "updated_at": null,
+      "first_seen": "2026-12-18T00:18:22Z",
+      "seeded": false
+    },
     {
       "company": "Resonate",
       "title": "Product Designer (Intern)",

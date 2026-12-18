@@ -463,6 +463,19 @@
   },
   "jobs": [
     {
+      "id": "workable:lyka:8A37775B4A",
+      "company": "Lyka",
+      "title": "Senior Designer",
+      "location": "Alexandria, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/8A37775B4A",
+      "posted_at": "2026-12-18",
+      "updated_at": null,
+      "first_seen": "2026-12-18T00:18:22Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "workable"
+    },
+    {
       "id": "ehjobs:resonate-solutions-pty-limited-129yr:0453b847-d304-42d7-a633-57e53414e33d",
       "company": "Resonate",
       "title": "Product Designer (Intern)",
