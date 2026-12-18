@@ -198,16 +198,16 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 72,
+    "sydney_jobs": 49,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 72,
+    "city_jobs": 49,
     "city_jobs_min": false
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
@@ -314,10 +314,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 34,
+    "sydney_jobs": 36,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 34,
+    "city_jobs": 36,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 35
+    "consecutive_empty": 36
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 164
+    "consecutive_empty": 165
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 19
+    "consecutive_empty": 20
   },
   "lever:mable": {
     "name": "Mable",
@@ -627,10 +627,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 26,
+    "sydney_jobs": 25,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 26,
+    "city_jobs": 25,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -777,10 +777,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 37,
+    "sydney_jobs": 36,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 37,
+    "city_jobs": 36,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -837,9 +837,9 @@
     "name": "Mantel Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 19,
+    "city_jobs": 20,
     "city_jobs_min": false,
-    "sydney_jobs": 19,
+    "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 54
+    "consecutive_empty": 55
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1010,7 +1010,7 @@
     "last_error": null,
     "sydney_jobs": null,
     "sydney_jobs_min": false,
-    "design_jobs": 0,
+    "design_jobs": 1,
     "city_jobs": null,
     "city_jobs_min": false
   },

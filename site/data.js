@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T07:17:10Z",
+  "checked_at": "2026-12-18T08:17:09Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -53,7 +53,7 @@ window.JOBS_DATA = {
       "city_jobs": null,
       "city_jobs_min": false,
       "count_unknown": true,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
       "sydney_jobs": null,
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 72,
+      "city_jobs": 49,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 72,
+      "sydney_jobs": 49,
       "sydney_jobs_min": false
     },
     {
@@ -673,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 36,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 36,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 37,
+      "city_jobs": 36,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 37,
+      "sydney_jobs": 36,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 26,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 26,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
@@ -2140,6 +2140,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "AIA Australia",
+      "title": "CX & Service Design Manager",
+      "location": "Melbourne, AU-AIA Australia; Sydney, AU-AIA Australia",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Melbourne-AU-AIA-Australia/CX---Service-Design-Manager_JR-68277-1",
+      "posted_at": "2026-12-18",
+      "updated_at": null,
+      "first_seen": "2026-12-18T08:17:09Z",
+      "seeded": false
+    },
     {
       "company": "Lyka",
       "title": "Senior Designer",
