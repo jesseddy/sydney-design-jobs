@@ -183,10 +183,10 @@
     "name": "Xero",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 19,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "atlassian:atlassian": {
@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 9
+    "consecutive_empty": 10
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -254,10 +254,10 @@
     "name": "Silicon Quantum Computing",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 11,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 11,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "ehjobs:cg7x81q355": {
@@ -334,10 +334,10 @@
     "name": "Block (Afterpay / Square)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 13,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 14,
+    "city_jobs": 13,
     "city_jobs_min": false
   },
   "greenhouse:cultureamp": {
@@ -444,10 +444,10 @@
     "name": "THE ICONIC",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": 7,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 8,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "greenhouse:zipcolimited": {
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 29
+    "consecutive_empty": 30
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 158
+    "consecutive_empty": 159
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 13
+    "consecutive_empty": 14
   },
   "lever:mable": {
     "name": "Mable",
@@ -647,9 +647,9 @@
     "name": "AMP",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 16,
+    "city_jobs": 17,
     "city_jobs_min": false,
-    "sydney_jobs": 16,
+    "sydney_jobs": 17,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -657,10 +657,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 19,
+    "sydney_jobs": 18,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 19,
+    "city_jobs": 18,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -707,10 +707,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 20,
+    "city_jobs": 24,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 48
+    "consecutive_empty": 49
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -938,10 +938,10 @@
     "name": "LEAP Legal Software",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 3,
+    "sydney_jobs": 4,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 3,
+    "city_jobs": 4,
     "city_jobs_min": false
   },
   "workable:lyka": {
@@ -1088,10 +1088,10 @@
     "name": "nib",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": null,
-    "city_jobs_min": false,
-    "sydney_jobs": null,
-    "sydney_jobs_min": false,
+    "city_jobs": 0,
+    "city_jobs_min": true,
+    "sydney_jobs": 0,
+    "sydney_jobs_min": true,
     "design_jobs": 0
   },
   "workday:reagroup.wd3.myworkdayjobs.com/reacareers": {
@@ -1118,19 +1118,19 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 21,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 20,
+    "city_jobs": 21,
     "city_jobs_min": true
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 2,
+    "city_jobs": 1,
     "city_jobs_min": true,
-    "sydney_jobs": 2,
+    "sydney_jobs": 1,
     "sydney_jobs_min": true,
     "design_jobs": 0
   },
@@ -1138,10 +1138,10 @@
     "name": "Telstra",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 2,
+    "sydney_jobs": 0,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 2,
+    "city_jobs": 0,
     "city_jobs_min": true
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
