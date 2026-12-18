@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T08:17:09Z",
+  "checked_at": "2026-12-18T09:19:56Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
