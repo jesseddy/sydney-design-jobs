@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T06:17:13Z",
+  "checked_at": "2026-12-18T07:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 69,
+      "city_jobs": 68,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 69,
+      "sydney_jobs": 68,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 305,
+      "city_jobs": 304,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 305,
+      "sydney_jobs": 304,
       "sydney_jobs_min": false
     },
     {
@@ -816,7 +816,7 @@ window.JOBS_DATA = {
       "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 5,
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 27,
+      "city_jobs": 26,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 27,
+      "sydney_jobs": 26,
       "sydney_jobs_min": false
     },
     {
@@ -2298,6 +2298,16 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-01T19:01:56.428Z",
       "updated_at": null,
       "first_seen": "2026-12-01T19:48:43Z",
+      "seeded": false
+    },
+    {
+      "company": "IAG",
+      "title": "Senior Designer, Experience Design",
+      "location": "Sydney, New South Wales; Melbourne, Victoria; Brisbane, Queensland; Adelaide, South Australia; Perth, Western Australia",
+      "url": "https://careers.iag.com.au/global/en/job/IAUIAGGLOBAL51133EXTERNALENGLOBAL/Senior-Designer-Experience-Design",
+      "posted_at": "2026-11-13T06:06:56.498+0000",
+      "updated_at": null,
+      "first_seen": "2026-12-01T09:57:24Z",
       "seeded": false
     },
     {

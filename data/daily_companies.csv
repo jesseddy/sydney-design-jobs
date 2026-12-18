@@ -1929,7 +1929,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Commonwealth Bank,ok,30,yes,0
 2026-12-18,Constantinople,ok,7,,0
 2026-12-18,Culture Amp,ok,3,,0
-2026-12-18,Deloitte,ok,69,,1
+2026-12-18,Deloitte,ok,68,,1
 2026-12-18,Deputy,ok,1,,0
 2026-12-18,DiUS,ok,1,,0
 2026-12-18,Domain (CoStar),ok,9,,0
@@ -1942,13 +1942,13 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Fitness Passport,ok,2,,0
 2026-12-18,Go1,ok,1,,0
 2026-12-18,Google (Sydney),ok,34,,0
-2026-12-18,Guzman y Gomez,ok,305,,0
+2026-12-18,Guzman y Gomez,ok,304,,0
 2026-12-18,Harrison.ai,ok,0,,0
 2026-12-18,HCF,ok,6,yes,0
 2026-12-18,Heidi Health,ok,4,,0
 2026-12-18,hipages,ok,4,,0
 2026-12-18,Hireup,ok,0,,0
-2026-12-18,IAG,ok,5,,0
+2026-12-18,IAG,ok,5,,1
 2026-12-18,Immutable,ok,0,,0
 2026-12-18,Iress,ok,4,yes,1
 2026-12-18,Judo Bank,ok,6,,0
@@ -1964,7 +1964,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Lyka,ok,7,,1
 2026-12-18,Mable,ok,14,,0
 2026-12-18,Macquarie,ok,21,,6
-2026-12-18,Mantel Group,ok,18,,0
+2026-12-18,Mantel Group,ok,19,,0
 2026-12-18,MECCA,ok,17,yes,0
 2026-12-18,Megaport,ok,7,,0
 2026-12-18,MONEYME,ok,0,,0
@@ -2003,7 +2003,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Sonder,ok,8,,0
 2026-12-18,Stake,ok,3,,0
 2026-12-18,Stripe,ok,17,,0
-2026-12-18,Suncorp,ok,21,,0
+2026-12-18,Suncorp,ok,20,,0
 2026-12-18,TAL,ok,1,yes,0
 2026-12-18,Teachers Health,ok,5,,0
 2026-12-18,TEG,ok,4,,0
@@ -2015,7 +2015,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-18,Ubank,ok,5,,0
 2026-12-18,Versent,ok,,,0
 2026-12-18,Weel,ok,5,,1
-2026-12-18,Westpac,ok,27,,0
+2026-12-18,Westpac,ok,26,,0
 2026-12-18,Woolworths Group,ok,10,,0
 2026-12-18,Workyard,ok,1,,1
 2026-12-18,Xero,ok,20,,0
