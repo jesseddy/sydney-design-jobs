@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T02:26:34Z",
+  "checked_at": "2026-12-18T03:17:12Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1205,13 +1205,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -1555,13 +1555,13 @@ window.JOBS_DATA = {
       "type": "Gaming",
       "careers_url": "https://www.riotgames.com/en/work-with-us/jobs",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 18,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 18,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -2031,13 +2031,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.westpac.com.au/about-westpac/careers/",
       "tracked": true,
-      "city_jobs": 33,
+      "city_jobs": 31,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 33,
+      "sydney_jobs": 31,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -2336,16 +2336,6 @@ window.JOBS_DATA = {
       "location": "Sydney",
       "url": "https://weel-1739407808.teamtailor.com/jobs/8785254-product-designer",
       "posted_at": "2026-11-24T15:49:45+11:00",
-      "updated_at": null,
-      "first_seen": "2026-11-28T22:02:22Z",
-      "seeded": true
-    },
-    {
-      "company": "Riot Games",
-      "title": "Senior UX Designer  –  Unpublished R&D Product",
-      "location": "Sydney, Australia",
-      "url": "https://www.riotgames.com/en/work-with-us/job/8187637?gh_jid=8187637",
-      "posted_at": "2026-09-14T14:13:45-04:00",
       "updated_at": null,
       "first_seen": "2026-11-28T22:02:22Z",
       "seeded": true

@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 10
+    "consecutive_empty": 11
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -414,10 +414,10 @@
     "name": "Riot Games",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 12,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
-    "design_jobs": 1,
-    "city_jobs": 12,
+    "design_jobs": 0,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "greenhouse:sonderaustralia": {
@@ -454,10 +454,10 @@
     "name": "Zip Co",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 11,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 11,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "jobadder:jobs.hireup.link/xml/": {
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 30
+    "consecutive_empty": 31
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 159
+    "consecutive_empty": 160
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 14
+    "consecutive_empty": 15
   },
   "lever:mable": {
     "name": "Mable",
@@ -627,10 +627,10 @@
     "name": "Westpac",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 33,
+    "sydney_jobs": 31,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 33,
+    "city_jobs": 31,
     "city_jobs_min": false
   },
   "oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -657,10 +657,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 18,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 18,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -707,10 +707,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 25,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 24,
+    "city_jobs": 25,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -807,10 +807,10 @@
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 22,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 21,
+    "city_jobs": 22,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 49
+    "consecutive_empty": 50
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
