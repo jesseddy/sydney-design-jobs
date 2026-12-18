@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T10:17:10Z",
+  "checked_at": "2026-12-18T21:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -22,13 +22,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://careers.abc.net.au/",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 11,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 68,
+      "city_jobs": 67,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 68,
+      "sydney_jobs": 67,
       "sydney_jobs_min": false
     },
     {
@@ -673,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 36,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 36,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
@@ -1317,13 +1317,13 @@ window.JOBS_DATA = {
       "type": "AI / Deployment",
       "careers_url": "https://deploy.co/careers",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 19,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 19,
       "sydney_jobs_min": true
     },
     {
@@ -1723,13 +1723,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.siteminder.com/careers/",
       "tracked": true,
-      "city_jobs": 0,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 20,
+      "city_jobs": 19,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 20,
+      "sydney_jobs": 19,
       "sydney_jobs_min": false
     },
     {
@@ -2129,13 +2129,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://www.careers.zurich.com/search/?q=&locationsearch=AU",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     }
   ],
