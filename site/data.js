@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-18T23:39:13Z",
+  "checked_at": "2026-12-19T02:17:23Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",

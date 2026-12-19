@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 21
+    "consecutive_empty": 22
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 41
+    "consecutive_empty": 42
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -493,8 +493,8 @@
   },
   "lever:blinq": {
     "name": "Blinq",
-    "consecutive_failures": 1,
-    "last_error": "IncompleteRead: IncompleteRead(181343 bytes read, 106143 more expected)",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 8,
     "design_jobs": 1,
     "sydney_jobs_min": false,
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 170
+    "consecutive_empty": 171
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 25
+    "consecutive_empty": 26
   },
   "lever:mable": {
     "name": "Mable",
@@ -825,8 +825,8 @@
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 1,
-    "last_error": "TimeoutError: The read operation timed out",
+    "consecutive_failures": 0,
+    "last_error": null,
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 60
+    "consecutive_empty": 61
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
