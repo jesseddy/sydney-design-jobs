@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-20T10:17:10Z",
+  "checked_at": "2026-12-20T21:26:30Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 66,
+      "city_jobs": 65,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 66,
+      "sydney_jobs": 65,
       "sydney_jobs_min": false
     },
     {
@@ -1079,13 +1079,13 @@ window.JOBS_DATA = {
       "type": "Digital consultancy",
       "careers_url": "https://careers.mantelgroup.com.au/",
       "tracked": true,
-      "city_jobs": 23,
+      "city_jobs": 25,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 23,
+      "sydney_jobs": 25,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 22,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 22,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 36,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 36,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -2289,16 +2289,6 @@ window.JOBS_DATA = {
       "updated_at": null,
       "first_seen": "2026-12-06T01:17:12Z",
       "seeded": true
-    },
-    {
-      "company": "Qantas",
-      "title": "Service Designer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://jobs.smartrecruiters.com/qantasgroup/6000000001629540",
-      "posted_at": "2026-12-04T04:56:25.593Z",
-      "updated_at": null,
-      "first_seen": "2026-12-04T06:04:09Z",
-      "seeded": false
     },
     {
       "company": "Linktree",
