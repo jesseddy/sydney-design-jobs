@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-20T21:26:30Z",
+  "checked_at": "2026-12-20T22:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1737,13 +1737,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Proptech",
       "careers_url": "https://jobs.ashbyhq.com/skip-loans",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
