@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-20T06:17:10Z",
+  "checked_at": "2026-12-20T07:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
