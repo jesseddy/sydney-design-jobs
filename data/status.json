@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 43
+    "consecutive_empty": 44
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 63
+    "consecutive_empty": 64
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 192
+    "consecutive_empty": 193
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 47
+    "consecutive_empty": 48
   },
   "lever:mable": {
     "name": "Mable",
@@ -647,9 +647,9 @@
     "name": "AMP",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 14,
+    "city_jobs": 15,
     "city_jobs_min": false,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -727,9 +727,9 @@
     "name": "Guzman y Gomez",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 308,
+    "city_jobs": 307,
     "city_jobs_min": false,
-    "sydney_jobs": 308,
+    "sydney_jobs": 307,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -817,9 +817,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 65,
+    "city_jobs": 66,
     "city_jobs_min": false,
-    "sydney_jobs": 65,
+    "sydney_jobs": 66,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -892,7 +892,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 82
+    "consecutive_empty": 83
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1078,10 +1078,10 @@
     "name": "MECCA",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 17,
+    "city_jobs": 16,
     "city_jobs_min": true
   },
   "workday:nib.wd105.myworkdayjobs.com/careers": {
