@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-21T00:21:45Z",
+  "checked_at": "2026-12-21T01:17:37Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 306,
+      "city_jobs": 305,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 306,
+      "sydney_jobs": 305,
       "sydney_jobs_min": false
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 35,
+      "city_jobs": 34,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 35,
+      "sydney_jobs": 34,
       "sydney_jobs_min": false
     },
     {
@@ -1852,7 +1852,7 @@ window.JOBS_DATA = {
       "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 4,
@@ -2208,6 +2208,16 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-15T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-12-15T02:17:09Z",
+      "seeded": false
+    },
+    {
+      "company": "Teachers Health",
+      "title": "CRO UI/UX Designer",
+      "location": "Sydney",
+      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
+      "posted_at": "2026-12-02",
+      "updated_at": null,
+      "first_seen": "2026-12-14T20:24:46Z",
       "seeded": false
     },
     {
