@@ -2252,10 +2252,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-20,Zendesk,ok,,,0
 2026-12-20,Zip Co,ok,14,,0
 2026-12-20,Zurich,ok,4,,0
-2026-12-21,ABC,ok,22,,0
+2026-12-21,ABC,ok,23,,0
 2026-12-21,Accenture (AU),ok,,,0
 2026-12-21,AIA Australia,ok,,,1
-2026-12-21,Airtasker,ok,5,,0
+2026-12-21,Airtasker,ok,2,,0
 2026-12-21,Airwallex,ok,30,,2
 2026-12-21,AKQA,ok,7,,2
 2026-12-21,AMP,ok,15,,0
@@ -2271,10 +2271,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-21,Checkbox,ok,1,,0
 2026-12-21,Coates Group,ok,8,,1
 2026-12-21,Colonial First State,ok,7,,1
-2026-12-21,Commonwealth Bank,ok,30,yes,0
+2026-12-21,Commonwealth Bank,ok,31,yes,0
 2026-12-21,Constantinople,ok,7,,0
 2026-12-21,Culture Amp,ok,3,,0
-2026-12-21,Deloitte,ok,66,,1
+2026-12-21,Deloitte,ok,67,,1
 2026-12-21,Deputy,ok,1,,0
 2026-12-21,DiUS,ok,1,,0
 2026-12-21,Domain (CoStar),ok,9,,0
@@ -2287,7 +2287,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-21,Fitness Passport,ok,2,,0
 2026-12-21,Go1,ok,1,,0
 2026-12-21,Google (Sydney),ok,35,,0
-2026-12-21,Guzman y Gomez,ok,307,,0
+2026-12-21,Guzman y Gomez,ok,306,,0
 2026-12-21,Harrison.ai,ok,0,,0
 2026-12-21,HCF,ok,6,yes,0
 2026-12-21,Heidi Health,ok,4,,0
@@ -2335,15 +2335,15 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-21,Resonate,ok,5,,2
 2026-12-21,Riot Games,ok,11,,0
 2026-12-21,Rokt,ok,1,,0
-2026-12-21,SafetyCulture (Mitti),ok,3,,0
+2026-12-21,SafetyCulture (Mitti),ok,2,,0
 2026-12-21,Safewill,ok,8,,0
 2026-12-21,Salesforce,ok,18,yes,0
 2026-12-21,SBS,ok,3,,0
 2026-12-21,SEEK,ok,2,,0
 2026-12-21,Shippit,ok,0,,0
-2026-12-21,Silicon Quantum Computing,ok,12,,0
+2026-12-21,Silicon Quantum Computing,ok,13,,0
 2026-12-21,Sitemate,ok,2,,0
-2026-12-21,SiteMinder,ok,1,,0
+2026-12-21,SiteMinder,ok,0,,0
 2026-12-21,Skip Loans,ok,2,,0
 2026-12-21,Sonder,ok,8,,0
 2026-12-21,Stake,ok,3,,0
@@ -2365,5 +2365,5 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-21,Workyard,ok,1,,1
 2026-12-21,Xero,ok,20,,0
 2026-12-21,Zendesk,ok,,,0
-2026-12-21,Zip Co,ok,14,,0
+2026-12-21,Zip Co,ok,16,,0
 2026-12-21,Zurich,ok,4,,0
