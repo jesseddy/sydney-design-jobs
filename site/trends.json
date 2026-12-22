@@ -450,6 +450,24 @@
    "companies_failing": 0,
    "all_city_roles": 1339,
    "design_share_of_city_pct": 2.69
+  },
+  {
+   "date": "2026-12-23",
+   "backfilled": false,
+   "open_design_roles": 36,
+   "open_design_lead": 7,
+   "open_design_staff": 4,
+   "open_design_senior": 7,
+   "open_design_designer": 18,
+   "new_design_roles": 0,
+   "closed_design_roles": 1,
+   "companies_hiring_designers": 26,
+   "median_days_design_open": 28.5,
+   "median_days_to_first_seen": null,
+   "companies_tracked": 115,
+   "companies_failing": 0,
+   "all_city_roles": 1339,
+   "design_share_of_city_pct": 2.61
   }
  ]
 }
