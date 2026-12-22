@@ -2492,7 +2492,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,ANZ,ok,13,,0
 2026-12-23,Archistar,ok,0,,0
 2026-12-23,Atlassian,ok,0,,0
-2026-12-23,Betashares,ok,9,,0
+2026-12-23,Betashares,ok,7,,0
 2026-12-23,BJAK,ok,50,,3
 2026-12-23,Blinq,ok,8,,1
 2026-12-23,Block (Afterpay / Square),ok,12,,0
@@ -2537,7 +2537,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Lorikeet,ok,6,,0
 2026-12-23,Luxury Escapes,ok,0,,0
 2026-12-23,Lyka,ok,7,,1
-2026-12-23,Mable,ok,14,,0
+2026-12-23,Mable,ok,17,,0
 2026-12-23,Macquarie,ok,22,,5
 2026-12-23,Mantel Group,ok,26,,0
 2026-12-23,MECCA,ok,15,yes,0
@@ -2567,7 +2567,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Rokt,ok,3,,0
 2026-12-23,SafetyCulture (Mitti),ok,5,,0
 2026-12-23,Safewill,ok,8,,0
-2026-12-23,Salesforce,ok,8,yes,0
+2026-12-23,Salesforce,ok,,,0
 2026-12-23,SBS,ok,3,,0
 2026-12-23,SEEK,ok,2,,0
 2026-12-23,Shippit,ok,0,,0

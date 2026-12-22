@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 51
+    "consecutive_empty": 52
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -264,10 +264,10 @@
     "name": "Betashares",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 7,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 9,
+    "city_jobs": 7,
     "city_jobs_min": false
   },
   "ehjobs:fitness-passport": {
@@ -369,7 +369,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -470,7 +470,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 71
+    "consecutive_empty": 72
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -511,7 +511,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 199
+    "consecutive_empty": 200
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -562,16 +562,16 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 56
+    "consecutive_empty": 57
   },
   "lever:mable": {
     "name": "Mable",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 14,
+    "sydney_jobs": 17,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 14,
+    "city_jobs": 17,
     "city_jobs_min": false
   },
   "lever:megaport": {
@@ -743,7 +743,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 3
+    "consecutive_empty": 4
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -894,7 +894,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 89
+    "consecutive_empty": 90
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1120,11 +1120,11 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": null,
     "design_jobs": 0,
-    "sydney_jobs_min": true,
-    "city_jobs": 8,
-    "city_jobs_min": true
+    "sydney_jobs_min": false,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
