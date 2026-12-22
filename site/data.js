@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-21T22:17:47Z",
+  "checked_at": "2026-12-22T05:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 30,
+      "city_jobs": 29,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 30,
+      "sydney_jobs": 29,
       "sydney_jobs_min": false
     },
     {
@@ -120,13 +120,13 @@ window.JOBS_DATA = {
       "type": "Financial services / Super",
       "careers_url": "https://www.amp.com.au/about-amp/careers",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -267,13 +267,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://block.xyz/careers/jobs",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -379,13 +379,13 @@ window.JOBS_DATA = {
       "type": "Retail tech",
       "careers_url": "https://coatesgroup.com/careers/",
       "tracked": true,
-      "city_jobs": 8,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 8,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 32,
+      "city_jobs": 33,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 32,
+      "sydney_jobs": 33,
       "sydney_jobs_min": true
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 65,
+      "city_jobs": 62,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 65,
+      "sydney_jobs": 62,
       "sydney_jobs_min": false
     },
     {
@@ -589,13 +589,13 @@ window.JOBS_DATA = {
       "type": "Consumer health",
       "careers_url": "https://www.eucalyptus.health/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -659,13 +659,13 @@ window.JOBS_DATA = {
       "type": "Edtech / SaaS",
       "careers_url": "https://job-boards.greenhouse.io/go1au",
       "tracked": true,
-      "city_jobs": 1,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -771,13 +771,13 @@ window.JOBS_DATA = {
       "type": "Marketplace",
       "careers_url": "https://hipages.com.au/careers",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 7,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 7,
       "sydney_jobs_min": false
     },
     {
@@ -813,13 +813,13 @@ window.JOBS_DATA = {
       "type": "Insurance",
       "careers_url": "https://careers.iag.com.au/global/en/search-results",
       "tracked": true,
-      "city_jobs": 6,
+      "city_jobs": 9,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 6,
+      "sydney_jobs": 9,
       "sydney_jobs_min": false
     },
     {
@@ -897,13 +897,13 @@ window.JOBS_DATA = {
       "type": "Consumer / Furniture",
       "careers_url": "https://careers.koala.com/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -1023,13 +1023,13 @@ window.JOBS_DATA = {
       "type": "Travel tech",
       "careers_url": "https://luxuryescapes.com/au/en-US/careers",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 0,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 0,
       "sydney_jobs_min": false
     },
     {
@@ -1275,13 +1275,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://ninecareers.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
@@ -1331,13 +1331,13 @@ window.JOBS_DATA = {
       "type": "Telco",
       "careers_url": "https://groupcareers.singtel.com/",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1404,7 +1404,7 @@ window.JOBS_DATA = {
       "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
       "sydney_jobs": 12,
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 40,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 40,
       "sydney_jobs_min": false
     },
     {
@@ -1583,13 +1583,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://mitti.com/jobs",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {
@@ -1611,13 +1611,13 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": 15,
+      "city_jobs": 12,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 15,
+      "sydney_jobs": 12,
       "sydney_jobs_min": true
     },
     {
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / Quantum",
       "careers_url": "https://sqc.com/careers",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -1737,13 +1737,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Proptech",
       "careers_url": "https://jobs.ashbyhq.com/skip-loans",
       "tracked": true,
-      "city_jobs": 2,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 2,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -1793,13 +1793,13 @@ window.JOBS_DATA = {
       "type": "Fintech / Investing",
       "careers_url": "https://hellostake.com/au/careers",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
@@ -1807,13 +1807,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://stripe.com/careers",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -2115,13 +2115,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://zip.co/careers/roles",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 18,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 18,
       "sydney_jobs_min": false
     },
     {
@@ -2140,6 +2140,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Nine",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales",
+      "url": "https://ninecareers.com.au/jobs/product-designer-north-sydney-new-south-wales-australia",
+      "posted_at": "2026-12-22T02:49:04Z",
+      "updated_at": null,
+      "first_seen": "2026-12-22T05:17:11Z",
+      "seeded": false
+    },
     {
       "company": "AIA Australia",
       "title": "CX & Service Design Manager",
@@ -2268,16 +2278,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-08T05:34:35.537Z",
       "updated_at": null,
       "first_seen": "2026-12-08T06:17:12Z",
-      "seeded": false
-    },
-    {
-      "company": "Propeller Aero",
-      "title": "Product Designer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://apply.workable.com/j/5157D58CA4",
-      "posted_at": "2026-12-07",
-      "updated_at": null,
-      "first_seen": "2026-12-07T19:24:28Z",
       "seeded": false
     },
     {

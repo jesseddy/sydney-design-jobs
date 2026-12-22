@@ -6,7 +6,14 @@
     <atom:link href="https://jesseddy.github.io/sydney-design-jobs/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New UX and product design roles in Sydney, straight from company careers pages.</description>
     <language>en-au</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:17:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:17:11 +0000</lastBuildDate>
+    <item>
+      <title>Product Designer at Nine</title>
+      <link>https://ninecareers.com.au/jobs/product-designer-north-sydney-new-south-wales-australia</link>
+      <guid isPermaLink="false">sitemap:ninecareers.com.au:product-designer-north-sydney-new-south-wales-australia</guid>
+      <pubDate>Tue, 22 Dec 2026 05:17:11 +0000</pubDate>
+      <description>Nine · North Sydney, New South Wales</description>
+    </item>
     <item>
       <title>CX &amp; Service Design Manager at AIA Australia</title>
       <link>https://aia.wd3.myworkdayjobs.com/External/job/Melbourne-AU-AIA-Australia/CX---Service-Design-Manager_JR-68277-1</link>
@@ -90,13 +97,6 @@
       <guid isPermaLink="false">smartrecruiters:qantasgroup:6000000001636318</guid>
       <pubDate>Tue, 08 Dec 2026 06:17:12 +0000</pubDate>
       <description>Qantas · Sydney, New South Wales, Australia</description>
-    </item>
-    <item>
-      <title>Product Designer at Propeller Aero</title>
-      <link>https://apply.workable.com/j/5157D58CA4</link>
-      <guid isPermaLink="false">workable:propeller:5157D58CA4</guid>
-      <pubDate>Mon, 07 Dec 2026 19:24:28 +0000</pubDate>
-      <description>Propeller Aero · Sydney, New South Wales, Australia</description>
     </item>
   </channel>
 </rss>
