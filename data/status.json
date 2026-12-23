@@ -31,8 +31,8 @@
   },
   "ashby:airtasker": {
     "name": "Airtasker",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -51,8 +51,8 @@
   },
   "ashby:bjakcareer": {
     "name": "BJAK",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "TimeoutError: The read operation timed out",
     "sydney_jobs": 50,
     "sydney_jobs_min": false,
     "design_jobs": 3,
@@ -103,10 +103,10 @@
     "name": "Neara",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 17,
+    "sydney_jobs": 16,
     "sydney_jobs_min": false,
-    "design_jobs": 1,
-    "city_jobs": 17,
+    "design_jobs": 0,
+    "city_jobs": 16,
     "city_jobs_min": false
   },
   "ashby:openai-deployment-company": {
@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 55
+    "consecutive_empty": 56
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -212,7 +212,7 @@
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
     "name": "Woolworths Group",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
     "sydney_jobs": 9,
     "design_jobs": 0,
@@ -224,10 +224,10 @@
     "name": "Macquarie",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 22,
+    "sydney_jobs": 23,
     "design_jobs": 5,
     "sydney_jobs_min": false,
-    "city_jobs": 22,
+    "city_jobs": 23,
     "city_jobs_min": false
   },
   "bamboohr:shippit": {
@@ -304,10 +304,10 @@
     "name": "Linktree",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 6,
+    "sydney_jobs": 5,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 6,
+    "city_jobs": 5,
     "city_jobs_min": false
   },
   "google:Sydney": {
@@ -369,7 +369,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 7
+    "consecutive_empty": 8
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -470,7 +470,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 75
+    "consecutive_empty": 76
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -511,12 +511,12 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 203
+    "consecutive_empty": 204
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "IncompleteRead: IncompleteRead(394335 bytes read, 106410 more expected)",
     "sydney_jobs": 10,
     "design_jobs": 1,
     "sydney_jobs_min": false,
@@ -562,7 +562,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 60
+    "consecutive_empty": 61
   },
   "lever:mable": {
     "name": "Mable",
@@ -658,10 +658,10 @@
     "name": "Suncorp",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
+    "sydney_jobs": 19,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 20,
+    "city_jobs": 19,
     "city_jobs_min": false
   },
   "oracle:fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
@@ -678,10 +678,10 @@
     "name": "IAG",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 10,
+    "sydney_jobs": 11,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 10,
+    "city_jobs": 11,
     "city_jobs_min": false
   },
   "rss:careers.sbs.com.au/adlogic-jobs/rss": {
@@ -743,7 +743,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 7
+    "consecutive_empty": 8
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -787,8 +787,8 @@
   },
   "smartrecruiters:seek": {
     "name": "SEEK",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "sydney_jobs": 2,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -819,16 +819,16 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 61,
+    "city_jobs": 60,
     "city_jobs_min": false,
-    "sydney_jobs": 61,
+    "sydney_jobs": 60,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "TimeoutError: The read operation timed out",
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -894,7 +894,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 93
+    "consecutive_empty": 94
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -958,8 +958,8 @@
   },
   "workable:propeller": {
     "name": "Propeller Aero",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 13,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -968,8 +968,8 @@
   },
   "workable:rokt": {
     "name": "Rokt",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "sydney_jobs": 3,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -988,8 +988,8 @@
   },
   "workday:accenture.wd103.myworkdayjobs.com/AccentureCareers": {
     "name": "Accenture (AU)",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error curl exit 6: curl: (6) Could not resolve host: accenture.wd103.myworkdayjobs.com (Timeout while contacting DNS servers)>",
     "sydney_jobs": null,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -1040,10 +1040,10 @@
     "name": "HCF",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 5,
+    "sydney_jobs": 6,
     "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 5,
+    "city_jobs": 6,
     "city_jobs_min": true
   },
   "workday:iress.wd3.myworkdayjobs.com/iress_external": {
@@ -1110,11 +1110,11 @@
     "name": "ResMed",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 20,
-    "sydney_jobs_min": false,
+    "sydney_jobs": 19,
+    "sydney_jobs_min": true,
     "design_jobs": 0,
-    "city_jobs": 20,
-    "city_jobs_min": false
+    "city_jobs": 19,
+    "city_jobs_min": true
   },
   "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
     "name": "Salesforce",
