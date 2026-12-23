@@ -2501,7 +2501,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Checkbox,ok,1,,0
 2026-12-23,Coates Group,ok,10,,1
 2026-12-23,Colonial First State,ok,7,,1
-2026-12-23,Commonwealth Bank,ok,31,yes,0
+2026-12-23,Commonwealth Bank,ok,32,yes,0
 2026-12-23,Constantinople,ok,7,,0
 2026-12-23,Culture Amp,ok,3,,0
 2026-12-23,Deloitte,ok,61,,1
@@ -2557,7 +2557,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Propeller Aero,ok,13,,0
 2026-12-23,Prospa,ok,8,,0
 2026-12-23,Q-CTRL,ok,10,,0
-2026-12-23,Qantas,ok,40,,1
+2026-12-23,Qantas,ok,41,,1
 2026-12-23,Quantium,ok,11,,0
 2026-12-23,REA Group,ok,1,yes,0
 2026-12-23,Relevance AI,ok,1,,0
@@ -2578,9 +2578,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Sonder,ok,9,,0
 2026-12-23,Stake,ok,4,,0
 2026-12-23,Stripe,ok,14,,0
-2026-12-23,Suncorp,ok,19,,0
+2026-12-23,Suncorp,ok,20,,0
 2026-12-23,TAL,ok,1,yes,0
-2026-12-23,Teachers Health,ok,4,,1
+2026-12-23,Teachers Health,ok,3,,0
 2026-12-23,TEG,ok,4,,0
 2026-12-23,Telstra,ok,1,yes,0
 2026-12-23,THE ICONIC,ok,7,,0

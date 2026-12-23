@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-23T02:59:19Z",
+  "checked_at": "2026-12-23T04:18:14Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -407,13 +407,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://www.commbank.com.au/about-us/careers.html",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 32,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 32,
       "sydney_jobs_min": true
     },
     {
@@ -1443,13 +1443,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 40,
+      "city_jobs": 41,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 40,
+      "sydney_jobs": 41,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 20,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 20,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 3,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 3,
       "sydney_jobs_min": false
     },
     {
@@ -2218,16 +2218,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-15T00:00:00+00:00",
       "updated_at": null,
       "first_seen": "2026-12-15T02:17:09Z",
-      "seeded": false
-    },
-    {
-      "company": "Teachers Health",
-      "title": "CRO UI/UX Designer",
-      "location": "Sydney",
-      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
-      "posted_at": "2026-12-02",
-      "updated_at": null,
-      "first_seen": "2026-12-14T20:24:46Z",
       "seeded": false
     },
     {
