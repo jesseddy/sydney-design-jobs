@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-22T22:17:13Z",
+  "checked_at": "2026-12-22T23:18:36Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -50,14 +50,14 @@ window.JOBS_DATA = {
       "type": "Insurance / Health",
       "careers_url": "https://aia.wd3.myworkdayjobs.com/external",
       "tracked": true,
-      "city_jobs": null,
-      "city_jobs_min": false,
-      "count_unknown": true,
+      "city_jobs": 1,
+      "city_jobs_min": true,
+      "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": null,
-      "sydney_jobs_min": false
+      "sydney_jobs": 1,
+      "sydney_jobs_min": true
     },
     {
       "name": "Airtasker",
@@ -134,13 +134,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.anz.com/",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 14,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 14,
       "sydney_jobs_min": false
     },
     {
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 63,
+      "city_jobs": 61,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 63,
+      "sydney_jobs": 61,
       "sydney_jobs_min": false
     },
     {
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 47,
+      "city_jobs": 46,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 47,
+      "sydney_jobs": 46,
       "sydney_jobs_min": false
     },
     {
@@ -673,13 +673,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 36,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 36,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -1051,13 +1051,13 @@ window.JOBS_DATA = {
       "type": "Health / care marketplace",
       "careers_url": "https://jobs.lever.co/mable",
       "tracked": true,
-      "city_jobs": 17,
+      "city_jobs": 16,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 17,
+      "sydney_jobs": 16,
       "sydney_jobs_min": false
     },
     {
@@ -1065,13 +1065,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://recruitment.macquarie.com/en_US/careers",
       "tracked": true,
-      "city_jobs": 22,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 5,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 22,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
@@ -1275,13 +1275,13 @@ window.JOBS_DATA = {
       "type": "Media / Streaming",
       "careers_url": "https://ninecareers.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 10,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 10,
       "sydney_jobs_min": false
     },
     {
@@ -1401,13 +1401,13 @@ window.JOBS_DATA = {
       "type": "Construction tech / SaaS",
       "careers_url": "https://www.propelleraero.com/careers/",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -1989,13 +1989,13 @@ window.JOBS_DATA = {
       "type": "Bank (owned by NAB)",
       "careers_url": "https://www.ubank.com.au/why-ubank/join-our-team",
       "tracked": true,
-      "city_jobs": 5,
+      "city_jobs": 4,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 5,
+      "sydney_jobs": 4,
       "sydney_jobs_min": false
     },
     {
