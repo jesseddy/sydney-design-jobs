@@ -6,7 +6,7 @@
     <atom:link href="https://jesseddy.github.io/sydney-design-jobs/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New UX and product design roles in Sydney, straight from company careers pages.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:59:19 +0000</lastBuildDate>
     <item>
       <title>Product Designer at Nine</title>
       <link>https://ninecareers.com.au/jobs/product-designer-north-sydney-new-south-wales-australia</link>
@@ -90,13 +90,6 @@
       <guid isPermaLink="false">oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:4329</guid>
       <pubDate>Wed, 09 Dec 2026 02:17:10 +0000</pubDate>
       <description>Colonial First State · Sydney, NSW, Australia</description>
-    </item>
-    <item>
-      <title>Senior Product Designer at Qantas</title>
-      <link>https://jobs.smartrecruiters.com/qantasgroup/6000000001636318</link>
-      <guid isPermaLink="false">smartrecruiters:qantasgroup:6000000001636318</guid>
-      <pubDate>Tue, 08 Dec 2026 06:17:12 +0000</pubDate>
-      <description>Qantas · Sydney, New South Wales, Australia</description>
     </item>
   </channel>
 </rss>
