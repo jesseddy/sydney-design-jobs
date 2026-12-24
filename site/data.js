@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T01:06:39Z",
+  "checked_at": "2026-12-24T01:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 61,
+      "city_jobs": 63,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 61,
+      "sydney_jobs": 63,
       "sydney_jobs_min": false
     },
     {

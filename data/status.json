@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 59
+    "consecutive_empty": 60
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -212,7 +212,7 @@
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
     "name": "Woolworths Group",
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
     "sydney_jobs": 9,
     "design_jobs": 0,
@@ -369,7 +369,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 11
+    "consecutive_empty": 12
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -470,7 +470,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 79
+    "consecutive_empty": 80
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -511,7 +511,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 207
+    "consecutive_empty": 208
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -562,7 +562,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 65
+    "consecutive_empty": 66
   },
   "lever:mable": {
     "name": "Mable",
@@ -743,7 +743,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 11
+    "consecutive_empty": 12
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -819,9 +819,9 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 61,
+    "city_jobs": 63,
     "city_jobs_min": false,
-    "sydney_jobs": 61,
+    "sydney_jobs": 63,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -894,7 +894,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 97
+    "consecutive_empty": 98
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
