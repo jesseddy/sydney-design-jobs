@@ -198,7 +198,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 60
+    "consecutive_empty": 61
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -212,7 +212,7 @@
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
     "name": "Woolworths Group",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
     "sydney_jobs": 9,
     "design_jobs": 0,
@@ -254,10 +254,10 @@
     "name": "Silicon Quantum Computing",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 13,
+    "sydney_jobs": 12,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 13,
+    "city_jobs": 12,
     "city_jobs_min": false
   },
   "ehjobs:cg7x81q355": {
@@ -369,7 +369,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 12
+    "consecutive_empty": 13
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -470,7 +470,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 80
+    "consecutive_empty": 81
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -511,7 +511,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 208
+    "consecutive_empty": 209
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -562,7 +562,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 66
+    "consecutive_empty": 67
   },
   "lever:mable": {
     "name": "Mable",
@@ -743,7 +743,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 12
+    "consecutive_empty": 13
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -894,7 +894,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 98
+    "consecutive_empty": 99
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",

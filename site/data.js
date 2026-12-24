@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T01:17:11Z",
+  "checked_at": "2026-12-24T02:41:33Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1695,13 +1695,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / Quantum",
       "careers_url": "https://sqc.com/careers",
       "tracked": true,
-      "city_jobs": 13,
+      "city_jobs": 12,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 13,
+      "sydney_jobs": 12,
       "sydney_jobs_min": false
     },
     {
