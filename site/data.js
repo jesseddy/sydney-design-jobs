@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T05:44:06Z",
+  "checked_at": "2026-12-24T07:17:36Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 63,
+      "city_jobs": 62,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 63,
+      "sydney_jobs": 62,
       "sydney_jobs_min": false
     },
     {
@@ -533,13 +533,13 @@ window.JOBS_DATA = {
       "type": "Food / Restaurant deals app",
       "careers_url": "https://apply.workable.com/eatclub/",
       "tracked": true,
-      "city_jobs": 11,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 11,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
@@ -687,13 +687,13 @@ window.JOBS_DATA = {
       "type": "Big tech",
       "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=Sydney%20NSW%2C%20Australia",
       "tracked": true,
-      "city_jobs": 34,
+      "city_jobs": 36,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 34,
+      "sydney_jobs": 36,
       "sydney_jobs_min": false
     },
     {

@@ -51,8 +51,8 @@
   },
   "ashby:bjakcareer": {
     "name": "BJAK",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 50,
     "sydney_jobs_min": false,
     "design_jobs": 3,
@@ -61,8 +61,8 @@
   },
   "ashby:dovetail": {
     "name": "Dovetail",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -131,8 +131,8 @@
   },
   "ashby:sitemate": {
     "name": "Sitemate",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 2,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -211,8 +211,8 @@
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
     "name": "Woolworths Group",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 8,
     "design_jobs": 0,
     "sydney_jobs_min": false,
@@ -221,8 +221,8 @@
   },
   "avature:recruitment.macquarie.com/en_US/careers": {
     "name": "Macquarie",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error [Errno -3] Try again>",
     "sydney_jobs": 22,
     "design_jobs": 5,
     "sydney_jobs_min": false,
@@ -291,8 +291,8 @@
   },
   "employmenthero:3cfd1633-4920-488d-be7e-985df4acfd1b": {
     "name": "Employment Hero",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "sydney_jobs": 25,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -313,10 +313,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 34,
+    "sydney_jobs": 36,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 34,
+    "city_jobs": 36,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 84
+    "consecutive_empty": 85
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 212
+    "consecutive_empty": 213
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 70
+    "consecutive_empty": 71
   },
   "lever:mable": {
     "name": "Mable",
@@ -675,8 +675,8 @@
   },
   "phenom:careers.iag.com.au/global/en": {
     "name": "IAG",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "sydney_jobs": 11,
     "sydney_jobs_min": false,
     "design_jobs": 1,
@@ -742,12 +742,12 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 16
+    "consecutive_empty": 17
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "RemoteDisconnected: Remote end closed connection without response",
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -818,16 +818,16 @@
     "name": "Deloitte",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 63,
+    "city_jobs": 62,
     "city_jobs_min": false,
-    "sydney_jobs": 63,
+    "sydney_jobs": 62,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
   "successfactors:www.careers.zurich.com": {
     "name": "Zurich",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "sydney_jobs": 4,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 102
+    "consecutive_empty": 103
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -939,9 +939,9 @@
     "name": "EatClub",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 11,
+    "city_jobs": 13,
     "city_jobs_min": false,
-    "sydney_jobs": 11,
+    "sydney_jobs": 13,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -1027,8 +1027,8 @@
   },
   "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers": {
     "name": "Commonwealth Bank",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error curl exit 35: curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading>",
     "sydney_jobs": 28,
     "design_jobs": 0,
     "sydney_jobs_min": true,
@@ -1127,8 +1127,8 @@
   },
   "workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site": {
     "name": "Salesforce",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "URLError: <urlopen error curl exit 6: curl: (6) Could not resolve host: salesforce.wd12.myworkdayjobs.com (Timeout while contacting DNS servers)>",
     "sydney_jobs": null,
     "design_jobs": 0,
     "sydney_jobs_min": false,
