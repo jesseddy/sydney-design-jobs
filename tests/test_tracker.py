@@ -16,7 +16,7 @@ from unittest import mock
 from tracker import cities, feeds, filters, healthcheck, http, sitegen, snapshot
 from tracker.__main__ import EMPTY_CLOSE_AFTER, apply_feeds_for_city, just_posted, record_for
 from tracker.models import Company, Job
-from tracker.sources import jobadder, jobadderwidget, rss, sitemap, workday
+from tracker.sources import atlassian, jobadder, jobadderwidget, rss, sitemap, workday
 
 
 class TestHttpChallengeAndPacing(unittest.TestCase):
@@ -481,6 +481,25 @@ class TestJobAdderWidgetSource(unittest.TestCase):
 
     def test_unwraps_jsonp(self):
         self.assertEqual(jobadderwidget._unwrap('cb(" \\u003cdiv\\u003e");'), " <div>")
+
+
+class TestAtlassianSource(unittest.TestCase):
+    def page(self, rows):
+        block = {"type": "json", "value": rows}
+        return '<script>[{"type":"careersGallery","parameters":{"data":' + json.dumps(block, separators=(",", ":")) + "}}]</script>"
+
+    def test_reads_jobs_from_page_data(self):
+        row = {"fields": {"id": "28236", "title": "Design Lead ",
+                          "locations": ["Sydney - Australia -   Sydney,  2000 Australia", "Remote - Remote"]}}
+        job, = atlassian.parse(self.page([row]))
+        self.assertEqual((job.id, job.title), ("28236", "Design Lead"))
+        self.assertEqual(job.locations, ["Sydney - Australia", "Remote - Remote"])
+        self.assertEqual(job.url, "https://www.atlassian.com/company/careers/details/28236")
+
+    def test_empty_or_missing_list_fails_rather_than_closing_roles(self):
+        for page in (self.page([]), "<html></html>"):
+            with self.assertRaises(ValueError):
+                atlassian.parse(page)
 
 
 if __name__ == "__main__":

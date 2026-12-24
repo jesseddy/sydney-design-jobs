@@ -150,7 +150,7 @@ Comparing `first_seen` with "posted X ago" shows which went up first. The applic
 Each role is grouped and labelled by one date, best first:
 
 1. **Posted**: the company's own posting date.
-2. **Updated**: when the company last updated the posting, for feeds that give only that (Atlassian).
+2. **Updated**: when the company last updated the posting, for feeds that give only that (Atlassian did until Dec 2026; its new listing has no dates).
 3. **Found**: when we first saw it, for roles that appeared after we started checking the company. We check hourly, so this is within an hour of the role going up.
 
 Roles with none of these (for example a Manatal role that was already up when we first checked the company) go in the "Date not listed" card, which sits second, after "Posted this week", so they aren't buried.

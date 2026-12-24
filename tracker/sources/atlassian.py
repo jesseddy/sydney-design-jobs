@@ -1,35 +1,34 @@
 """Atlassian's own careers listing (their job system is iCIMS, which has no public feed).
-The careers site loads every job from one endpoint, which is what this reads.
+The "All jobs" page carries every job as JSON in its page data (the "careersGallery" block), which
+is what this reads. Until Dec 2026 the jobs came from /endpoint/careers/listings; that address still
+answers, but with an empty list.
 Slug is unused; put "atlassian" in companies.csv.
 """
 from __future__ import annotations
 
-from datetime import datetime
+import json
 
-from ..http import get_json
+from ..http import get
 from ..models import Job
 
 NAME = "atlassian"
 
-
-def _updated(j: dict) -> str | None:
-    """'2026-11-19 01:12 AM' -> '2026-11-19'. The listing's only date: when the posting was last updated."""
-    raw = ((j.get("portalJobPost") or {}).get("updatedDate") or "").strip()
-    try:
-        return datetime.strptime(raw, "%Y-%m-%d %I:%M %p").date().isoformat()
-    except ValueError:
-        return None
+PAGE = "https://www.atlassian.com/company/careers/all-jobs"
 
 
-def fetch(slug: str) -> list[Job]:
-    data = get_json("https://www.atlassian.com/endpoint/careers/listings")
+def parse(page: str) -> list[Job]:
+    start = page.find('"careersGallery","parameters"')
+    start = page.find('"value":[', start) if start >= 0 else -1
+    rows = json.JSONDecoder().raw_decode(page, start + len('"value":'))[0] if start >= 0 else []
+    if not rows:
+        # Atlassian always has jobs open, so an empty list means the page changed. Failing keeps its
+        # roles on the site, where an empty result would close them.
+        raise ValueError("no job list found (page layout may have changed)")
     jobs = []
-    for j in data:
-        locs = j.get("locations") or []
-        if isinstance(locs, str):
-            locs = [locs]
+    for row in rows:
+        j = row["fields"]
         # e.g. "Sydney - Australia -   Sydney,  2000 Australia" -> "Sydney - Australia"
-        locs = [" - ".join(p.strip() for p in l.split(" - ")[:2]) for l in locs]
+        locs = [" - ".join(p.strip() for p in l.split(" - ")[:2]) for l in j.get("locations") or []]
         jobs.append(
             Job(
                 id=str(j["id"]),
@@ -38,8 +37,12 @@ def fetch(slug: str) -> list[Job]:
                 locations=locs,
                 # "Remote - Remote" means the role can be remote from the listed country.
                 remote=False,
-                posted_at=None,  # the listing only has a "last updated" date, not a posting date
-                updated_at=_updated(j),
+                posted_at=None,  # the listing has no dates
             )
         )
     return jobs
+
+
+def fetch(slug: str) -> list[Job]:
+    body = get(PAGE, accept="text/html")
+    return parse(body.decode("utf-8", "replace") if isinstance(body, bytes) else body)
