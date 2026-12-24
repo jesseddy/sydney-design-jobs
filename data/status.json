@@ -193,12 +193,11 @@
     "name": "Atlassian",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 0,
-    "design_jobs": 0,
-    "sydney_jobs_min": false,
-    "city_jobs": 0,
-    "city_jobs_min": false,
-    "consecutive_empty": 63
+    "sydney_jobs": 12,
+    "design_jobs": 2,
+    "sydney_jobs_min": true,
+    "city_jobs": 12,
+    "city_jobs_min": true
   },
   "attrax:endeavourgroupcareers.com.au": {
     "name": "Endeavour Group",
@@ -369,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -470,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 83
+    "consecutive_empty": 84
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -511,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 211
+    "consecutive_empty": 212
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -562,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 69
+    "consecutive_empty": 70
   },
   "lever:mable": {
     "name": "Mable",
@@ -743,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 15
+    "consecutive_empty": 16
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -894,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 101
+    "consecutive_empty": 102
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -935,6 +934,16 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false
+  },
+  "workable:eatclub": {
+    "name": "EatClub",
+    "consecutive_failures": 0,
+    "last_error": null,
+    "city_jobs": 11,
+    "city_jobs_min": false,
+    "sydney_jobs": 11,
+    "sydney_jobs_min": false,
+    "design_jobs": 1
   },
   "workable:leap-legal-software": {
     "name": "LEAP Legal Software",

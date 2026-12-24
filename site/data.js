@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T05:35:29Z",
+  "checked_at": "2026-12-24T05:44:06Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -176,14 +176,14 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.atlassian.com/company/careers/all-jobs",
       "tracked": true,
-      "city_jobs": 0,
-      "city_jobs_min": false,
+      "city_jobs": 12,
+      "city_jobs_min": true,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
-      "sydney_jobs_min": false
+      "sydney_jobs": 12,
+      "sydney_jobs_min": true
     },
     {
       "name": "Australian Institute of Company Directors",
@@ -526,6 +526,20 @@ window.JOBS_DATA = {
       "search_only": false,
       "caution": null,
       "sydney_jobs": 0,
+      "sydney_jobs_min": false
+    },
+    {
+      "name": "EatClub",
+      "type": "Food / Restaurant deals app",
+      "careers_url": "https://apply.workable.com/eatclub/",
+      "tracked": true,
+      "city_jobs": 11,
+      "city_jobs_min": false,
+      "count_unknown": false,
+      "design_jobs": 1,
+      "search_only": false,
+      "caution": null,
+      "sydney_jobs": 11,
       "sydney_jobs_min": false
     },
     {
@@ -2141,6 +2155,16 @@ window.JOBS_DATA = {
   ],
   "jobs": [
     {
+      "company": "EatClub",
+      "title": "Product Designer - UI focused, AU",
+      "location": "Bondi Junction, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/73E13C8B1D",
+      "posted_at": "2026-12-16",
+      "updated_at": null,
+      "first_seen": "2026-12-24T05:44:06Z",
+      "seeded": true
+    },
+    {
       "company": "Nine",
       "title": "Product Designer",
       "location": "North Sydney, New South Wales",
@@ -2258,6 +2282,16 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-09",
       "updated_at": null,
       "first_seen": "2026-12-09T02:17:10Z",
+      "seeded": false
+    },
+    {
+      "company": "Atlassian",
+      "title": "Principal Product Designer, Service Collection",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/27427",
+      "posted_at": null,
+      "updated_at": null,
+      "first_seen": "2026-12-08T23:17:10Z",
       "seeded": false
     },
     {
@@ -2446,6 +2480,16 @@ window.JOBS_DATA = {
       "location": "Melbourne, Victoria; Sydney, New South Wales",
       "url": "https://jobs.lever.co/blinq/5907ed9d-5642-42af-aea7-a7aa528680b6",
       "posted_at": "2026-04-20T06:27:41+00:00",
+      "updated_at": null,
+      "first_seen": "2026-11-28T05:19:30Z",
+      "seeded": true
+    },
+    {
+      "company": "Atlassian",
+      "title": "Design Lead",
+      "location": "Sydney - Australia; Remote - Remote",
+      "url": "https://www.atlassian.com/company/careers/details/28236",
+      "posted_at": null,
       "updated_at": null,
       "first_seen": "2026-11-28T05:19:30Z",
       "seeded": true
