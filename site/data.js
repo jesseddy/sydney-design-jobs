@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-23T23:22:18Z",
+  "checked_at": "2026-12-24T01:06:39Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 60,
+      "city_jobs": 61,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 60,
+      "sydney_jobs": 61,
       "sydney_jobs_min": false
     },
     {
@@ -561,13 +561,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 45,
+      "city_jobs": 44,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 45,
+      "sydney_jobs": 44,
       "sydney_jobs_min": false
     },
     {
@@ -701,13 +701,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 305,
+      "city_jobs": 304,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 305,
+      "sydney_jobs": 304,
       "sydney_jobs_min": false
     },
     {
@@ -1149,13 +1149,13 @@ window.JOBS_DATA = {
       "type": "Infrastructure SaaS",
       "careers_url": "https://www.megaport.com/careers/",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -1219,13 +1219,13 @@ window.JOBS_DATA = {
       "type": "Energy tech / SaaS",
       "careers_url": "https://jobs.ashbyhq.com/neara",
       "tracked": true,
-      "city_jobs": 16,
+      "city_jobs": 15,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 16,
+      "sydney_jobs": 15,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 21,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 21,
       "sydney_jobs_min": false
     },
     {
@@ -1989,13 +1989,13 @@ window.JOBS_DATA = {
       "type": "Bank (owned by NAB)",
       "careers_url": "https://www.ubank.com.au/why-ubank/join-our-team",
       "tracked": true,
-      "city_jobs": 4,
+      "city_jobs": 5,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 4,
+      "sydney_jobs": 5,
       "sydney_jobs_min": false
     },
     {

@@ -2597,118 +2597,118 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-23,Zendesk,ok,,,0
 2026-12-23,Zip Co,ok,18,,0
 2026-12-23,Zurich,failed,,,
-2026-12-24,ABC,failed,,,
-2026-12-24,Accenture (AU),failed,,,
-2026-12-24,AIA Australia,failed,,,
-2026-12-24,Airtasker,failed,,,
-2026-12-24,Airwallex,failed,,,
-2026-12-24,AKQA,failed,,,
-2026-12-24,AMP,failed,,,
-2026-12-24,ANZ,failed,,,
-2026-12-24,Archistar,failed,,,
-2026-12-24,Atlassian,failed,,,
-2026-12-24,Betashares,failed,,,
-2026-12-24,BJAK,failed,,,
-2026-12-24,Blinq,failed,,,
+2026-12-24,ABC,ok,25,,0
+2026-12-24,Accenture (AU),ok,,,0
+2026-12-24,AIA Australia,ok,1,yes,1
+2026-12-24,Airtasker,ok,4,,0
+2026-12-24,Airwallex,ok,28,,2
+2026-12-24,AKQA,ok,7,,2
+2026-12-24,AMP,ok,14,,0
+2026-12-24,ANZ,ok,15,,0
+2026-12-24,Archistar,ok,0,,0
+2026-12-24,Atlassian,ok,0,,0
+2026-12-24,Betashares,ok,7,,0
+2026-12-24,BJAK,ok,50,,3
+2026-12-24,Blinq,ok,8,,1
 2026-12-24,Block (Afterpay / Square),ok,10,,0
-2026-12-24,Brighte,failed,,,
+2026-12-24,Brighte,ok,0,,0
 2026-12-24,Canva,ok,11,,1
-2026-12-24,Checkbox,failed,,,
-2026-12-24,Coates Group,failed,,,
-2026-12-24,Colonial First State,failed,,,
-2026-12-24,Commonwealth Bank,failed,,,
-2026-12-24,Constantinople,failed,,,
+2026-12-24,Checkbox,ok,1,,0
+2026-12-24,Coates Group,ok,10,,1
+2026-12-24,Colonial First State,ok,7,,1
+2026-12-24,Commonwealth Bank,ok,28,yes,0
+2026-12-24,Constantinople,ok,7,,0
 2026-12-24,Culture Amp,ok,2,,0
-2026-12-24,Deloitte,failed,,,
-2026-12-24,Deputy,failed,,,
+2026-12-24,Deloitte,ok,61,,1
+2026-12-24,Deputy,ok,1,,0
 2026-12-24,DiUS,ok,1,,0
-2026-12-24,Domain (CoStar),failed,,,
-2026-12-24,Dovetail,failed,,,
-2026-12-24,Employment Hero,failed,,,
-2026-12-24,Endeavour Group,failed,,,
-2026-12-24,Envato,failed,,,
+2026-12-24,Domain (CoStar),ok,9,,0
+2026-12-24,Dovetail,ok,0,,0
+2026-12-24,Employment Hero,ok,25,,0
+2026-12-24,Endeavour Group,ok,44,,0
+2026-12-24,Envato,ok,2,,0
 2026-12-24,Eucalyptus,ok,18,,1
-2026-12-24,Fabric Group,failed,,,
-2026-12-24,Fitness Passport,failed,,,
-2026-12-24,Go1,failed,,,
-2026-12-24,Google (Sydney),failed,,,
-2026-12-24,Guzman y Gomez,failed,,,
+2026-12-24,Fabric Group,ok,3,,1
+2026-12-24,Fitness Passport,ok,2,,0
+2026-12-24,Go1,ok,0,,0
+2026-12-24,Google (Sydney),ok,34,,0
+2026-12-24,Guzman y Gomez,ok,304,,0
 2026-12-24,Harrison.ai,ok,0,,0
-2026-12-24,HCF,failed,,,
-2026-12-24,Heidi Health,failed,,,
-2026-12-24,hipages,failed,,,
-2026-12-24,Hireup,failed,,,
-2026-12-24,IAG,failed,,,
+2026-12-24,HCF,ok,6,yes,0
+2026-12-24,Heidi Health,ok,4,,0
+2026-12-24,hipages,ok,7,,0
+2026-12-24,Hireup,ok,0,,0
+2026-12-24,IAG,ok,11,,1
 2026-12-24,Immutable,ok,0,,0
-2026-12-24,Iress,failed,,,
+2026-12-24,Iress,ok,4,yes,1
 2026-12-24,Judo Bank,ok,7,,0
-2026-12-24,Karbon,failed,,,
-2026-12-24,Koala,failed,,,
-2026-12-24,Latitude Financial,failed,,,
-2026-12-24,LEAP Legal Software,failed,,,
-2026-12-24,Lendlease,failed,,,
-2026-12-24,Lightspeed,failed,,,
-2026-12-24,Linktree,failed,,,
-2026-12-24,Lorikeet,failed,,,
-2026-12-24,Luxury Escapes,failed,,,
-2026-12-24,Lyka,failed,,,
-2026-12-24,Mable,failed,,,
-2026-12-24,Macquarie,failed,,,
+2026-12-24,Karbon,ok,2,,0
+2026-12-24,Koala,ok,2,,0
+2026-12-24,Latitude Financial,ok,0,,0
+2026-12-24,LEAP Legal Software,ok,4,,0
+2026-12-24,Lendlease,ok,,,0
+2026-12-24,Lightspeed,ok,2,,1
+2026-12-24,Linktree,ok,5,,2
+2026-12-24,Lorikeet,ok,6,,0
+2026-12-24,Luxury Escapes,ok,0,,0
+2026-12-24,Lyka,ok,7,,1
+2026-12-24,Mable,ok,15,,0
+2026-12-24,Macquarie,ok,22,,5
 2026-12-24,Mantel Group,ok,26,,0
-2026-12-24,MECCA,failed,,,
-2026-12-24,Megaport,failed,,,
-2026-12-24,MONEYME,failed,,,
-2026-12-24,MYOB,failed,,,
-2026-12-24,NAB,failed,,,
-2026-12-24,Neara,failed,,,
-2026-12-24,Nearmap,failed,,,
-2026-12-24,nib,failed,,,
-2026-12-24,Nine,failed,,,
-2026-12-24,Nuix,failed,,,
-2026-12-24,OpenAI Deploy Co.,failed,,,
-2026-12-24,Optus & amaysim (Singtel),failed,,,
-2026-12-24,PEXA,failed,,,
-2026-12-24,Procreate,failed,,,
-2026-12-24,Propeller Aero,failed,,,
-2026-12-24,Prospa,failed,,,
-2026-12-24,Q-CTRL,failed,,,
+2026-12-24,MECCA,ok,15,yes,0
+2026-12-24,Megaport,ok,8,,0
+2026-12-24,MONEYME,ok,0,,0
+2026-12-24,MYOB,ok,8,,1
+2026-12-24,NAB,ok,25,,0
+2026-12-24,Neara,ok,15,,0
+2026-12-24,Nearmap,ok,0,,0
+2026-12-24,nib,ok,0,yes,0
+2026-12-24,Nine,ok,10,,1
+2026-12-24,Nuix,ok,9,,0
+2026-12-24,OpenAI Deploy Co.,ok,4,,0
+2026-12-24,Optus & amaysim (Singtel),ok,22,,0
+2026-12-24,PEXA,ok,0,,0
+2026-12-24,Procreate,ok,6,,1
+2026-12-24,Propeller Aero,ok,13,,0
+2026-12-24,Prospa,ok,8,,0
+2026-12-24,Q-CTRL,ok,9,,0
 2026-12-24,Qantas,ok,39,,1
-2026-12-24,Quantium,failed,,,
-2026-12-24,REA Group,failed,,,
-2026-12-24,Relevance AI,failed,,,
-2026-12-24,ResMed,failed,,,
-2026-12-24,Resonate,failed,,,
-2026-12-24,Riot Games,failed,,,
-2026-12-24,Rokt,failed,,,
-2026-12-24,SafetyCulture (Mitti),failed,,,
-2026-12-24,Safewill,failed,,,
-2026-12-24,Salesforce,failed,,,
-2026-12-24,SBS,failed,,,
-2026-12-24,SEEK,failed,,,
-2026-12-24,Shippit,failed,,,
-2026-12-24,Silicon Quantum Computing,failed,,,
-2026-12-24,Sitemate,failed,,,
+2026-12-24,Quantium,ok,11,,0
+2026-12-24,REA Group,ok,1,yes,0
+2026-12-24,Relevance AI,ok,1,,0
+2026-12-24,ResMed,ok,19,yes,0
+2026-12-24,Resonate,ok,5,,2
+2026-12-24,Riot Games,ok,11,,0
+2026-12-24,Rokt,ok,3,,0
+2026-12-24,SafetyCulture (Mitti),ok,5,,0
+2026-12-24,Safewill,ok,8,,0
+2026-12-24,Salesforce,ok,,,0
+2026-12-24,SBS,ok,3,,0
+2026-12-24,SEEK,ok,2,,0
+2026-12-24,Shippit,ok,0,,0
+2026-12-24,Silicon Quantum Computing,ok,13,,0
+2026-12-24,Sitemate,ok,2,,0
 2026-12-24,SiteMinder,ok,0,,0
-2026-12-24,Skip Loans,failed,,,
-2026-12-24,Sonder,failed,,,
-2026-12-24,Stake,failed,,,
-2026-12-24,Stripe,failed,,,
-2026-12-24,Suncorp,failed,,,
-2026-12-24,TAL,failed,,,
-2026-12-24,Teachers Health,failed,,,
+2026-12-24,Skip Loans,ok,1,,0
+2026-12-24,Sonder,ok,9,,0
+2026-12-24,Stake,ok,4,,0
+2026-12-24,Stripe,ok,14,,0
+2026-12-24,Suncorp,ok,21,,0
+2026-12-24,TAL,ok,1,yes,0
+2026-12-24,Teachers Health,ok,3,,0
 2026-12-24,TEG,ok,4,,0
-2026-12-24,Telstra,failed,,,
-2026-12-24,THE ICONIC,failed,,,
+2026-12-24,Telstra,ok,0,yes,0
+2026-12-24,THE ICONIC,ok,7,,0
 2026-12-24,Thoughtworks,ok,0,,0
-2026-12-24,TPG Telecom,failed,,,
-2026-12-24,Tyro,failed,,,
-2026-12-24,Ubank,failed,,,
-2026-12-24,Versent,failed,,,
-2026-12-24,Weel,failed,,,
-2026-12-24,Westpac,failed,,,
+2026-12-24,TPG Telecom,ok,16,,0
+2026-12-24,Tyro,ok,12,,0
+2026-12-24,Ubank,ok,5,,0
+2026-12-24,Versent,ok,,,0
+2026-12-24,Weel,ok,5,,1
+2026-12-24,Westpac,ok,16,,0
 2026-12-24,Woolworths Group,failed,,,
 2026-12-24,Workyard,ok,1,,1
 2026-12-24,Xero,ok,20,,0
-2026-12-24,Zendesk,failed,,,
+2026-12-24,Zendesk,ok,,,0
 2026-12-24,Zip Co,ok,18,,0
-2026-12-24,Zurich,failed,,,
+2026-12-24,Zurich,ok,4,,0

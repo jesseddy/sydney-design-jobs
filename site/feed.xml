@@ -6,7 +6,7 @@
     <atom:link href="https://jesseddy.github.io/sydney-design-jobs/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New UX and product design roles in Sydney, straight from company careers pages.</description>
     <language>en-au</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:22:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:06:39 +0000</lastBuildDate>
     <item>
       <title>Product Designer at Nine</title>
       <link>https://ninecareers.com.au/jobs/product-designer-north-sydney-new-south-wales-australia</link>
@@ -69,20 +69,6 @@
       <guid isPermaLink="false">ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956</guid>
       <pubDate>Mon, 14 Dec 2026 04:20:20 +0000</pubDate>
       <description>Lightspeed · Melbourne; Sydney</description>
-    </item>
-    <item>
-      <title>UX Design Engineer at Coates Group</title>
-      <link>https://jobs.lever.co/coatesgroup/9cea4e5a-3ba2-4957-93d8-46f790c533e1</link>
-      <guid isPermaLink="false">lever:coatesgroup:9cea4e5a-3ba2-4957-93d8-46f790c533e1</guid>
-      <pubDate>Wed, 09 Dec 2026 05:17:11 +0000</pubDate>
-      <description>Coates Group · Sydney</description>
-    </item>
-    <item>
-      <title>Product Designer at Colonial First State</title>
-      <link>https://fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4329</link>
-      <guid isPermaLink="false">oracle:fa-eran-saasfaprod1.fa.ocs.oraclecloud.com/CX_1:4329</guid>
-      <pubDate>Wed, 09 Dec 2026 02:17:10 +0000</pubDate>
-      <description>Colonial First State · Sydney, NSW, Australia</description>
     </item>
   </channel>
 </rss>
