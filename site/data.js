@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T02:41:33Z",
+  "checked_at": "2026-12-24T05:31:27Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 28,
+      "city_jobs": 31,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 28,
+      "sydney_jobs": 31,
       "sydney_jobs_min": false
     },
     {
@@ -92,13 +92,13 @@ window.JOBS_DATA = {
       "type": "Design agency",
       "careers_url": "https://www.akqa.com/careers/",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 2,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -1723,13 +1723,13 @@ window.JOBS_DATA = {
       "type": "Product / SaaS",
       "careers_url": "https://www.siteminder.com/careers/",
       "tracked": true,
-      "city_jobs": 0,
+      "city_jobs": 1,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 0,
+      "sydney_jobs": 1,
       "sydney_jobs_min": false
     },
     {
@@ -1821,13 +1821,13 @@ window.JOBS_DATA = {
       "type": "Insurance / bank",
       "careers_url": "https://www.suncorpgroup.com.au/careers",
       "tracked": true,
-      "city_jobs": 21,
+      "city_jobs": 22,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 21,
+      "sydney_jobs": 22,
       "sydney_jobs_min": false
     },
     {
@@ -1849,13 +1849,13 @@ window.JOBS_DATA = {
       "type": "Health insurance",
       "careers_url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/",
       "tracked": true,
-      "city_jobs": 3,
+      "city_jobs": 2,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 0,
+      "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 3,
+      "sydney_jobs": 2,
       "sydney_jobs_min": false
     },
     {
@@ -2059,13 +2059,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 9,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 9,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -2211,6 +2211,16 @@ window.JOBS_DATA = {
       "seeded": false
     },
     {
+      "company": "Teachers Health",
+      "title": "CRO UI/UX Designer",
+      "location": "Sydney",
+      "url": "https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=933115",
+      "posted_at": "2026-12-02",
+      "updated_at": null,
+      "first_seen": "2026-12-14T20:24:46Z",
+      "seeded": false
+    },
+    {
       "company": "AKQA",
       "title": "Design Lead",
       "location": "Sydney, New South Wales, Australia",
@@ -2259,16 +2269,6 @@ window.JOBS_DATA = {
       "updated_at": null,
       "first_seen": "2026-12-08T06:17:12Z",
       "seeded": false
-    },
-    {
-      "company": "AKQA",
-      "title": "Intermediate Designer",
-      "location": "Sydney",
-      "url": "https://www.akqa.com/jobs/8311920/?gh_jid=8311920",
-      "posted_at": "2026-10-28T20:09:35-04:00",
-      "updated_at": null,
-      "first_seen": "2026-12-06T01:37:44Z",
-      "seeded": true
     },
     {
       "company": "Fabric Group",

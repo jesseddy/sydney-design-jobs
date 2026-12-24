@@ -478,14 +478,14 @@
    "open_design_senior": 7,
    "open_design_designer": 16,
    "new_design_roles": 0,
-   "closed_design_roles": 0,
-   "companies_hiring_designers": 24,
-   "median_days_design_open": 30.5,
+   "closed_design_roles": 1,
+   "companies_hiring_designers": 25,
+   "median_days_design_open": 29.5,
    "median_days_to_first_seen": null,
    "companies_tracked": 115,
-   "companies_failing": 1,
-   "all_city_roles": 1306,
-   "design_share_of_city_pct": 2.6
+   "companies_failing": 0,
+   "all_city_roles": 1317,
+   "design_share_of_city_pct": 2.58
   }
  ]
 }

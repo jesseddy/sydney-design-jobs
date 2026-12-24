@@ -2601,8 +2601,8 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-24,Accenture (AU),ok,,,0
 2026-12-24,AIA Australia,ok,1,yes,1
 2026-12-24,Airtasker,ok,4,,0
-2026-12-24,Airwallex,ok,28,,2
-2026-12-24,AKQA,ok,7,,2
+2026-12-24,Airwallex,ok,31,,2
+2026-12-24,AKQA,ok,6,,1
 2026-12-24,AMP,ok,14,,0
 2026-12-24,ANZ,ok,15,,0
 2026-12-24,Archistar,ok,0,,0
@@ -2688,14 +2688,14 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-24,Shippit,ok,0,,0
 2026-12-24,Silicon Quantum Computing,ok,12,,0
 2026-12-24,Sitemate,ok,2,,0
-2026-12-24,SiteMinder,ok,0,,0
+2026-12-24,SiteMinder,ok,1,,0
 2026-12-24,Skip Loans,ok,1,,0
 2026-12-24,Sonder,ok,9,,0
 2026-12-24,Stake,ok,4,,0
 2026-12-24,Stripe,ok,14,,0
-2026-12-24,Suncorp,ok,21,,0
+2026-12-24,Suncorp,ok,22,,0
 2026-12-24,TAL,ok,1,yes,0
-2026-12-24,Teachers Health,ok,3,,0
+2026-12-24,Teachers Health,ok,2,,1
 2026-12-24,TEG,ok,4,,0
 2026-12-24,Telstra,ok,0,yes,0
 2026-12-24,THE ICONIC,ok,7,,0
@@ -2706,7 +2706,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-24,Versent,ok,,,0
 2026-12-24,Weel,ok,5,,1
 2026-12-24,Westpac,ok,16,,0
-2026-12-24,Woolworths Group,failed,,,
+2026-12-24,Woolworths Group,ok,8,,0
 2026-12-24,Workyard,ok,1,,1
 2026-12-24,Xero,ok,20,,0
 2026-12-24,Zendesk,ok,,,0
