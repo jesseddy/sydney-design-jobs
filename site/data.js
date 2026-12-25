@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-24T23:17:12Z",
+  "checked_at": "2026-12-25T02:35:14Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1541,13 +1541,13 @@ window.JOBS_DATA = {
       "type": "Health tech / Medtech",
       "careers_url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
       "tracked": true,
-      "city_jobs": 19,
+      "city_jobs": 18,
       "city_jobs_min": true,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 19,
+      "sydney_jobs": 18,
       "sydney_jobs_min": true
     },
     {
@@ -1709,13 +1709,13 @@ window.JOBS_DATA = {
       "type": "Deep tech / Quantum",
       "careers_url": "https://sqc.com/careers",
       "tracked": true,
-      "city_jobs": 12,
+      "city_jobs": 13,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 12,
+      "sydney_jobs": 13,
       "sydney_jobs_min": false
     },
     {
