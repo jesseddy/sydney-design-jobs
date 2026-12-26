@@ -301,7 +301,7 @@
   },
   "gem:linktree": {
     "name": "Linktree",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
     "sydney_jobs": 5,
     "design_jobs": 2,
@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 25
+    "consecutive_empty": 26
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 93
+    "consecutive_empty": 94
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 221
+    "consecutive_empty": 222
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 80
+    "consecutive_empty": 81
   },
   "lever:mable": {
     "name": "Mable",
@@ -707,10 +707,10 @@
     "name": "NAB",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 25,
+    "sydney_jobs": 24,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 25,
+    "city_jobs": 24,
     "city_jobs_min": false
   },
   "sitemap:ninecareers.com.au": {
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 25
+    "consecutive_empty": 26
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -778,10 +778,10 @@
     "name": "Qantas",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 39,
+    "sydney_jobs": 38,
     "design_jobs": 1,
     "sydney_jobs_min": false,
-    "city_jobs": 39,
+    "city_jobs": 38,
     "city_jobs_min": false
   },
   "smartrecruiters:seek": {
@@ -798,20 +798,20 @@
     "name": "ANZ",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 15,
+    "sydney_jobs": 13,
     "design_jobs": 0,
     "sydney_jobs_min": false,
-    "city_jobs": 15,
+    "city_jobs": 13,
     "city_jobs_min": false
   },
   "successfactors:groupcareers.singtel.com": {
     "name": "Optus & amaysim (Singtel)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 21,
+    "sydney_jobs": 20,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 21,
+    "city_jobs": 20,
     "city_jobs_min": false
   },
   "successfactors:jobs.deloitte.com.au": {
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 111
+    "consecutive_empty": 112
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -939,9 +939,9 @@
     "name": "EatClub",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 14,
+    "city_jobs": 15,
     "city_jobs_min": false,
-    "sydney_jobs": 14,
+    "sydney_jobs": 15,
     "sydney_jobs_min": false,
     "design_jobs": 1
   },
@@ -1037,8 +1037,8 @@
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
     "name": "Domain (CoStar)",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": 9,
     "sydney_jobs_min": false,
     "design_jobs": 0,
@@ -1157,8 +1157,8 @@
   },
   "workday:zendesk.wd1.myworkdayjobs.com/zendesk": {
     "name": "Zendesk",
-    "consecutive_failures": 0,
-    "last_error": null,
+    "consecutive_failures": 1,
+    "last_error": "HTTPError: HTTP Error 403: ",
     "sydney_jobs": null,
     "design_jobs": 0,
     "sydney_jobs_min": false,
