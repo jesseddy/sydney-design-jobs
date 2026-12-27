@@ -467,6 +467,19 @@
   },
   "jobs": [
     {
+      "id": "workable:lyka:568E2357BF",
+      "company": "Lyka",
+      "title": "Senior Product Designer",
+      "location": "Alexandria, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/568E2357BF",
+      "posted_at": "2026-12-27",
+      "updated_at": null,
+      "first_seen": "2026-12-27T21:17:10Z",
+      "closed_at": null,
+      "seeded": false,
+      "system": "workable"
+    },
+    {
       "id": "workable:eatclub:73E13C8B1D",
       "company": "EatClub",
       "title": "Product Designer - UI focused, AU",

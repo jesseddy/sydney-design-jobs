@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-27T05:17:10Z",
+  "checked_at": "2026-12-27T21:17:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -463,13 +463,13 @@ window.JOBS_DATA = {
       "type": "Consulting / Deloitte Digital",
       "careers_url": "https://jobs.deloitte.com.au/",
       "tracked": true,
-      "city_jobs": 62,
+      "city_jobs": 65,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 62,
+      "sydney_jobs": 65,
       "sydney_jobs_min": false
     },
     {
@@ -1051,13 +1051,13 @@ window.JOBS_DATA = {
       "type": "Consumer / Pet food",
       "careers_url": "https://lyka.com.au/careers",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 8,
       "city_jobs_min": false,
       "count_unknown": false,
-      "design_jobs": 1,
+      "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 8,
       "sydney_jobs_min": false
     },
     {
@@ -2154,6 +2154,16 @@ window.JOBS_DATA = {
     }
   ],
   "jobs": [
+    {
+      "company": "Lyka",
+      "title": "Senior Product Designer",
+      "location": "Alexandria, New South Wales, Australia",
+      "url": "https://apply.workable.com/j/568E2357BF",
+      "posted_at": "2026-12-27",
+      "updated_at": null,
+      "first_seen": "2026-12-27T21:17:10Z",
+      "seeded": false
+    },
     {
       "company": "EatClub",
       "title": "Product Designer - UI focused, AU",
