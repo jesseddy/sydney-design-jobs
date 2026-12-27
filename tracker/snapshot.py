@@ -202,8 +202,11 @@ def record(
             "open_design_roles": "" if st.get("design_jobs") is None else st["design_jobs"],
         })
 
-    # Design share only counts companies whose city total is known, so unknowns don't skew it.
-    known = [r for r in company_rows if r[all_col] != "" and r["open_design_roles"] != ""]
+    # Design share only counts companies whose city total is known, so unknowns don't skew it, and
+    # leaves out companies marked "leave out of share" (their own rows keep the real counts).
+    left_out = {c.name for c in tracked if c.left_out_of_share}
+    known = [r for r in company_rows
+             if r[all_col] != "" and r["open_design_roles"] != "" and r["company"] not in left_out]
     total = sum(r[all_col] for r in known)
     design = sum(r["open_design_roles"] for r in known)
 
@@ -222,7 +225,7 @@ def record(
     replace_day(daily_path, daily_fields, day_str, [row])
     replace_day(daily_companies_path, company_fields, day_str, company_rows)
     if city is not None:  # tracker runs always pass the city; tests that patch DAILY don't
-        write_site_trends(active_city, daily_path)
+        write_site_trends(active_city, companies, daily_path)
 
 
 # What the trends page (site/trends.html) charts, from daily.csv. Written into the site folder on
@@ -241,7 +244,7 @@ def _number(value: str):
     return int(n) if n.is_integer() else n
 
 
-def write_site_trends(city: City, daily_path: Path | None = None) -> Path:
+def write_site_trends(city: City, companies, daily_path: Path | None = None) -> Path:
     daily_path = daily_path or city.daily_csv
     prefix = city.count_field_prefix
     fields = TREND_FIELDS + [f"all_{prefix}_roles", f"design_share_of_{prefix}_pct"]
@@ -254,7 +257,9 @@ def write_site_trends(city: City, daily_path: Path | None = None) -> Path:
         days.append(day)
     out = city.site_dir / "trends.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"city": city.name, "days": days}, indent=1) + "\n")
+    left_out = sorted(c.name for c in companies if c.tracked and c.applies_to(city) and c.left_out_of_share)
+    out.write_text(json.dumps({"city": city.name, "left_out_of_share": left_out, "days": days},
+                              indent=1, ensure_ascii=False) + "\n")
     return out
 
 

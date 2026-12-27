@@ -311,7 +311,7 @@
       document.getElementById("table").append(t);
     }
 
-    fetch(`trends.json?v=${Date.now()}`).then(r => r.json()).then(({ city, days }) => {
+    fetch(`trends.json?v=${Date.now()}`).then(r => r.json()).then(({ city, days, left_out_of_share: leftOut = [] }) => {
       if (!days.length) return;
       const first = days[0], last = days.at(-1);
       const firstLive = days.find(d => !d.backfilled);
@@ -329,7 +329,7 @@
       lineChart(days, { title: "Companies hiring designers", sub: "Companies with at least one open design role.", key: "companies_hiring_designers", unitStep: 1,
         describe: d => [`${fmtNum(d.companies_hiring_designers)} companies`, `of ${fmtNum(d.companies_tracked)} tracked`] });
       lineChart(days, { title: `Design share of all ${city} roles`, sub: `Design roles as a share of every ${city} role at the companies tracked.`, key: "design_share_of_city_pct", unit: "%",
-        describe: d => [`${fmtNum(d.design_share_of_city_pct, "%")} design`, `${fmtNum(d.open_design_roles)} of ${fmtNum(d.all_city_roles)} roles`] });
+        describe: d => [`${fmtNum(d.design_share_of_city_pct, "%")} design`, `${fmtNum(d.all_city_roles)} roles counted`] });
       lineChart(days, { title: "Median days a role stays open", sub: "Half of open design roles have been up longer than this.", key: "median_days_design_open", unitStep: 1,
         describe: d => [`${fmtNum(d.median_days_design_open)} days`] });
       lineChart(days, { title: "Companies tracked", sub: "How many companies the board checks. More companies means more roles to find.", key: "companies_tracked", unitStep: 1,
@@ -338,6 +338,7 @@
       const notes = [];
       if (firstLive && firstLive !== first) notes.push(`Days before ${fmtDay(firstLive.date)} (marked * in the table) were rebuilt later from saved roles, so they have fewer numbers.`);
       notes.push(`The board started with ${fmtNum(first.companies_tracked)} companies and now checks ${fmtNum(last.companies_tracked)}, so some rises come from adding companies rather than more hiring.`);
+      if (leftOut.length) notes.push(`Design share and the all-roles count leave out ${new Intl.ListFormat("en-AU").format(leftOut)}, because most of the jobs there are in restaurants or shops and would swamp the comparison. Design roles there still count everywhere else.`);
       notes.push("Days when the updater’s computer was off all day are missing.");
       document.getElementById("note").textContent = notes.join(" ");
       table(days);

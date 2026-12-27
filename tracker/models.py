@@ -37,6 +37,12 @@ class Company:
     def tracked(self) -> bool:
         return bool(self.system)
 
+    @property
+    def left_out_of_share(self) -> bool:
+        """True when the notes say "leave out of share": mostly shop, restaurant or other frontline
+        jobs, which would swamp design's share of all roles. Its design roles still list as normal."""
+        return "leave out of share" in self.notes.lower()
+
     def remote_in(self, city: City) -> bool:
         """True when the company's notes mark it as remote across the city's country."""
         return bool(city.remote_note_phrase) and city.remote_note_phrase in self.notes.lower()

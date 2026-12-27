@@ -191,6 +191,23 @@ class TestSnapshotPreservesSkipped(unittest.TestCase):
             self.assertEqual(daily_rows[0]["companies_paused"], "0")
 
 
+class TestLeaveOutOfShare(unittest.TestCase):
+    def test_marked_company_is_tracked_but_not_in_share(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            daily, daily_cos = Path(tmp) / "daily.csv", Path(tmp) / "daily_companies.csv"
+            gyg = Company("GYG", "Food", "https://example.com", "smartrecruiters", "gyg", "Mostly restaurants; leave out of share")
+            canva = Company("Canva", "SaaS", "https://example.com", "smartrecruiters", "canva")
+            status = {
+                gyg.key: {"consecutive_failures": 0, "sydney_jobs": 300, "sydney_jobs_min": False, "design_jobs": 1},
+                canva.key: {"consecutive_failures": 0, "sydney_jobs": 20, "sydney_jobs_min": False, "design_jobs": 1},
+            }
+            with mock.patch.object(snapshot, "DAILY", daily), mock.patch.object(snapshot, "DAILY_COMPANIES", daily_cos):
+                snapshot.record([gyg, canva], {"companies": {}, "jobs": []}, status, set(), "2026-12-05T03:00:00Z")
+            row, = snapshot.read_rows(daily)
+            self.assertEqual((row["all_sydney_roles"], row["design_share_of_sydney_pct"], row["companies_tracked"]), ("20", "5.0", "2"))
+            self.assertEqual({r["company"]: r["all_sydney_roles"] for r in snapshot.read_rows(daily_cos)}, {"GYG": "300", "Canva": "20"})
+
+
 class TestHealthcheckAndFeeds(unittest.TestCase):
     def test_healthcheck_fresh_and_stale(self):
         now = datetime(2026, 12, 5, 12, 0, 0, tzinfo=timezone.utc)

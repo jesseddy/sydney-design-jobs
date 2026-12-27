@@ -390,7 +390,7 @@ def main() -> int:
             feeds.write_feeds(city.site_dir, db, checked_at, city=city)
             rendered = sitegen.ensure_city_site(city)
             if city.daily_csv.exists():
-                snapshot.write_site_trends(city)
+                snapshot.write_site_trends(city, all_companies)
             extra = f" and {rendered.relative_to(ROOT)}" if rendered else ""
             print(f"[{city.id}] Wrote {city.site_data_js.relative_to(ROOT)}, new.json, feed.xml{extra}")
         return 0

@@ -1,5 +1,8 @@
 {
  "city": "Sydney",
+ "left_out_of_share": [
+  "Guzman y Gomez"
+ ],
  "days": [
   {
    "date": "2026-11-28",
@@ -322,8 +325,8 @@
    "median_days_to_first_seen": 0,
    "companies_tracked": 115,
    "companies_failing": 1,
-   "all_city_roles": 1449,
-   "design_share_of_city_pct": 2.76
+   "all_city_roles": 1130,
+   "design_share_of_city_pct": 3.45
   },
   {
    "date": "2026-12-16",
@@ -340,8 +343,8 @@
    "median_days_to_first_seen": 0,
    "companies_tracked": 115,
    "companies_failing": 0,
-   "all_city_roles": 1427,
-   "design_share_of_city_pct": 2.73
+   "all_city_roles": 1107,
+   "design_share_of_city_pct": 3.43
   },
   {
    "date": "2026-12-17",
@@ -358,8 +361,8 @@
    "median_days_to_first_seen": 0,
    "companies_tracked": 115,
    "companies_failing": 2,
-   "all_city_roles": 1349,
-   "design_share_of_city_pct": 2.52
+   "all_city_roles": 1044,
+   "design_share_of_city_pct": 3.26
   },
   {
    "date": "2026-12-18",
@@ -376,8 +379,8 @@
    "median_days_to_first_seen": 0,
    "companies_tracked": 115,
    "companies_failing": 0,
-   "all_city_roles": 1349,
-   "design_share_of_city_pct": 2.67
+   "all_city_roles": 1045,
+   "design_share_of_city_pct": 3.44
   },
   {
    "date": "2026-12-19",
@@ -394,8 +397,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 115,
    "companies_failing": 8,
-   "all_city_roles": 1288,
-   "design_share_of_city_pct": 2.72
+   "all_city_roles": 980,
+   "design_share_of_city_pct": 3.57
   },
   {
    "date": "2026-12-20",
@@ -412,8 +415,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 115,
    "companies_failing": 0,
-   "all_city_roles": 1338,
-   "design_share_of_city_pct": 2.69
+   "all_city_roles": 1030,
+   "design_share_of_city_pct": 3.5
   },
   {
    "date": "2026-12-21",
@@ -430,8 +433,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 115,
    "companies_failing": 0,
-   "all_city_roles": 1336,
-   "design_share_of_city_pct": 2.69
+   "all_city_roles": 1031,
+   "design_share_of_city_pct": 3.49
   },
   {
    "date": "2026-12-22",
@@ -448,8 +451,8 @@
    "median_days_to_first_seen": 0,
    "companies_tracked": 115,
    "companies_failing": 0,
-   "all_city_roles": 1339,
-   "design_share_of_city_pct": 2.69
+   "all_city_roles": 1036,
+   "design_share_of_city_pct": 3.47
   },
   {
    "date": "2026-12-23",
@@ -466,8 +469,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 115,
    "companies_failing": 9,
-   "all_city_roles": 1232,
-   "design_share_of_city_pct": 2.44
+   "all_city_roles": 927,
+   "design_share_of_city_pct": 3.24
   },
   {
    "date": "2026-12-24",
@@ -502,8 +505,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 116,
    "companies_failing": 1,
-   "all_city_roles": 1328,
-   "design_share_of_city_pct": 2.64
+   "all_city_roles": 1024,
+   "design_share_of_city_pct": 3.42
   },
   {
    "date": "2026-12-26",
@@ -520,8 +523,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 116,
    "companies_failing": 3,
-   "all_city_roles": 1315,
-   "design_share_of_city_pct": 2.66
+   "all_city_roles": 1011,
+   "design_share_of_city_pct": 3.46
   },
   {
    "date": "2026-12-27",
@@ -538,8 +541,8 @@
    "median_days_to_first_seen": null,
    "companies_tracked": 116,
    "companies_failing": 1,
-   "all_city_roles": 1323,
-   "design_share_of_city_pct": 2.65
+   "all_city_roles": 1019,
+   "design_share_of_city_pct": 3.43
   },
   {
    "date": "2026-12-28",
@@ -556,8 +559,8 @@
    "median_days_to_first_seen": 1,
    "companies_tracked": 116,
    "companies_failing": 1,
-   "all_city_roles": 1327,
-   "design_share_of_city_pct": 2.71
+   "all_city_roles": 1023,
+   "design_share_of_city_pct": 3.52
   }
  ]
 }

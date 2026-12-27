@@ -35,7 +35,7 @@ Every full run also saves today's numbers (Sydney date). Each run overwrites tod
 
 - `data/daily.csv`: one row per day. Column names start with `design` or `all` to say which roles they count.
   - Design roles (what the board lists): `open_design_roles` in total and by level, `new_design_roles`, `closed_design_roles`, `companies_hiring_designers`, `median_days_design_open`, and `median_days_to_first_seen` (days from a design role's posted date to when we first saw it).
-  - All roles of every kind in Sydney at the companies we track: `all_sydney_roles`, `companies_with_sydney_count` (companies whose total we can count), and `design_share_of_sydney_pct`.
+  - All roles of every kind in Sydney at the companies we track: `all_sydney_roles`, `companies_with_sydney_count` (companies whose total we can count), and `design_share_of_sydney_pct`. Companies with `leave out of share` in their `companies.csv` notes are left out of all three: use it for companies that mostly hire shop, restaurant or other frontline staff (Guzman y Gomez), which would swamp design's share. Their design roles still show on the board and count as open design roles, and `daily_companies.csv` keeps their real totals.
   - Context: companies tracked, paused and failing.
 - `data/daily_companies.csv`: one row per company per day, with `all_sydney_roles`, `open_design_roles` and whether its feed worked. Each run overwrites these counts in `status.json`, so this file is the only record of them over time.
 
