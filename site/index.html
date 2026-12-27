@@ -58,15 +58,25 @@
     "inLanguage": "en-AU"
   }
   </script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.0.6/css/pico.min.css">
-  <!-- Switzer, Satoshi and General Sans by Indian Type Foundry, from Fontshare (free for commercial use).
-       Variable fonts; a browser only downloads the one the page uses. -->
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@1&f[]=satoshi@1&f[]=general-sans@1&display=swap">
-  <!-- Inter (Rasmus Andersson, SIL Open Font License) from Google Fonts: variable, weights 100–900. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap">
+  <!-- Everything the page needs comes from this site, so a slow or blocked outside service can't
+       hold it up. Pico CSS 2.0.6 (MIT licence, in the file) is the base styling. -->
+  <link rel="stylesheet" href="pico.min.css">
+  <!-- Start fetching the jobs early, alongside the styles. -->
+  <link rel="preload" href="data.js" as="script">
   <style>
+    /* Inter by Rasmus Andersson (SIL Open Font License, in fonts/Inter-LICENSE.txt): variable, weights
+       100–900 with automatic optical size. Two files; the second only loads for accented letters
+       outside Western European languages. */
+    @font-face {
+      font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url("fonts/inter-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+      src: url("fonts/inter-latin-ext.woff2") format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
     /* Allo by Josh Puckett (SIL Open Font License 1.1; licence and copyright are embedded in the
        font file). One variable file covers every weight; optical size adjusts automatically. */
     @font-face {
@@ -99,7 +109,7 @@
       --group-header-bg: #f8f9fb;    /* a light Slate 50 tint */
       --row-hover-bg: #eff1f4;       /* Pico Slate 50: role row background on hover (light mode) */
       --page-title-weight: 460;      /* "Sydney product design jobs" */
-      --page-font: "Inter";          /* "Switzer", "Inter", "Satoshi", "General Sans" or "Allo" (roundness and optical size only apply to Allo) */
+      --page-font: "Inter";          /* "Switzer", "Inter", "Satoshi", "General Sans" or "Allo"; only Inter and Allo load outside ?tune (roundness and optical size only apply to Allo) */
       --hero-space-above-title: 1.25rem;  /* space between the top links and the title */
       --intro-size: 0.925rem;           /* the intro sentence and "Last checked" line under the title */
       /* Companies column boxes ("Companies hiring now" / "Other companies we track") */
@@ -567,6 +577,38 @@
     .panel > header .group-count { min-width: 1.6em; text-align: center; }
 
     .empty { padding: var(--gutter); color: var(--pico-muted-color); margin: 0; }
+
+    /* ---- Loading placeholders ----
+       Grey bars in the real rows' own markup, so they take the same space. They fade in only after a
+       short wait (no flash of grey on a fast connection) and shimmer until the jobs arrive. */
+    :root {
+      --skeleton-delay: 250ms;
+      --skeleton-bar: color-mix(in srgb, var(--pico-muted-color) 16%, transparent);
+      --skeleton-shine: color-mix(in srgb, var(--pico-muted-color) 7%, transparent);
+    }
+    .sk {
+      display: inline-block; height: 0.7em; max-width: 100%; border-radius: 3px;
+      background: linear-gradient(90deg, var(--skeleton-bar) 35%, var(--skeleton-shine) 50%, var(--skeleton-bar) 65%) 100% 0 / 300% 100%;
+      animation: skeleton-in 250ms ease-in-out var(--skeleton-delay) backwards, skeleton-shine 1.8s linear infinite;
+    }
+    .sk-row { pointer-events: none; }
+    .chips .chip.sk-chip {  /* the real chip's label, invisible, gives each one its real width */
+      color: transparent; border-color: transparent; background: var(--skeleton-bar); user-select: none; pointer-events: none;
+      animation: skeleton-in 250ms ease-in-out var(--skeleton-delay) backwards;
+    }
+    .chips .sk-chip .n { color: transparent; }
+    #jobs[aria-busy="true"]::before { content: none; display: none; }  /* no Pico spinner: it pushes the list down */
+    @keyframes skeleton-in { from { opacity: 0; } }
+    @keyframes skeleton-shine { from { background-position: 100% 0; } to { background-position: 0 0; } }
+    /* The real content fades in where placeholders were showing. */
+    .just-loaded :is(#jobs, #chips, #hiring, #other, #jobs-count, #hiring-count) { animation: skeleton-in 400ms ease-in-out; }
+    @media (prefers-reduced-motion: reduce) {
+      .sk { animation: none; background: var(--skeleton-bar); }
+      .chips .chip.sk-chip, .just-loaded * { animation: none !important; }
+    }
+    /* Shown instead of the lists when the jobs can't be loaded. */
+    .load-error { padding: 3rem var(--gutter); }
+    .load-error p { margin-bottom: 1rem; }
 
     /* ---- Companies column (no card) ---- */
     /* A gap between the "Companies hiring now" and "Other companies we track" boxes. */
@@ -1232,6 +1274,12 @@
   <!-- Tuning panel: only loads when the address ends in ?tune (see tune.js). -->
   <script>
     if (new URLSearchParams(location.search).has("tune")) {
+      // The panel's other font choices: Switzer, Satoshi and General Sans by Indian Type Foundry,
+      // from Fontshare (free for commercial use). The page itself doesn't use them.
+      const fonts = document.createElement("link");
+      fonts.rel = "stylesheet";
+      fonts.href = "https://api.fontshare.com/v2/css?f[]=switzer@1&f[]=satoshi@1&f[]=general-sans@1&display=swap";
+      document.head.append(fonts);
       const link = document.createElement("link");
       link.rel = "stylesheet";
       link.href = "https://cdn.jsdelivr.net/npm/dialkit@2.2.1/dist/vanilla/styles.css";
@@ -1246,8 +1294,280 @@
       document.body.append(lib);
     }
   </script>
+  <script>
+    // Part 1: everything that doesn't need the jobs. It runs before data.js is waited for, so on a
+    // slow connection the title fits, the buttons work and placeholders show straight away.
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    // Level from the job title. Checked in this order, so "Senior Design Manager" is a lead role.
+    const LEVELS = [
+      { id: "all", label: "All levels" },
+      { id: "lead", label: "Lead & Director", test: t => /\b(lead|head|director|manager|principal|vp|vice president)\b/i.test(t) },
+      { id: "staff", label: "Staff", test: t => /\bstaff\b/i.test(t) },
+      { id: "senior", label: "Senior", test: t => /\b(senior|sr\.?|snr)\b/i.test(t) },
+      { id: "designer", label: "Designer", test: () => true },
+    ];
+    // ---- Loading placeholders ----
+    // Grey bars where the lists will be, in the real rows' markup so nothing jumps when the jobs
+    // arrive. The code that draws the lists replaces them.
+    const skeletonShownAt = performance.now();
+    function showSkeletons() {
+      const bar = width => { const b = el("span", "sk"); b.style.width = width; return b; };
+      const wrap = (cls, width) => { const n = el("span", cls); n.append(bar(width)); return n; };
+      const skRow = (title, sub, meta, rowClass) => {
+        const li = el("li", rowClass), a = el("a", "sk-row"), main = el("span", "row-main");
+        main.append(wrap("row-title", title));
+        if (sub) main.append(wrap("row-sub", sub));
+        const right = el("span", "row-meta");
+        right.append(wrap("meta-text", meta));  // a line of text high, as on phones it sits on its own line
+        a.append(main, right);
+        li.append(a);
+        return li;
+      };
+      const fill = (id, ...nodes) => {
+        const box = document.getElementById(id);
+        for (const n of nodes) n.setAttribute("aria-hidden", "true");
+        box.replaceChildren(...nodes);
+      };
+      const TITLES = ["15rem", "11rem", "18rem", "13rem", "16rem"], SUBS = ["9rem", "12rem", "8rem", "10rem"];
+      const many = (n, make) => Array.from({ length: n }, (_, i) => make(i));
+
+      const card = el("article", "panel"), header = el("header"), rows = el("ul", "rows");
+      const heading = el("h3");
+      heading.append(bar("8rem"));
+      const count = el("span", "tag group-count", "\u00a0"), note = wrap("group-meta", "4rem");
+      count.style.visibility = "hidden";  // holds the header at its real height
+      note.prepend(count);
+      header.append(heading, note);
+      rows.append(...many(10, i => skRow(TITLES[i % 5], SUBS[i % 4], "6rem")));
+      card.append(header, rows);
+      fill("jobs", card);
+      document.getElementById("jobs").setAttribute("aria-busy", "true");
+
+      fill("chips", ...LEVELS.map(l => {
+        const c = el("span", "chip sk-chip", l.label);
+        c.append(el("span", "n", "00"));
+        return c;
+      }));
+      fill("hiring", ...many(8, i => skRow(["7rem", "5rem", "9rem"][i % 3], ["6rem", "8rem"][i % 2], "5rem")));
+      fill("other", ...many(10, i => skRow(["6rem", "9rem", "7rem"][i % 3], null, "3rem", "row-compact")));
+      fill("jobs-count", bar("13rem"));
+      fill("hiring-count", bar("14rem"));
+      fill("checked", bar("17rem"));
+    }
+
+    // Takes the placeholders away. If they'd been up long enough to see, the real content fades in.
+    function clearSkeletons() {
+      for (const id of ["jobs", "chips", "hiring", "other", "jobs-count", "hiring-count", "checked"]) {
+        document.getElementById(id).replaceChildren();
+      }
+      document.getElementById("jobs").removeAttribute("aria-busy");
+      if (performance.now() - skeletonShownAt > 250) document.querySelector(".layout").classList.add("just-loaded");
+    }
+
+    // The jobs didn't arrive: say so, with a way to try again.
+    function showLoadError() {
+      document.querySelector(".layout").style.display = "none";
+      const box = el("div", "load-error");
+      box.setAttribute("role", "alert");
+      const retry = el("button", "outline-button", "Try again");
+      retry.type = "button";
+      retry.addEventListener("click", () => location.reload());
+      box.append(el("p", null, "The jobs didn’t load. Check your connection and try again."), retry);
+      document.querySelector("main").append(box);
+      console.info("No job data (data.js). Working on the site locally? Run: python3 -m tracker");
+    }
+
+    // Wide screens: before the page scrolls, the companies column starts below the page header.
+    // Shrink it by that gap so its last rows aren't hidden below the window.
+    function fitCompaniesColumn() {
+      const col = document.querySelector(".companies");
+      const sticky = document.querySelector(".roles-sticky");
+      const wide = matchMedia("(min-width: 900px)");
+      let last = -1;
+      const fit = () => {
+        const top = Math.max(0, Math.round(col.getBoundingClientRect().top));
+        if (top !== last) col.style.setProperty("--companies-offset", `${(last = top)}px`);
+      };
+      // Line the column up with the first role card (the top of the list below the search and
+      // chips), and stick it just below the pinned search and chips when scrolling.
+      const align = () => {
+        if (!wide.matches) {
+          col.style.removeProperty("--companies-align");
+          col.style.removeProperty("--companies-sticky-top");
+        } else {
+          const layout = col.parentElement.getBoundingClientRect().top;
+          const list = document.getElementById("jobs").getBoundingClientRect().top;  // not pinned, so scroll-safe
+          col.style.setProperty("--companies-align", `${Math.max(0, Math.round(list - layout))}px`);
+          col.style.setProperty("--companies-sticky-top", `${Math.round(sticky.offsetHeight)}px`);
+        }
+        last = -1;
+        fit();
+      };
+      addEventListener("scroll", fit, { passive: true });  // browsers send at most one per frame
+      addEventListener("resize", align);
+      // The search and chips change height as fonts load and when the chips wrap.
+      if (typeof ResizeObserver !== "undefined") new ResizeObserver(align).observe(sticky);
+      document.fonts?.ready.then(align);
+      document.fonts?.addEventListener?.("loadingdone", align);
+      align();
+    }
+
+    // Side sheets (transitions.dev panel reveal): "About the site" and the "Proceed with caution"
+    // warnings. data-open drives the CSS; the dialog only closes once the close transition ends.
+    function makeSheet(id) {
+      const sheet = document.getElementById(id);
+      const panel = sheet.querySelector(".sheet-panel");
+      const root = document.documentElement;
+      const ms = name => parseFloat(getComputedStyle(root).getPropertyValue(name)) || 0;
+      let closeTimer;
+      const setOpen = v => { sheet.dataset.open = panel.dataset.open = String(v); };
+      const open = () => {
+        clearTimeout(closeTimer);
+        // Lock page scroll without the page shifting where a scrollbar disappears.
+        root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
+        root.classList.add("sheet-open");
+        if (!sheet.open) sheet.showModal();
+        void panel.offsetWidth;  // start from the closed state so the open transition runs
+        setOpen(true);
+      };
+      const close = () => {
+        if (!sheet.open || panel.dataset.open !== "true") return;
+        setOpen(false);
+        const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        closeTimer = setTimeout(() => {
+          sheet.close();
+          root.classList.remove("sheet-open");
+          root.style.paddingRight = "";
+        }, reduced ? 0 : ms("--panel-close-dur"));
+      };
+      sheet.querySelector(".sheet-close").addEventListener("click", close);
+      sheet.addEventListener("cancel", e => { e.preventDefault(); close(); });   // Escape
+      sheet.addEventListener("click", e => { if (e.target === sheet) close(); }); // outside the panel
+      return { open, close };
+    }
+
+    function setupAbout() {
+      const about = makeSheet("about");
+      document.querySelectorAll("[data-open-about]").forEach(b => b.addEventListener("click", about.open));
+    }
+
+    // The site's public address, for the "Get updates" feed link. Set it when the site
+    // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
+    // sheet shows a placeholder, never this computer's file path or localhost.
+    const PUBLIC_URL = "https://jesseddy.github.io/sydney-design-jobs/";
+
+    // "Get updates": the feed link, with a Copy button that say "Copied" for a moment.
+    function setupUpdates() {
+      const sheet = makeSheet("updates");
+      const local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+      const baseFor = url => url ? url.replace(/\/?$/, "/")
+        : local ? "https://[site address]/"
+        : location.href.replace(/[?#].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/");
+      document.getElementById("updates-open").addEventListener("click", () => {
+        // The city's own address comes with the jobs (cities.json), once they've loaded.
+        document.getElementById("updates-feed").textContent = `${baseFor(window.JOBS_DATA?.city?.site_url || PUBLIC_URL)}feed.xml`;
+        sheet.open();
+      });
+      document.querySelectorAll("[data-copy]").forEach(button => {
+        const label = button.querySelector(".copy-label");
+        const original = label.textContent;
+        button.addEventListener("click", async () => {
+          const target = document.getElementById(button.dataset.copy);
+          try { await navigator.clipboard.writeText(target.textContent); label.textContent = "Copied"; }
+          catch { getSelection().selectAllChildren(target); label.textContent = "Press ⌘C"; }
+          setTimeout(() => { label.textContent = original; }, 2000);
+        });
+      });
+    }
+
+    // Framed look: size the page title so it spans the frame's full width, whatever the font.
+    function fitFrameTitle() {
+      fitToWidth(document.querySelector(".page-header"), document.querySelector(".page-header h1"));
+      fitToWidth(document.querySelector(".page-footer"), document.querySelector(".footer-title"));
+    }
+    // Sizes one line of text so it spans its container's inner width exactly.
+    function fitToWidth(header, h1) {
+      if (!header || !h1) return;
+      const fit = () => {
+        const cs = getComputedStyle(header);
+        const room = header.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        h1.style.fontSize = "100px";
+        const range = document.createRange();
+        range.selectNodeContents(h1);
+        const width = range.getBoundingClientRect().width;
+        if (width > 0) h1.style.fontSize = `${(100 * room / width).toFixed(2)}px`;
+      };
+      fit();
+      document.fonts?.ready.then(fit);
+      document.fonts?.addEventListener?.("loadingdone", fit);  // Inter can arrive well after this runs
+      if (typeof ResizeObserver !== "undefined") new ResizeObserver(fit).observe(header);
+    }
+
+    // The mark before the title spins on hover (or tap): a wind-up, a quick whirl past a full
+    // turn with a little squash, then a springy settle. Moving the pointer away never snaps it
+    // back mid-spin. Once the whirl is done, the next hover starts a new spin straight away
+    // instead of waiting out the settle. Skipped when reduced motion is on.
+    function setupMarkSpin() {
+      const mark = document.querySelector(".title-mark");
+      if (!mark || !mark.animate) return;
+      const still = matchMedia("(prefers-reduced-motion: reduce)");
+      let spinning = null;
+      const DURATION = 1100;
+      const spin = () => {
+        if (still.matches) return;
+        // Mid-whirl: let it finish. In the settle (it already looks upright): start again now.
+        if (spinning && spinning.currentTime < DURATION * 0.4) return;  // the ease-out puts the whirl in the first 40%
+        spinning?.cancel();
+        spinning = mark.animate([
+          { transform: "rotate(0deg) scale(1)" },
+          { transform: "rotate(-25deg) scale(0.9)", offset: 0.15 },             // wind up
+          { transform: "rotate(400deg) scale(1.12, 1.04)", offset: 0.6 },      // whirl, stretched
+          { transform: "rotate(350deg) scale(0.97)", offset: 0.8 },            // bounce back
+          { transform: "rotate(360deg) scale(1)" },                            // settle
+        ], { duration: DURATION, easing: "cubic-bezier(0.33, 1, 0.68, 1)" });
+        const mine = spinning;
+        mine.onfinish = mine.oncancel = () => { if (spinning === mine) spinning = null; };
+      };
+      mark.addEventListener("pointerenter", spin);
+      mark.addEventListener("click", spin);
+    }
+
+    // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
+    function setupThemeSwitch() {
+      const button = document.getElementById("theme-switch");
+      if (!button || !window.toggleTheme) return;
+      const label = () => button.setAttribute("aria-label",
+        document.documentElement.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+      label();
+      button.addEventListener("click", () => { window.toggleTheme(); label(); });
+      matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", label);
+    }
+
+    // A fixed optical size in the CSS (--font-opsz: 14, say) needs .opsz-fixed on <html>.
+    window.applyOpticalSize = () => {
+      const v = getComputedStyle(document.documentElement).getPropertyValue("--font-opsz").trim();
+      document.documentElement.classList.toggle("opsz-fixed", v !== "" && v !== "auto");
+    };
+    applyOpticalSize();
+
+    showSkeletons();
+    fitFrameTitle();
+    fitCompaniesColumn();
+    setupMarkSpin();
+    setupThemeSwitch();
+    setupAbout();
+    setupUpdates();
+  </script>
   <script src="data.js"></script>
   <script>
+    // Part 2: the lists, search and filters, once the jobs are here.
     const CITY = window.JOBS_DATA?.city || {};
     const CITY_NAME = CITY.name || "Sydney";
     const TZ = CITY.timezone || "Australia/Sydney";
@@ -1298,22 +1618,7 @@
       return shown.join(" / ") + (rest > 0 ? ` +${rest}` : "");
     }
 
-    // Level from the job title. Checked in this order, so "Senior Design Manager" is a lead role.
-    const LEVELS = [
-      { id: "all", label: "All levels" },
-      { id: "lead", label: "Lead & Director", test: t => /\b(lead|head|director|manager|principal|vp|vice president)\b/i.test(t) },
-      { id: "staff", label: "Staff", test: t => /\bstaff\b/i.test(t) },
-      { id: "senior", label: "Senior", test: t => /\b(senior|sr\.?|snr)\b/i.test(t) },
-      { id: "designer", label: "Designer", test: () => true },
-    ];
     const levelOf = title => LEVELS.slice(1).find(l => l.test(title)).id;
-
-    function el(tag, className, text) {
-      const node = document.createElement(tag);
-      if (className) node.className = className;
-      if (text != null) node.textContent = text;
-      return node;
-    }
 
     function row({ href, title, sub, meta, metaFirst, tag, tagClass, rowClass }) {
       const li = el("li", rowClass);
@@ -1678,105 +1983,6 @@
       return { refresh };
     }
 
-    // Wide screens: before the page scrolls, the companies column starts below the page header.
-    // Shrink it by that gap so its last rows aren't hidden below the window.
-    function fitCompaniesColumn() {
-      const col = document.querySelector(".companies");
-      const sticky = document.querySelector(".roles-sticky");
-      const wide = matchMedia("(min-width: 900px)");
-      let last = -1;
-      const fit = () => {
-        const top = Math.max(0, Math.round(col.getBoundingClientRect().top));
-        if (top !== last) col.style.setProperty("--companies-offset", `${(last = top)}px`);
-      };
-      // Line the column up with the first role card (the top of the list below the search and
-      // chips), and stick it just below the pinned search and chips when scrolling.
-      const align = () => {
-        if (!wide.matches) {
-          col.style.removeProperty("--companies-align");
-          col.style.removeProperty("--companies-sticky-top");
-        } else {
-          const layout = col.parentElement.getBoundingClientRect().top;
-          const list = document.getElementById("jobs").getBoundingClientRect().top;  // not pinned, so scroll-safe
-          col.style.setProperty("--companies-align", `${Math.max(0, Math.round(list - layout))}px`);
-          col.style.setProperty("--companies-sticky-top", `${Math.round(sticky.offsetHeight)}px`);
-        }
-        last = -1;
-        fit();
-      };
-      addEventListener("scroll", fit, { passive: true });  // browsers send at most one per frame
-      addEventListener("resize", align);
-      // The search and chips change height as fonts load and when the chips wrap.
-      if (typeof ResizeObserver !== "undefined") new ResizeObserver(align).observe(sticky);
-      document.fonts?.ready.then(align);
-      align();
-    }
-
-    // Side sheets (transitions.dev panel reveal): "About the site" and the "Proceed with caution"
-    // warnings. data-open drives the CSS; the dialog only closes once the close transition ends.
-    function makeSheet(id) {
-      const sheet = document.getElementById(id);
-      const panel = sheet.querySelector(".sheet-panel");
-      const root = document.documentElement;
-      const ms = name => parseFloat(getComputedStyle(root).getPropertyValue(name)) || 0;
-      let closeTimer;
-      const setOpen = v => { sheet.dataset.open = panel.dataset.open = String(v); };
-      const open = () => {
-        clearTimeout(closeTimer);
-        // Lock page scroll without the page shifting where a scrollbar disappears.
-        root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
-        root.classList.add("sheet-open");
-        if (!sheet.open) sheet.showModal();
-        void panel.offsetWidth;  // start from the closed state so the open transition runs
-        setOpen(true);
-      };
-      const close = () => {
-        if (!sheet.open || panel.dataset.open !== "true") return;
-        setOpen(false);
-        const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-        closeTimer = setTimeout(() => {
-          sheet.close();
-          root.classList.remove("sheet-open");
-          root.style.paddingRight = "";
-        }, reduced ? 0 : ms("--panel-close-dur"));
-      };
-      sheet.querySelector(".sheet-close").addEventListener("click", close);
-      sheet.addEventListener("cancel", e => { e.preventDefault(); close(); });   // Escape
-      sheet.addEventListener("click", e => { if (e.target === sheet) close(); }); // outside the panel
-      return { open, close };
-    }
-
-    function setupAbout() {
-      const about = makeSheet("about");
-      document.querySelectorAll("[data-open-about]").forEach(b => b.addEventListener("click", about.open));
-    }
-
-    // The site's public address, for the "Get updates" feed link. Set it when the site
-    // is published (also SITE_URL in tracker/feeds.py and the og: tags in <head>). Until then the
-    // sheet shows a placeholder, never this computer's file path or localhost.
-    const PUBLIC_URL = CITY.site_url || "https://jesseddy.github.io/sydney-design-jobs/";
-
-    // "Get updates": the feed link, with a Copy button that say "Copied" for a moment.
-    function setupUpdates() {
-      const sheet = makeSheet("updates");
-      document.getElementById("updates-open").addEventListener("click", sheet.open);
-      const local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-      const base = PUBLIC_URL ? PUBLIC_URL.replace(/\/?$/, "/")
-        : local ? "https://[site address]/"
-        : location.href.replace(/[?#].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/");
-      document.getElementById("updates-feed").textContent = `${base}feed.xml`;
-      document.querySelectorAll("[data-copy]").forEach(button => {
-        const label = button.querySelector(".copy-label");
-        const original = label.textContent;
-        button.addEventListener("click", async () => {
-          const target = document.getElementById(button.dataset.copy);
-          try { await navigator.clipboard.writeText(target.textContent); label.textContent = "Copied"; }
-          catch { getSelection().selectAllChildren(target); label.textContent = "Press ⌘C"; }
-          setTimeout(() => { label.textContent = original; }, 2000);
-        });
-      });
-    }
-
     // "Proceed with caution": companies with a note in cautions.csv get a flag on each of
     // their rows, which opens a sheet with what's been reported and where.
     const cautions = new Map();
@@ -1829,68 +2035,6 @@
       li.append(over);
     }
 
-    // Framed look: size the page title so it spans the frame's full width, whatever the font.
-    // The mark before the title spins on hover (or tap): a wind-up, a quick whirl past a full
-    // turn with a little squash, then a springy settle. Moving the pointer away never snaps it
-    // back mid-spin. Once the whirl is done, the next hover starts a new spin straight away
-    // instead of waiting out the settle. Skipped when reduced motion is on.
-    function setupMarkSpin() {
-      const mark = document.querySelector(".title-mark");
-      if (!mark || !mark.animate) return;
-      const still = matchMedia("(prefers-reduced-motion: reduce)");
-      let spinning = null;
-      const DURATION = 1100;
-      const spin = () => {
-        if (still.matches) return;
-        // Mid-whirl: let it finish. In the settle (it already looks upright): start again now.
-        if (spinning && spinning.currentTime < DURATION * 0.4) return;  // the ease-out puts the whirl in the first 40%
-        spinning?.cancel();
-        spinning = mark.animate([
-          { transform: "rotate(0deg) scale(1)" },
-          { transform: "rotate(-25deg) scale(0.9)", offset: 0.15 },             // wind up
-          { transform: "rotate(400deg) scale(1.12, 1.04)", offset: 0.6 },      // whirl, stretched
-          { transform: "rotate(350deg) scale(0.97)", offset: 0.8 },            // bounce back
-          { transform: "rotate(360deg) scale(1)" },                            // settle
-        ], { duration: DURATION, easing: "cubic-bezier(0.33, 1, 0.68, 1)" });
-        const mine = spinning;
-        mine.onfinish = mine.oncancel = () => { if (spinning === mine) spinning = null; };
-      };
-      mark.addEventListener("pointerenter", spin);
-      mark.addEventListener("click", spin);
-    }
-
-    // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
-    function setupThemeSwitch() {
-      const button = document.getElementById("theme-switch");
-      if (!button || !window.toggleTheme) return;
-      const label = () => button.setAttribute("aria-label",
-        document.documentElement.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
-      label();
-      button.addEventListener("click", () => { window.toggleTheme(); label(); });
-      matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", label);
-    }
-
-    function fitFrameTitle() {
-      fitToWidth(document.querySelector(".page-header"), document.querySelector(".page-header h1"));
-      fitToWidth(document.querySelector(".page-footer"), document.querySelector(".footer-title"));
-    }
-    // Sizes one line of text so it spans its container's inner width exactly.
-    function fitToWidth(header, h1) {
-      if (!header || !h1) return;
-      const fit = () => {
-        const cs = getComputedStyle(header);
-        const room = header.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-        h1.style.fontSize = "100px";
-        const range = document.createRange();
-        range.selectNodeContents(h1);
-        const width = range.getBoundingClientRect().width;
-        if (width > 0) h1.style.fontSize = `${(100 * room / width).toFixed(2)}px`;
-      };
-      fit();
-      document.fonts?.ready.then(fit);
-      if (typeof ResizeObserver !== "undefined") new ResizeObserver(fit).observe(header);
-    }
-
     // Search box behaviour: filter as you type, × and Escape clear, "/" jumps to the box,
     // and the search is kept in the address as ?q= (other parameters like ?tune are kept).
     function setupSearch(onChange) {
@@ -1934,13 +2078,7 @@
       });
     }
 
-    // A fixed optical size in the CSS (--font-opsz: 14, say) needs .opsz-fixed on <html>.
-    window.applyOpticalSize = () => {
-      const v = getComputedStyle(document.documentElement).getPropertyValue("--font-opsz").trim();
-      document.documentElement.classList.toggle("opsz-fixed", v !== "" && v !== "auto");
-    };
-    applyOpticalSize();
-
+    clearSkeletons();
     if (window.JOBS_DATA) {
       const data = window.JOBS_DATA;
       if (data.checked_at) {
@@ -1948,21 +2086,14 @@
           `Last checked ${timeFmt.format(new Date(data.checked_at))} (${ago(data.checked_at)}).`;
       }
       // Start from ?q= in the address, so a searched view can be shared or bookmarked.
-      search.q = (new URLSearchParams(location.search).get("q") || "").trim();
+      // Anything typed while the jobs were loading wins.
+      search.q = (document.getElementById("q").value || new URLSearchParams(location.search).get("q") || "").trim();
       setupCautions(data);
       const roles = setupRoles(data);
       const companies = setupCompanies(data);
       setupSearch(() => { roles.refresh(); companies.refresh(); });
-      fitCompaniesColumn();
-      fitFrameTitle();
-      setupMarkSpin();
-      setupThemeSwitch();
-      setupAbout();
-      setupUpdates();
     } else {
-      document.querySelector(".layout").replaceWith(
-        el("p", null, "No data yet. Run python3 -m tracker in the project folder, then reload this page.")
-      );
+      showLoadError();
     }
   </script>
 
