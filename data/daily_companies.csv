@@ -2946,7 +2946,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-26,Zip Co,ok,18,,0
 2026-12-26,Zurich,ok,4,,0
 2026-12-27,ABC,ok,23,,0
-2026-12-27,Accenture (AU),failed,,,
+2026-12-27,Accenture (AU),ok,,,0
 2026-12-27,AIA Australia,ok,1,yes,1
 2026-12-27,Airtasker,ok,4,,0
 2026-12-27,Airwallex,ok,31,,2
@@ -3002,7 +3002,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-27,Luxury Escapes,ok,0,,0
 2026-12-27,Lyka,ok,7,,1
 2026-12-27,Mable,ok,15,,0
-2026-12-27,Macquarie,failed,,,
+2026-12-27,Macquarie,ok,22,,5
 2026-12-27,Mantel Group,ok,26,,0
 2026-12-27,MECCA,ok,15,yes,0
 2026-12-27,Megaport,ok,8,,0
@@ -3028,7 +3028,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-27,ResMed,ok,18,yes,0
 2026-12-27,Resonate,ok,5,,2
 2026-12-27,Riot Games,ok,11,,0
-2026-12-27,Rokt,failed,,,
+2026-12-27,Rokt,ok,3,,0
 2026-12-27,SafetyCulture (Mitti),ok,5,,0
 2026-12-27,Safewill,ok,8,,0
 2026-12-27,Salesforce,ok,,,0
@@ -3046,9 +3046,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-27,TAL,ok,1,yes,0
 2026-12-27,Teachers Health,ok,2,,1
 2026-12-27,TEG,ok,4,,0
-2026-12-27,Telstra,failed,,,
+2026-12-27,Telstra,ok,0,yes,0
 2026-12-27,THE ICONIC,ok,7,,0
-2026-12-27,Thoughtworks,failed,,,
+2026-12-27,Thoughtworks,ok,0,,0
 2026-12-27,TPG Telecom,ok,15,,0
 2026-12-27,Tyro,ok,12,,0
 2026-12-27,Ubank,ok,5,,0
@@ -3060,4 +3060,4 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-27,Xero,ok,20,,0
 2026-12-27,Zendesk,ok,,,0
 2026-12-27,Zip Co,ok,18,,0
-2026-12-27,Zurich,failed,,,
+2026-12-27,Zurich,ok,4,,0
