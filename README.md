@@ -52,6 +52,8 @@ Role numbers for days before the snapshot existed can be rebuilt from `jobs.json
 
 The first run for a company (or a city) "seeds" it: roles already up are recorded with `seeded: true`. Roles found after that have `seeded: false`.
 
+If a company takes a role down and puts it back up under a new id within 14 days (same title and location), it's treated as the same role: it keeps its original dates, and `first_id` holds its original id. Resonate does this every few days.
+
 ## Run it by hand
 
 ```bash

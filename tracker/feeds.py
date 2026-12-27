@@ -78,7 +78,7 @@ def write_feeds(site_dir: Path, db: dict, checked_at: str | None, *, city: City 
         "days": NEW_DAYS,
         "count": len(roles),
         "roles": [{
-            "id": j["id"],
+            "id": j.get("first_id", j["id"]),
             "title": j["title"],
             "company": j["company"],
             "location": j.get("location") or "",
@@ -97,7 +97,7 @@ def write_feeds(site_dir: Path, db: dict, checked_at: str | None, *, city: City 
             "    <item>\n"
             f"      <title>{escape(j['title'])} at {escape(j['company'])}</title>\n"
             f"      <link>{escape(j['url'])}</link>\n"
-            f"      <guid isPermaLink=\"false\">{escape(j['id'])}</guid>\n"
+            f"      <guid isPermaLink=\"false\">{escape(j.get('first_id', j['id']))}</guid>\n"
             f"      <pubDate>{format_datetime(_when(j['first_seen']))}</pubDate>\n"
             f"      <description>{escape(j['company'] + where)}</description>\n"
             "    </item>\n")

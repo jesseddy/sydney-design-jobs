@@ -2205,26 +2205,6 @@ window.JOBS_DATA = {
       "seeded": false
     },
     {
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
-      "posted_at": "2026-12-17",
-      "updated_at": null,
-      "first_seen": "2026-12-17T02:17:18Z",
-      "seeded": false
-    },
-    {
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
-      "posted_at": "2026-12-17",
-      "updated_at": null,
-      "first_seen": "2026-12-17T02:17:18Z",
-      "seeded": false
-    },
-    {
       "company": "Canva",
       "title": "Design Lead Content Creative Education",
       "location": "Sydney, NSW, Australia",
@@ -2272,6 +2252,26 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-14T02:07:11.830+00:00",
       "updated_at": null,
       "first_seen": "2026-12-14T04:20:20Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer (Intern)",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
+      "seeded": false
+    },
+    {
+      "company": "Resonate",
+      "title": "Product Designer",
+      "location": "North Sydney, New South Wales 2060",
+      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
+      "posted_at": "2026-12-08",
+      "updated_at": null,
+      "first_seen": "2026-12-09T06:55:33Z",
       "seeded": false
     },
     {

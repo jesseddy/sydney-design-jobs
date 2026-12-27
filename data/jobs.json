@@ -532,32 +532,6 @@
       "system": "workable"
     },
     {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:0453b847-d304-42d7-a633-57e53414e33d",
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
-      "posted_at": "2026-12-17",
-      "updated_at": null,
-      "first_seen": "2026-12-17T02:17:18Z",
-      "closed_at": null,
-      "seeded": false,
-      "system": "ehjobs"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:65c078b5-c597-428e-9c77-a2a948eaff05",
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
-      "posted_at": "2026-12-17",
-      "updated_at": null,
-      "first_seen": "2026-12-17T02:17:18Z",
-      "closed_at": null,
-      "seeded": false,
-      "system": "ehjobs"
-    },
-    {
       "id": "ashby:neara:7000abfd-41d4-4b31-a258-349aaca72707",
       "company": "Neara",
       "title": "Product Designer",
@@ -583,32 +557,6 @@
       "seeded": false,
       "system": "smartrecruiters",
       "remote": true
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:d316e3d9-a776-4286-92f0-0044a51f20d9",
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/d316e3d9-a776-4286-92f0-0044a51f20d9",
-      "posted_at": "2026-12-15",
-      "updated_at": null,
-      "first_seen": "2026-12-15T06:21:31Z",
-      "closed_at": "2026-12-17T02:17:18Z",
-      "seeded": false,
-      "system": "ehjobs"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:2f13a01f-5294-4a8a-a641-63c12e949730",
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/2f13a01f-5294-4a8a-a641-63c12e949730",
-      "posted_at": "2026-12-15",
-      "updated_at": null,
-      "first_seen": "2026-12-15T06:21:31Z",
-      "closed_at": "2026-12-17T02:17:18Z",
-      "seeded": false,
-      "system": "ehjobs"
     },
     {
       "id": "successfactors:jobs.deloitte.com.au:https://jobs.deloitte.com.au/job/Sydney-Forward-Deployed-Experience-Designer-NSW/1371680866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -689,32 +637,6 @@
       "system": "ashby"
     },
     {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:45a30bb5-62e5-4467-bab4-1e36ab702871",
-      "company": "Resonate",
-      "title": "Product Designer (Intern)",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/45a30bb5-62e5-4467-bab4-1e36ab702871",
-      "posted_at": "2026-12-11",
-      "updated_at": null,
-      "first_seen": "2026-12-11T05:32:22Z",
-      "closed_at": "2026-12-15T06:21:31Z",
-      "seeded": false,
-      "system": "ehjobs"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:6a2ce809-236e-4cea-90c3-fc1c60e8a140",
-      "company": "Resonate",
-      "title": "Product Designer",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/6a2ce809-236e-4cea-90c3-fc1c60e8a140",
-      "posted_at": "2026-12-11",
-      "updated_at": null,
-      "first_seen": "2026-12-11T05:32:22Z",
-      "closed_at": "2026-12-15T06:21:31Z",
-      "seeded": false,
-      "system": "ehjobs"
-    },
-    {
       "id": "workday:cba.wd3.myworkdayjobs.com/CommBank_Careers:/job/Sydney-CBD-Area/Senior-Product-Designer--PaidIt_REQ269099-1",
       "company": "Commonwealth Bank",
       "title": "Senior Product Designer, PaidIt",
@@ -728,30 +650,32 @@
       "system": "workday"
     },
     {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:4b2d9d44-52f6-4c11-990d-e6e9b661463e",
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:0453b847-d304-42d7-a633-57e53414e33d",
       "company": "Resonate",
       "title": "Product Designer (Intern)",
       "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/4b2d9d44-52f6-4c11-990d-e6e9b661463e",
+      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
       "posted_at": "2026-12-08",
       "updated_at": null,
       "first_seen": "2026-12-09T06:55:33Z",
-      "closed_at": "2026-12-11T05:32:22Z",
+      "closed_at": null,
       "seeded": false,
-      "system": "ehjobs"
+      "system": "ehjobs",
+      "first_id": "ehjobs:resonate-solutions-pty-limited-129yr:4b2d9d44-52f6-4c11-990d-e6e9b661463e"
     },
     {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:ab945022-9ef2-449e-9f34-a04d2a9610ba",
+      "id": "ehjobs:resonate-solutions-pty-limited-129yr:65c078b5-c597-428e-9c77-a2a948eaff05",
       "company": "Resonate",
       "title": "Product Designer",
       "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/ab945022-9ef2-449e-9f34-a04d2a9610ba",
+      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
       "posted_at": "2026-12-08",
       "updated_at": null,
       "first_seen": "2026-12-09T06:55:33Z",
-      "closed_at": "2026-12-11T05:32:22Z",
+      "closed_at": null,
       "seeded": false,
-      "system": "ehjobs"
+      "system": "ehjobs",
+      "first_id": "ehjobs:resonate-solutions-pty-limited-129yr:ab945022-9ef2-449e-9f34-a04d2a9610ba"
     },
     {
       "id": "lever:coatesgroup:9cea4e5a-3ba2-4957-93d8-46f790c533e1",
@@ -817,19 +741,6 @@
       "closed_at": "2026-12-16T00:17:11Z",
       "seeded": false,
       "system": "jobadder"
-    },
-    {
-      "id": "workable:propeller:5157D58CA4",
-      "company": "Propeller Aero",
-      "title": "Product Designer",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://apply.workable.com/j/5157D58CA4",
-      "posted_at": "2026-12-07",
-      "updated_at": null,
-      "first_seen": "2026-12-07T19:24:28Z",
-      "closed_at": "2026-12-22T05:17:11Z",
-      "seeded": false,
-      "system": "workable"
     },
     {
       "id": "greenhouse:akqa:8311920",
@@ -923,17 +834,18 @@
       "system": "lever"
     },
     {
-      "id": "workable:propeller:213D9F7F8C",
+      "id": "workable:propeller:5157D58CA4",
       "company": "Propeller Aero",
       "title": "Product Designer",
       "location": "Sydney, New South Wales, Australia",
-      "url": "https://apply.workable.com/j/213D9F7F8C",
+      "url": "https://apply.workable.com/j/5157D58CA4",
       "posted_at": "2026-09-30",
       "updated_at": null,
       "first_seen": "2026-12-01T02:06:20Z",
-      "closed_at": "2026-12-07T19:24:28Z",
+      "closed_at": "2026-12-22T05:17:11Z",
       "seeded": true,
-      "system": "workable"
+      "system": "workable",
+      "first_id": "workable:propeller:213D9F7F8C"
     },
     {
       "id": "gem:linktree:am9icG9zdDo11t85byNkvpDWz6HNiucB",

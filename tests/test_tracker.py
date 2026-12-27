@@ -353,6 +353,31 @@ class TestMultiCity(unittest.TestCase):
             self.assertEqual(db["jobs"][0]["closed_at"], "2026-12-05T02:00:00Z")
             self.assertEqual(EMPTY_CLOSE_AFTER, 2)
 
+    def _run_twice(self, before, after, later):
+        """Run one company's feed twice; returns the saved roles."""
+        with tempfile.TemporaryDirectory() as tmp:
+            city_map, _ = self._make_cities(Path(tmp))
+            comp = Company("SmallCo", "SaaS", "https://example.com", "lever", "smallco")
+            db = {"companies": {comp.key: {"name": comp.name, "first_checked": "2026-12-01T00:00:00Z"}}, "jobs": []}
+            other = Job("99", "UX Researcher", "https://example.com/99", ["Sydney"])
+            for feed, at in ((before, "2026-12-02T00:00:00Z"), ([other], "2026-12-03T00:00:00Z"), ([other, *after], later)):
+                apply_feeds_for_city(city_map["sydney"], [comp], [comp], {comp.key: feed}, {}, db, {}, at,
+                                     paused_keys=set(), skipped_keys=set(), dry_run=True)
+            return [j for j in db["jobs"] if j["title"] == "Product Designer"]
+
+    def test_relisted_role_keeps_its_dates(self):
+        old = Job("1", "Product Designer", "https://example.com/1", ["Sydney"], posted_at="2026-12-02")
+        new = Job("2", "Product Designer", "https://example.com/2", ["Sydney"], posted_at="2026-12-05")
+        rec, = self._run_twice([old], [new], "2026-12-05T00:00:00Z")
+        self.assertEqual((rec["first_seen"], rec["posted_at"], rec["closed_at"]), ("2026-12-02T00:00:00Z", "2026-12-02", None))
+        self.assertEqual((rec["id"], rec["first_id"], rec["url"]), ("lever:smallco:2", "lever:smallco:1", "https://example.com/2"))
+
+    def test_long_gone_or_second_opening_is_a_new_role(self):
+        old = Job("1", "Product Designer", "https://example.com/1", ["Sydney"])
+        new = Job("2", "Product Designer", "https://example.com/2", ["Sydney"])
+        self.assertEqual(len(self._run_twice([old], [new], "2026-12-20T00:00:00Z")), 2)  # gone 17 days
+        self.assertEqual(len(self._run_twice([old], [old, new], "2026-12-05T00:00:00Z")), 2)  # both up at once
+
     def test_sitemap_country_inference(self):
         self.assertEqual(sitemap._host_country("careers.nab.com.au"), "Australia")
         self.assertEqual(sitemap._host_country("careers.example.co.uk"), "United Kingdom")

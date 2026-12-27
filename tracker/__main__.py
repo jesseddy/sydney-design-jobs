@@ -156,6 +156,25 @@ def just_posted(job: Job, seen_at: str) -> bool:
     return job.posted_at[:10] >= since.isoformat()
 
 
+# A role taken down and put back up within this long, with the same title and location, is the same
+# role relisted under a new id (Resonate does this every few days), not a new one.
+RELIST_DAYS = 14
+
+
+def relisted_from(db: dict, company: Company, job: Job, live_ids: set[str], seen_at: str) -> dict | None:
+    """The saved role this listing replaces, or None. Roles still in the feed never count, so two
+    openings with the same title stay separate."""
+    since = datetime.fromisoformat(seen_at.replace("Z", "+00:00")) - timedelta(days=RELIST_DAYS)
+    title, location = job.title.strip().lower(), "; ".join(job.locations)
+    found = [
+        r for r in db["jobs"]
+        if r["id"].startswith(company.key + ":") and r["id"] not in live_ids
+        and r["title"].strip().lower() == title and r["location"] == location
+        and (r["closed_at"] is None or datetime.fromisoformat(r["closed_at"].replace("Z", "+00:00")) >= since)
+    ]
+    return max(found, key=lambda r: r["closed_at"] or seen_at, default=None)
+
+
 def record_for(company: Company, job: Job, seen_at: str, seeded: bool) -> dict:
     rec = {
         "id": f"{company.key}:{job.id}",
@@ -263,11 +282,17 @@ def apply_feeds_for_city(
             st["sydney_jobs_min"] = city_jobs_min
         st["design_jobs"] = len(matched)
 
-        matched_ids = set()
+        matched_ids = {f"{c.key}:{job.id}" for job in matched}
         for job in matched:
             rid = f"{c.key}:{job.id}"
-            matched_ids.add(rid)
             rec = by_id.get(rid)
+            if rec is None and (rec := relisted_from(db, c, job, matched_ids, seen_at)):
+                # Keep its dates; first_id keeps feed readers from showing it again.
+                rec.setdefault("first_id", rec["id"])
+                del by_id[rec["id"]]
+                rec["id"] = rid
+                by_id[rid] = rec
+                print(f"{prefix}again {c.name:<28} {job.title}  [{rec['location']}]", flush=True)
             if rec is None:
                 rec = record_for(c, job, seen_at, seeding and not just_posted(job, seen_at))
                 by_id[rid] = rec

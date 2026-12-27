@@ -4,7 +4,7 @@
   "site": "https://jesseddy.github.io/sydney-design-jobs",
   "checked_at": "2026-12-27T21:17:10Z",
   "days": 14,
-  "count": 10,
+  "count": 8,
   "roles": [
     {
       "id": "workable:lyka:568E2357BF",
@@ -41,24 +41,6 @@
       "url": "https://apply.workable.com/j/8A37775B4A",
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-18T00:18:22Z"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:0453b847-d304-42d7-a633-57e53414e33d",
-      "title": "Product Designer (Intern)",
-      "company": "Resonate",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/0453b847-d304-42d7-a633-57e53414e33d",
-      "posted_at": "2026-12-17",
-      "first_seen": "2026-12-17T02:17:18Z"
-    },
-    {
-      "id": "ehjobs:resonate-solutions-pty-limited-129yr:65c078b5-c597-428e-9c77-a2a948eaff05",
-      "title": "Product Designer",
-      "company": "Resonate",
-      "location": "North Sydney, New South Wales 2060",
-      "url": "https://jobs.employmenthero.com/jobs/65c078b5-c597-428e-9c77-a2a948eaff05",
-      "posted_at": "2026-12-17",
-      "first_seen": "2026-12-17T02:17:18Z"
     },
     {
       "id": "smartrecruiters:canva:6000000001653938",
