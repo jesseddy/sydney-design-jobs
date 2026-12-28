@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 46
+    "consecutive_empty": 47
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 114
+    "consecutive_empty": 115
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 242
+    "consecutive_empty": 243
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 101
+    "consecutive_empty": 102
   },
   "lever:mable": {
     "name": "Mable",
@@ -717,19 +717,19 @@
     "name": "Nine",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 9,
+    "sydney_jobs": 10,
     "sydney_jobs_min": false,
     "design_jobs": 1,
-    "city_jobs": 9,
+    "city_jobs": 10,
     "city_jobs_min": false
   },
   "smartrecruiters:GuzmanYGomez": {
     "name": "Guzman y Gomez",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 302,
+    "city_jobs": 305,
     "city_jobs_min": false,
-    "sydney_jobs": 302,
+    "sydney_jobs": 305,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 46
+    "consecutive_empty": 47
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 132
+    "consecutive_empty": 133
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
