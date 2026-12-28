@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 31,
+    "sydney_jobs": 30,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 31,
+    "city_jobs": 30,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -301,8 +301,8 @@
   },
   "gem:linktree": {
     "name": "Linktree",
-    "consecutive_failures": 25,
-    "last_error": "RemoteDisconnected: Remote end closed connection without response",
+    "consecutive_failures": 26,
+    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
     "sydney_jobs": 5,
     "design_jobs": 2,
     "sydney_jobs_min": false,
@@ -313,10 +313,10 @@
     "name": "Google (Sydney)",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 33,
+    "sydney_jobs": 32,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 33,
+    "city_jobs": 32,
     "city_jobs_min": false
   },
   "greenhouse:akqa": {
@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 41
+    "consecutive_empty": 42
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 109
+    "consecutive_empty": 110
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 237
+    "consecutive_empty": 238
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 96
+    "consecutive_empty": 97
   },
   "lever:mable": {
     "name": "Mable",
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 41
+    "consecutive_empty": 42
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 127
+    "consecutive_empty": 128
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
