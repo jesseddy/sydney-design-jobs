@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-28T04:17:11Z",
+  "checked_at": "2026-12-28T05:28:10Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -1219,13 +1219,13 @@ window.JOBS_DATA = {
       "type": "Bank",
       "careers_url": "https://careers.nab.com.au/jobs/search",
       "tracked": true,
-      "city_jobs": 24,
+      "city_jobs": 23,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 24,
+      "sydney_jobs": 23,
       "sydney_jobs_min": false
     },
     {
