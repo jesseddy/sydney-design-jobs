@@ -1,0 +1,10 @@
+{
+  "name": "sydney-jobs-live",
+  "main": "live-counter.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "Counter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Counter"] }],
+  "vars": { "ALLOWED_ORIGIN": "https://jesseddy.github.io" }
+  // VIEW_KEY is a secret, set with `wrangler secret put VIEW_KEY`. Never put it in this file.
+}

@@ -10,3 +10,8 @@ TODO.md
 .env
 deploy/fedora/.env
 deploy/macos/.env
+
+# Cloudflare tool: local keys and working files
+.dev.vars
+.wrangler/
+node_modules/

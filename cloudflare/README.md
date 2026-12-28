@@ -1,5 +1,7 @@
 # Cloudflare hourly trigger (not in use)
 
+> The live visitor count is separate, and is in use: see [live-counter](live-counter/README.md).
+
 `hourly-trigger.js` is a [Cloudflare Worker](https://developers.cloudflare.com/workers/) that presses the **Run workflow** button on the "Check job feeds" GitHub workflow (`.github/workflows/track.yml`) at :17 past every hour.
 
 **Status: unused.** It has never been deployed. Nothing in this repo runs it, and Cloudflare isn't needed for the site to work. The site's Cloudflare Web Analytics (a script at the bottom of `site/index.html`) is a separate thing and doesn't depend on this folder.

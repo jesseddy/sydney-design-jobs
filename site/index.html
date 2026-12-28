@@ -583,6 +583,20 @@
 
     .empty { padding: var(--gutter); color: var(--pico-muted-color); margin: 0; }
 
+    /* The owner's live visitor count, beside “About the site” (see the script near the end).
+       It's only ever added to the page in the owner's own browser. */
+    .live-count {
+      display: inline-flex; align-items: center; gap: 0.4em; white-space: nowrap;
+      font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--pico-h4-color);
+    }
+    .live-count::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #22a06b; }
+    .live-count.is-empty::before { background: var(--pico-muted-color); opacity: 0.5; }
+    .live-count .today { color: var(--pico-muted-color); }
+    @media (max-width: 640px) {  /* phones: just the dot and number, and no heart, so the bar still fits */
+      .live-count .word { display: none; }
+      .site-nav:has(.live-count) .site-nav-mark { display: none; }
+    }
+
     /* Page entrance: hidden until enterPage() brings it in. */
     html.entering body > :is(nav, header, main, footer) { opacity: 0; }
 
@@ -996,6 +1010,8 @@
     }
     html.style-frame .site-nav > * { padding: 0 var(--gutter); }
     html.style-frame .site-nav-links { justify-content: flex-end; }
+    html.style-frame .site-nav:has(> .live-count) { grid-template-columns: auto auto 1fr; }
+    html.style-frame .site-nav > .live-count { padding: 0 0 0 0.75rem; }
 
     /* Hero: a big, tightly set title. */
     html.style-frame .site-nav + .page-header { padding: 3rem var(--gutter) 2rem; }
@@ -1093,6 +1109,8 @@
     @media (max-width: 480px) {
       html.style-frame .site-nav > * { padding-inline: 1rem; }
       html.style-frame .site-nav > button.about-link { margin-left: 1rem; }
+      html.style-frame .site-nav > .live-count { padding: 0 0 0 0.5rem; }
+      html.style-frame .site-nav > .live-count + .site-nav-links { padding-left: 0.5rem; }
       html.style-frame .site-nav-links { gap: 6px; }
       html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a { padding-inline: 0.55rem; white-space: nowrap; }
       html.style-frame .site-nav-links a span { display: none; }
@@ -2138,6 +2156,58 @@
       showLoadError();
     }
     jobsDrawn();
+  </script>
+
+  <!-- Live visitor count (cloudflare/live-counter). Each open tab says "still here" every 30 seconds
+       while it's in view, with a random id and nothing else. The number itself is only given to the
+       owner's key, saved in their browser by opening the site once with #live=KEY (#live=off
+       forgets it). The owner's own visits aren't counted. If the counter is down, nothing shows. -->
+  <script>
+    (function () {
+      const local = /[?&]live-test\b/.test(location.search) && ["localhost", "127.0.0.1"].includes(location.hostname);
+      const COUNTER = local ? "http://127.0.0.1:8787" : location.hostname === "jesseddy.github.io" ? "https://sydney-jobs-live.jess-a89.workers.dev" : "";
+      const EVERY = 30000;
+      let key = null, id = null;
+      try {
+        const given = location.hash.match(/^#live=([\w-]+)$/)?.[1];
+        if (given) {
+          if (given === "off") localStorage.removeItem("live-key"); else localStorage.setItem("live-key", given);
+          history.replaceState(null, "", location.pathname + location.search);  // keep the key out of the address bar
+        }
+        key = localStorage.getItem("live-key");
+        id = sessionStorage.getItem("live-id");  // so a reload isn't a new visit
+        if (!id && !key) sessionStorage.setItem("live-id", id = crypto.randomUUID());
+      } catch (e) {}
+      if (!COUNTER || (!key && !id)) return;
+      const send = (path, body) => fetch(COUNTER + path, { method: "POST", body, credentials: "omit", referrerPolicy: "origin" });
+
+      let badge = null;
+      async function show() {
+        try {
+          const res = await send("/count", key);
+          if (!res.ok) throw new Error(res.status);
+          const { now, today } = await res.json();
+          if (!badge) {
+            badge = document.createElement("span");
+            badge.className = "live-count";
+            badge.setAttribute("role", "img");
+            document.getElementById("about-open").after(badge);
+          }
+          const word = (cls, text) => Object.assign(document.createElement("span"), { className: cls, textContent: text });
+          badge.replaceChildren(String(now), word("word", "now"), word("word today", `· ${today} today`));
+          badge.classList.toggle("is-empty", now === 0);
+          badge.title = `${now} on the site now, ${today} ${today === 1 ? "visit" : "visits"} today (not counting you). Only you can see this.`;
+          badge.setAttribute("aria-label", badge.title);
+        } catch (e) { badge?.remove(); badge = null; }
+      }
+      const beat = () => {
+        if (document.visibilityState !== "visible") return;
+        if (key) show(); else send("/ping", id).catch(() => {});
+      };
+      beat();
+      setInterval(beat, EVERY);
+      document.addEventListener("visibilitychange", beat);
+    })();
   </script>
 
   <!-- Cloudflare Web Analytics: visits, referrers and countries, with no cookies (so no cookie
