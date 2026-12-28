@@ -2211,10 +2211,13 @@
   </script>
 
   <!-- Cloudflare Web Analytics: visits, referrers and countries, with no cookies (so no cookie
-       banner). Only loads on the live site, so local previews aren't counted. The token is
-       meant to be public. -->
+       banner). Only loads on the live site, so local previews aren't counted, and not in a
+       browser that holds the owner's live-count key, so their own visits aren't either. The
+       token is meant to be public. -->
   <script>
-    if (location.hostname === "jesseddy.github.io") {
+    let ownVisit = false;
+    try { ownVisit = !!localStorage.getItem("live-key"); } catch (e) {}
+    if (location.hostname === "jesseddy.github.io" && !ownVisit) {
       const beacon = document.createElement("script");
       beacon.defer = true;
       beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
