@@ -33,7 +33,7 @@
   const SOUNDS = {
     on: {"layers": [{"source": {"type": "sine", "frequency": 880}, "envelope": {"attack": 0, "decay": 0.02, "sustain": 0, "release": 0.006}, "gain": 0.08}, {"source": {"type": "sine", "frequency": 1320}, "envelope": {"attack": 0, "decay": 0.02, "sustain": 0, "release": 0.006}, "delay": 0.03, "gain": 0.07}]},  // minimal/toggle-on
     off: {"layers": [{"source": {"type": "sine", "frequency": 1320}, "envelope": {"attack": 0, "decay": 0.02, "sustain": 0, "release": 0.006}, "gain": 0.08}, {"source": {"type": "sine", "frequency": 880}, "envelope": {"attack": 0, "decay": 0.02, "sustain": 0, "release": 0.006}, "delay": 0.03, "gain": 0.07}]},  // minimal/toggle-off
-    select: {"source": {"type": "sine", "frequency": 1100}, "envelope": {"attack": 0, "decay": 0.02, "sustain": 0, "release": 0.006}, "gain": 0.08},  // minimal/select
+    select: {"source": {"type": "sine", "frequency": {"start": 470.13302671950305, "end": 169.2478896190211}, "fm": {"ratio": 1.5744042335281312, "depth": 120.51133531380881}}, "envelope": {"attack": 0, "decay": 0.11176440062320339, "sustain": 0, "release": 0.0447545580519073}, "gain": 0.134},  // tapH8swc, copied from the library's site
     open: {"source": {"type": "sine", "frequency": {"start": 430, "end": 1400}}, "envelope": {"attack": 0, "decay": 0.08, "sustain": 0, "release": 0.025}, "gain": 0.1},  // core/modal-open
     close: {"source": {"type": "sine", "frequency": {"start": 730, "end": 430}}, "envelope": {"attack": 0, "decay": 0.08, "sustain": 0, "release": 0.025}, "gain": 0.08},  // core/modal-close
     copy: {"layers": [{"source": {"type": "sine", "frequency": 1000}, "envelope": {"attack": 0, "decay": 0.012, "sustain": 0, "release": 0.004}, "gain": 0.08}, {"source": {"type": "sine", "frequency": 1200}, "envelope": {"attack": 0, "decay": 0.012, "sustain": 0, "release": 0.004}, "delay": 0.035, "gain": 0.07}]},  // minimal/copy
@@ -47,7 +47,7 @@
   // Evens out how loud they seem (1 = as it came), by the library's own rule: 80% of the way to
   // -25 dB. Set by hand: the whirl sits a little under the rest, and the heartbeat is low-pitched,
   // which sounds quieter than it measures.
-  const LEVELS = { on: 2.3, off: 2.3, select: 2.9, open: 1.4, close: 1.7, copy: 2.9, whirl: 1.5, leave: 1.1, heartbeat: 0.9 };
+  const LEVELS = { on: 2.3, off: 2.3, select: 1, open: 1.4, close: 1.7, copy: 2.9, whirl: 1.5, leave: 1.1, heartbeat: 0.9 };
 
   function playSound(patch, ctx, output) {
     const S = 0.0001;
