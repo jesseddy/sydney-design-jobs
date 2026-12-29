@@ -38,15 +38,17 @@
     close: {"source": {"type": "sine", "frequency": {"start": 730, "end": 430}}, "envelope": {"attack": 0, "decay": 0.08, "sustain": 0, "release": 0.025}, "gain": 0.08},  // core/modal-close
     copy: {"layers": [{"source": {"type": "sine", "frequency": 1000}, "envelope": {"attack": 0, "decay": 0.012, "sustain": 0, "release": 0.004}, "gain": 0.08}, {"source": {"type": "sine", "frequency": 1200}, "envelope": {"attack": 0, "decay": 0.012, "sustain": 0, "release": 0.004}, "delay": 0.035, "gain": 0.07}]},  // minimal/copy
     whirl: {"source": {"type": "noise", "color": "white"}, "filter": {"type": "bandpass", "frequency": 300, "resonance": 1.5, "envelope": {"attack": 0.04, "peak": 4000, "decay": 0.16}}, "envelope": {"attack": 0.02, "decay": 0.25, "sustain": 0, "release": 0.08}, "gain": 0.15},  // core/whoosh
+    hover: {"source": {"type": "sine", "frequency": 1300}, "envelope": {"attack": 0.005, "decay": 0.015, "sustain": 0, "release": 0.008}, "gain": 0.04},  // core/hover
+    leave: {"source": {"type": "noise", "color": "white"}, "filter": {"type": "bandpass", "frequency": 500, "resonance": 1, "envelope": {"attack": 0.02, "peak": 3500, "decay": 0.12}}, "envelope": {"attack": 0.01, "decay": 0.15, "sustain": 0, "release": 0.05}, "gain": 0.07},  // core/slide-up
     // Our own: two soft, low thumps, timed to the heart's two swells in setupHeartbeat().
     heartbeat: {"layers": [
       {"delay": 0.05, "source": {"type": "sine", "frequency": {"start": 170, "end": 75}}, "envelope": {"attack": 0.008, "decay": 0.13, "sustain": 0, "release": 0.04}, "gain": 0.3},
       {"delay": 0.3, "source": {"type": "sine", "frequency": {"start": 200, "end": 90}}, "envelope": {"attack": 0.008, "decay": 0.1, "sustain": 0, "release": 0.04}, "gain": 0.2}]},
   };
   // Evens out how loud they seem (1 = as it came), by the library's own rule: 80% of the way to
-  // -25 dB. Set by hand: the whirl sits a little under the rest, and the heartbeat is low-pitched,
+  // -25 dB (-35 for hover). Set by hand: the whirl sits a little under the rest, and the heartbeat is low-pitched,
   // which sounds quieter than it measures.
-  const LEVELS = { on: 2.3, off: 2.3, select: 2.9, open: 1.4, close: 1.7, copy: 2.9, whirl: 1.5, heartbeat: 0.9 };
+  const LEVELS = { on: 2.3, off: 2.3, select: 2.9, open: 1.4, close: 1.7, copy: 2.9, whirl: 1.5, hover: 1.9, leave: 3.8, heartbeat: 0.9 };
 
   function playSound(patch, ctx, output) {
     const S = 0.0001;

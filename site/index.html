@@ -1701,6 +1701,25 @@
       button.addEventListener("click", () => { sound.set(!sound.on); label(); });
     }
 
+    // A sound for every link that opens another site, and a faint tick when the mouse moves onto a
+    // button. The job and company rows don't tick: running down the lists would rattle.
+    function setupLinkAndHoverSounds() {
+      const HOVERS = ".site-nav button, .site-nav a, .chip, #updates-open";
+      const GAP = 140;  // ms between ticks, so sweeping across the filters isn't a burst
+      let last = 0;
+      document.addEventListener("click", e => {
+        if (e.target.closest?.('a[target="_blank"]')) sound.play("leave");
+      });
+      document.addEventListener("pointerover", e => {
+        if (!sound.on || e.pointerType !== "mouse") return;
+        const button = e.target.closest?.(HOVERS);
+        if (!button || button.contains(e.relatedTarget)) return;  // moving about inside it
+        if (e.timeStamp - last < GAP) return;
+        last = e.timeStamp;
+        sound.play("hover");
+      });
+    }
+
     // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
     function setupThemeSwitch() {
       const button = document.getElementById("theme-switch");
@@ -1730,6 +1749,7 @@
     setupHeartbeat();
     setupThemeSwitch();
     setupSoundSwitch();
+    setupLinkAndHoverSounds();
     setupAbout();
     setupUpdates();
   </script>
