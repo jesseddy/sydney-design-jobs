@@ -786,7 +786,9 @@
     }
     html.style-frame .site-nav .theme-switch { padding: 0; width: 1.868rem; height: 1.868rem; }  /* square, as tall as the link buttons */
     .site-nav .theme-switch:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; border-radius: 4px; }
-    .theme-icon { display: block; flex: none; width: 17px; height: 17px; }
+    .theme-icon { display: block; flex: none; width: 17px; height: 17px; --icon-line: 2px; }  /* line weight on a 24px icon; REI's own is 1.5px */
+    .theme-icon g[stroke] { stroke-width: var(--icon-line); }
+    .theme-icon g[fill="currentColor"] { stroke: currentColor; stroke-width: calc(var(--icon-line) - 1.5px); stroke-linejoin: round; }  /* these come as filled 1.5px outlines */
     :root[data-theme=dark] .theme-icon-moon, :root:not([data-theme=dark]) .theme-icon-sun { display: none; }
     #sound-switch[aria-pressed="true"] .sound-icon-off, #sound-switch:not([aria-pressed="true"]) .sound-icon-on { display: none; }
     .site-nav-mark { display: block; width: 20px; height: auto; margin-right: 2px; }  /* before UI Goodies and Everyday UX */
