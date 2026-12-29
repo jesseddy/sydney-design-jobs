@@ -1598,6 +1598,31 @@
       mark.addEventListener("click", spin);
     }
 
+    // The heart in the top bar beats (lub-dub, rest) while you hover over it. Leaving lets the
+    // current beat finish, so it never snaps back.
+    function setupHeartbeat() {
+      const heart = document.querySelector(".site-nav-mark");
+      if (!heart || !heart.animate) return;
+      const still = matchMedia("(prefers-reduced-motion: reduce)");
+      const BEAT = 900;
+      let beating = null;
+      heart.addEventListener("pointerenter", () => {
+        if (still.matches) return;
+        if (beating?.playState === "running") return beating.effect.updateTiming({ iterations: Infinity });
+        beating = heart.animate([
+          { transform: "scale(1)", easing: "ease-out" },
+          { transform: "scale(1.28)", offset: 0.14, easing: "ease-in-out" },  // lub
+          { transform: "scale(1.02)", offset: 0.28, easing: "ease-out" },
+          { transform: "scale(1.18)", offset: 0.42, easing: "ease-in-out" },  // dub
+          { transform: "scale(1)", offset: 0.68 },
+          { transform: "scale(1)" },                                          // rest
+        ], { duration: BEAT, iterations: Infinity });
+      });
+      heart.addEventListener("pointerleave", () => {
+        beating?.effect.updateTiming({ iterations: Math.floor((beating.currentTime || 0) / BEAT) + 1 });
+      });
+    }
+
     // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
     function setupThemeSwitch() {
       const button = document.getElementById("theme-switch");
@@ -1621,6 +1646,7 @@
     fitCompaniesColumn();
     setupEntrance();
     setupMarkSpin();
+    setupHeartbeat();
     setupThemeSwitch();
     setupAbout();
     setupUpdates();
