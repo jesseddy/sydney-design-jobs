@@ -788,6 +788,7 @@
     .site-nav .theme-switch:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; border-radius: 4px; }
     .theme-icon { display: block; flex: none; width: 15px; height: 15px; }
     :root[data-theme=dark] .theme-icon-moon, :root:not([data-theme=dark]) .theme-icon-sun { display: none; }
+    #sound-switch[aria-pressed="true"] .sound-icon-off, #sound-switch:not([aria-pressed="true"]) .sound-icon-on { display: none; }
     .site-nav-mark { display: block; width: 20px; height: auto; margin-right: 2px; }  /* before UI Goodies and Everyday UX */
     .site-nav-links { display: inline-flex; align-items: center; gap: 8px; }  /* the label and its two links */
     .frame-only { display: none; }  /* parts only the framed look shows */
@@ -1115,8 +1116,17 @@
       html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a { padding-inline: 0.55rem; white-space: nowrap; }
       html.style-frame .site-nav-links a span { display: none; }
       .site-nav-mark { width: 18px; }
+      /* With the owner's visitor count showing, "About the site" shortens to "About". */
+      .site-nav:has(.live-count) .about-rest { display: none; }
       /* The search placeholder a size down, so it fits; the typed text stays 16px (no iOS zoom). */
       .search input[type="search"]::placeholder { font-size: 0.875rem; }
+    }
+    /* Narrower phones: no room for the heart, and on the smallest, just "About". */
+    @media (max-width: 389px) { .site-nav-mark { display: none; } }
+    @media (max-width: 360px) {
+      .about-rest { display: none; }
+      html.style-frame .site-nav-links { gap: 4px; }
+      html.style-frame .site-nav-links a { padding-inline: 0.4rem; }
     }
     html.style-frame .site-nav > button.about-link { justify-self: start; align-self: center; margin-left: var(--gutter); }
     html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a, html.style-frame .site-nav .theme-switch {
@@ -1125,6 +1135,7 @@
       color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
       vertical-align: baseline; transition: background-color 150ms ease, border-color 150ms ease;
     }
+    html.style-frame .site-nav button.about-link { gap: 0; }
     html.style-frame .site-nav button.about-link:hover, html.style-frame .site-nav-links a:hover, html.style-frame .site-nav .theme-switch:hover {
       text-decoration: none; background: color-mix(in srgb, var(--pico-h3-color) 5%, transparent);
       border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
@@ -1154,7 +1165,7 @@
 </head>
 <body>
   <nav class="container site-nav" aria-label="For designers">
-    <button type="button" class="about-link" id="about-open" data-open-about aria-haspopup="dialog">About the site</button>
+    <button type="button" class="about-link" id="about-open" data-open-about aria-haspopup="dialog" aria-label="About the site">About<span class="about-rest">&nbsp;the site</span></button>
     <span class="site-nav-links">
       <img class="site-nav-mark" src="images/designers-mark.svg" alt="" width="20" height="18">
       <a href="https://uigoodies.com/" target="_blank" rel="noopener">UI Goodies <span aria-hidden="true">↗</span></a>
@@ -1163,6 +1174,11 @@
       <button type="button" class="theme-switch" id="theme-switch" aria-label="Switch to dark theme">
         <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <!-- Sound on/off (off to start with). The icon shows how it is now (Lucide volume-2 and volume-x). -->
+      <button type="button" class="theme-switch" id="sound-switch" aria-label="Sound effects" aria-pressed="false">
+        <svg class="theme-icon sound-icon-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+        <svg class="theme-icon sound-icon-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
       </button>
     </span>
   </nav>
@@ -1495,10 +1511,12 @@
         if (!sheet.open) sheet.showModal();
         void panel.offsetWidth;  // start from the closed state so the open transition runs
         setOpen(true);
+        sound.play("open");
       };
       const close = () => {
         if (!sheet.open || panel.dataset.open !== "true") return;
         setOpen(false);
+        sound.play("close");
         const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
         closeTimer = setTimeout(() => {
           sheet.close();
@@ -1539,7 +1557,7 @@
         const original = label.textContent;
         button.addEventListener("click", async () => {
           const target = document.getElementById(button.dataset.copy);
-          try { await navigator.clipboard.writeText(target.textContent); label.textContent = "Copied"; }
+          try { await navigator.clipboard.writeText(target.textContent); label.textContent = "Copied"; sound.play("copy"); }
           catch { getSelection().selectAllChildren(target); label.textContent = "Press ⌘C"; }
           setTimeout(() => { label.textContent = original; }, 2000);
         });
@@ -1591,6 +1609,7 @@
           { transform: "rotate(350deg) scale(0.97)", offset: 0.8 },            // bounce back
           { transform: "rotate(360deg) scale(1)" },                            // settle
         ], { duration: DURATION, easing: "cubic-bezier(0.33, 1, 0.68, 1)" });
+        sound.play("whirl");
         const mine = spinning;
         mine.onfinish = mine.oncancel = () => { if (spinning === mine) spinning = null; };
       };
@@ -1605,10 +1624,20 @@
       if (!heart || !heart.animate) return;
       const still = matchMedia("(prefers-reduced-motion: reduce)");
       const BEAT = 900;
-      let beating = null;
+      let beating = null, nextThump;
+      // The sound, if it's on: once now, then again as each beat starts.
+      const thump = () => { sound.play("heartbeat"); waitForBeat(); };
+      const waitForBeat = () => {
+        const left = BEAT - (beating.currentTime || 0) % BEAT;
+        nextThump = setTimeout(thump, left < 100 ? left + BEAT : left);  // fired a touch early: that was this beat's
+      };
       heart.addEventListener("pointerenter", () => {
         if (still.matches) return;
-        if (beating?.playState === "running") return beating.effect.updateTiming({ iterations: Infinity });
+        if (beating?.playState === "running") {
+          beating.effect.updateTiming({ iterations: Infinity });
+          waitForBeat();
+          return;
+        }
         beating = heart.animate([
           { transform: "scale(1)", easing: "ease-out" },
           { transform: "scale(1.28)", offset: 0.14, easing: "ease-in-out" },  // lub
@@ -1617,10 +1646,57 @@
           { transform: "scale(1)", offset: 0.68 },
           { transform: "scale(1)" },                                          // rest
         ], { duration: BEAT, iterations: Infinity });
+        thump();
       });
       heart.addEventListener("pointerleave", () => {
+        clearTimeout(nextThump);
         beating?.effect.updateTiming({ iterations: Math.floor((beating.currentTime || 0) / BEAT) + 1 });
       });
+    }
+
+    // Sound effects: off until someone turns them on, then remembered in their browser. sounds.js is
+    // only downloaded once sound is on. Call sound.play(name) anywhere; it does nothing while off.
+    const sound = (function () {
+      const VOLUME = 0.7;     // everything at once: 0 is silent, 1 is full
+      const LATE = 300;       // ms: a sound that can't start by then is skipped, not played late
+      let on = false, ctx = null, output = null, file = null;
+      try { on = localStorage.getItem("sound") === "on"; } catch (e) {}
+      const load = () => file ??= new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = "sounds.js";
+        script.onload = resolve;
+        script.onerror = () => { script.remove(); file = null; reject(); };
+        document.head.append(script);
+      });
+      async function play(name, late = LATE) {
+        // Browsers stay silent until the first click or key press, so a hover before that is skipped.
+        if (!on || !(navigator.userActivation?.hasBeenActive ?? true)) return;
+        const asked = performance.now();
+        try {
+          if (!ctx) {
+            ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: "interactive" });
+            output = ctx.createGain();
+            output.gain.value = VOLUME;
+            output.connect(ctx.destination);
+          }
+          await Promise.all([ctx.state === "running" ? null : ctx.resume(), load()]);
+          if (performance.now() - asked <= late) window.playUiSound(name, ctx, output);
+        } catch (e) {}  // no sound is fine
+      }
+      function set(next) {
+        if (!next) play("off");
+        on = next;
+        if (next) play("on", 3000);  // the first time, it waits for sounds.js
+        try { localStorage.setItem("sound", next ? "on" : "off"); } catch (e) {}
+      }
+      if (on) load().catch(() => {});
+      return { play, set, get on() { return on; } };
+    })();
+    function setupSoundSwitch() {
+      const button = document.getElementById("sound-switch");
+      const label = () => button.setAttribute("aria-pressed", String(sound.on));
+      label();
+      button.addEventListener("click", () => { sound.set(!sound.on); label(); });
     }
 
     // The light/dark switch in the top bar (the theme itself is set by the script in <head>).
@@ -1630,7 +1706,10 @@
       const label = () => button.setAttribute("aria-label",
         document.documentElement.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
       label();
-      button.addEventListener("click", () => { window.toggleTheme(); label(); });
+      button.addEventListener("click", () => {
+        window.toggleTheme(); label();
+        sound.play(document.documentElement.dataset.theme === "dark" ? "off" : "on");
+      });
       matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", label);
     }
 
@@ -1648,6 +1727,7 @@
     setupMarkSpin();
     setupHeartbeat();
     setupThemeSwitch();
+    setupSoundSwitch();
     setupAbout();
     setupUpdates();
   </script>
@@ -1943,7 +2023,7 @@
         b.type = "button";
         b.dataset.level = l.id;
         b.append(l.label, el("span", "n", "0"));  // counts are filled in by updateCounts()
-        b.addEventListener("click", () => { if (current !== l.id) { current = l.id; show(true); } });
+        b.addEventListener("click", () => { if (current !== l.id) { current = l.id; show(true); sound.play("select"); } });
         chips.append(b);
       }
       show(false);
