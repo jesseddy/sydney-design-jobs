@@ -397,15 +397,14 @@
       --chip-text-nudge: 0em;
       padding: calc(var(--chip-pad-y) + var(--chip-text-nudge)) var(--chip-pad-x) calc(var(--chip-pad-y) - var(--chip-text-nudge));
       border-radius: var(--chip-radius);
-      border: 1px solid var(--line-color);
+      border: 1px solid transparent;  /* shows in high-contrast mode */
       /* Pico redefines --pico-background-color and --pico-color inside buttons, so use other tokens. */
-      background: var(--pico-card-background-color);
       color: var(--pico-h4-color);
       white-space: nowrap;
     }
     .chip .n { font-weight: var(--chip-count-weight); color: var(--chip-count-color); margin-left: 0.25rem; transition: color var(--tabs-dur) var(--tabs-ease); }
-    /* Hover: a light Slate background (not on the selected chip, so the green pill stays clear). */
-    .chips .chip:not([aria-pressed="true"]):not(:disabled):hover { background: var(--row-hover-bg); }
+    /* Hover: a slightly darker fill (not on the selected chip, so the pill stays clear). */
+    .chips .chip:not([aria-pressed="true"]):not(:disabled):hover { background: var(--button-fill-hover); }
     .chip:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
     .chip[aria-pressed="true"] { background: var(--pico-primary-background); border-color: var(--pico-primary-background); color: var(--pico-primary-inverse); }
     .chip[aria-pressed="true"] .n { color: inherit; opacity: 0.85; }
@@ -436,7 +435,13 @@
        transitions.dev's "Tabs sliding": the chips wrap onto two lines on phones, so the pill
        moves in x and y and takes the chip's height too. Once the pill is placed (.has-pill),
        the selected chip itself goes transparent so the pill shows through. */
-    .chips { position: relative; }
+    .chips { position: relative; isolation: isolate; }
+    /* Each chip's fill sits under the pill, and its text above it. */
+    .chip::before {
+      content: ""; position: absolute; inset: -1px; z-index: -1;
+      border-radius: var(--chip-radius); background: var(--button-fill);
+    }
+    .chip.sk-chip::before { content: none; }
     .chips-pill {
       position: absolute;
       top: 0;
@@ -455,8 +460,7 @@
       pointer-events: none;
     }
     .chips .chip {
-      position: relative;
-      z-index: 1;
+      position: relative;  /* no z-index: that would lift its fill over the pill */
       transition:
         color            var(--tabs-dur) var(--tabs-ease),
         background-color var(--duration-quick) var(--ease-smooth-out);
@@ -919,10 +923,10 @@
     /* Close button at the end of each sheet's text. */
     dialog.sheet button.sheet-close {
       display: block; width: auto; margin: 1.5rem 0 0 auto; padding: 0.5rem 1.25rem;  /* right-aligned */
-      background: none; box-shadow: none; border: 1px solid var(--line-color); border-radius: var(--control-radius);
+      background: var(--button-fill); box-shadow: none; border: 1px solid transparent; border-radius: var(--control-radius);
       color: var(--pico-h3-color); font-size: 0.9rem; font-weight: var(--chip-weight); cursor: pointer;  /* not --pico-color: Pico changes it inside buttons */
     }
-    dialog.sheet button.sheet-close:hover { background: var(--row-hover-bg); }
+    dialog.sheet button.sheet-close:hover { background: var(--button-fill-hover); }
     dialog.sheet h2[tabindex="-1"]:focus { outline: none; }  /* the sheet opens with focus on its heading */
     /* 56px between a sheet's photo and what follows it. */
     .sheet-hero + .sheet-header, .sheet-hero + .caution-badge, .sheet-hero-wrap + .sheet-header, .sheet-hero-wrap + .caution-badge { margin-top: 56px; }
@@ -966,6 +970,9 @@
       --frame-ink: #111827;           /* active chip */
       --frame-ink-text: #ffffff;
       --gutter: calc(var(--pico-spacing) * 2);  /* roomier inner padding in both columns */
+      --button-fill: #f0f2f5;         /* buttons: a soft fill, no outline */
+      --button-fill-hover: #e4e7ed;
+      --chip-count-color: #566381;    /* readable on the fill, hovered too */
     }
     /* Design values for the framed look. The tuner (?tune) starts from these, and its
        "Copy CSS values" button copies a block to paste over this one. */
@@ -981,13 +988,13 @@
       --group-title-weight: 500;
       --group-note-size: 0.75rem;
     }
-    html.style-frame[data-theme=dark] { --frame-ink: #eff1f4; --frame-ink-text: #13171f; }
+    html.style-frame[data-theme=dark] { --frame-ink: #eff1f4; --frame-ink-text: #13171f; --button-fill: #222834; --button-fill-hover: #2d3443; }
     /* Dark design values for the framed look: the colours the tuner (?tune) edits in the dark
        theme. Its "Copy CSS values" button, used in the dark theme, copies a block to paste over this one. */
     html.style-frame[data-theme=dark] {
       --line-color: #2e3542;
       --row-hover-bg: #1c212c;
-      --chip-count-color: #7385a9;
+      --chip-count-color: #8f9ebf;
       --group-header-bg: #1c212c;
       --group-title-color: #bfc7d9;
       --group-note-color: #8191b5;
@@ -1044,18 +1051,16 @@
     /* Heading and count stacked above the search. */
     html.style-frame .roles-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
     /* A hollow button, like the top bar's link buttons ("Get updates", the sheet's Copy buttons). */
-    .outline-button {
+    .soft-button {
       all: unset; box-sizing: border-box; cursor: pointer; flex: none;
       display: inline-flex; align-items: center; gap: 0.35em;
-      padding: 0.35rem 0.8rem; border: 1px solid var(--line-color); border-radius: var(--control-radius);
+      padding: 0.35rem 0.8rem; border: 1px solid transparent; border-radius: var(--control-radius);
+      background: var(--button-fill);
       color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
-      transition: background-color 150ms ease, border-color 150ms ease;
+      transition: background-color 150ms ease;
     }
-    .outline-button:hover {
-      background: color-mix(in srgb, var(--pico-h3-color) 5%, transparent);
-      border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
-    }
-    .outline-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
+    .soft-button:hover { background: var(--button-fill-hover); }
+    .soft-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
     /* "Get updates" sheet: an option card with its thing to copy and Copy built in. */
     .update-option {
       margin-top: 1rem; padding: 1.125rem 1.25rem 1.25rem;
@@ -1080,8 +1085,8 @@
       font-size: 0.8125rem; font-weight: 500; color: var(--pico-h4-color);
       transition: background-color 150ms ease;
     }
-    .copy-field .copy-button { border: 1px solid var(--line-color); background: var(--pico-card-background-color); }
-    .copy-button:hover { background: color-mix(in srgb, var(--pico-h3-color) 8%, transparent); }
+    .copy-field .copy-button { background: var(--button-fill-hover); }  /* a step darker: the field is already tinted */
+    .copy-field .copy-button:hover { background: color-mix(in srgb, var(--button-fill-hover) 92%, var(--pico-h3-color)); }
     .copy-button:focus-visible { outline: 2px solid var(--pico-primary); outline-offset: 2px; }
     .copy-icon { flex: none; }
     #updates .sheet-close { margin-top: 1.5rem; }
@@ -1106,7 +1111,7 @@
       html.style-frame .companies { border-top: 1px solid var(--line-color); }
     }
 
-    /* Chips: light outlines, the selected one in solid ink. */
+    /* Chips: soft fills, the selected one in solid ink. */
     html.style-frame .chips-pill { background: var(--frame-ink); }
     html.style-frame .chip[aria-pressed="true"] { background: var(--frame-ink); border-color: var(--frame-ink); color: var(--frame-ink-text); }
     html.style-frame .chips.has-pill .chip[aria-pressed="true"] { background: transparent; }
@@ -1141,14 +1146,13 @@
     html.style-frame .site-nav > button.about-link { justify-self: start; align-self: center; margin-left: var(--gutter); }
     html.style-frame .site-nav button.about-link, html.style-frame .site-nav-links a, html.style-frame .site-nav .theme-switch {
       display: inline-flex; align-items: center; gap: 0.3em;
-      padding: 0.3rem 0.75rem; border: 1px solid var(--line-color); border-radius: var(--control-radius);
-      color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
+      padding: 0.3rem 0.75rem; border: 1px solid transparent; border-radius: var(--control-radius);
+      background: var(--button-fill); color: var(--pico-h3-color); font-size: 0.875rem; font-weight: 500; line-height: 1.3;
       vertical-align: baseline; transition: background-color 150ms ease, border-color 150ms ease;
     }
     html.style-frame .site-nav button.about-link { gap: 0; }
     html.style-frame .site-nav button.about-link:hover, html.style-frame .site-nav-links a:hover, html.style-frame .site-nav .theme-switch:hover {
-      text-decoration: none; background: color-mix(in srgb, var(--pico-h3-color) 5%, transparent);
-      border-color: color-mix(in srgb, var(--pico-h3-color) 35%, transparent);
+      text-decoration: none; background: var(--button-fill-hover);
     }
     /* "About the site" is the primary button, in the brand colour (the marks' purple) with dark
        text (7:1) in both themes. */
@@ -1211,7 +1215,7 @@
               <h2 id="jobs-heading">Open design roles</h2>
               <p class="heading-count" id="jobs-count"></p>
             </div>
-            <button type="button" class="outline-button" id="updates-open" aria-haspopup="dialog">Get updates</button>
+            <button type="button" class="soft-button" id="updates-open" aria-haspopup="dialog">Get updates</button>
           </header>
           <!-- One search box filters both columns as you type. Not role="search": Pico styles
                that as a joined input group. -->
@@ -1463,7 +1467,7 @@
       document.querySelector(".layout").style.display = "none";
       const box = el("div", "load-error");
       box.setAttribute("role", "alert");
-      const retry = el("button", "outline-button", "Try again");
+      const retry = el("button", "soft-button", "Try again");
       retry.type = "button";
       retry.addEventListener("click", () => location.reload());
       box.append(el("p", null, "The jobs didn’t load. Check your connection and try again."), retry);
