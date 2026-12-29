@@ -576,9 +576,9 @@
    "median_days_design_open": 29.5,
    "median_days_to_first_seen": null,
    "companies_tracked": 116,
-   "companies_failing": 0,
-   "all_city_roles": 1028,
-   "design_share_of_city_pct": 3.7
+   "companies_failing": 1,
+   "all_city_roles": 1030,
+   "design_share_of_city_pct": 3.69
   }
  ]
 }

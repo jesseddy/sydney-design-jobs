@@ -3206,7 +3206,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-29,Dovetail,ok,0,,0
 2026-12-29,EatClub,ok,15,,1
 2026-12-29,Employment Hero,ok,25,,0
-2026-12-29,Endeavour Group,ok,44,,0
+2026-12-29,Endeavour Group,ok,46,,0
 2026-12-29,Envato,ok,2,,0
 2026-12-29,Eucalyptus,ok,18,,1
 2026-12-29,Fabric Group,ok,3,,1
@@ -3263,7 +3263,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-29,Rokt,ok,3,,0
 2026-12-29,SafetyCulture (Mitti),ok,5,,0
 2026-12-29,Safewill,ok,8,,0
-2026-12-29,Salesforce,ok,,,0
+2026-12-29,Salesforce,ok,8,yes,0
 2026-12-29,SBS,ok,3,,0
 2026-12-29,SEEK,ok,2,,0
 2026-12-29,Shippit,ok,0,,0
@@ -3287,7 +3287,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-29,Versent,ok,,,0
 2026-12-29,Weel,ok,5,,1
 2026-12-29,Westpac,ok,16,,0
-2026-12-29,Woolworths Group,ok,8,,0
+2026-12-29,Woolworths Group,failed,,,
 2026-12-29,Workyard,ok,1,,1
 2026-12-29,Xero,ok,20,,0
 2026-12-29,Zendesk,ok,,,0

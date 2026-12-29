@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-28T22:22:59Z",
+  "checked_at": "2026-12-28T23:17:17Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -575,13 +575,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://endeavourgroupcareers.com.au/",
       "tracked": true,
-      "city_jobs": 44,
+      "city_jobs": 46,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 44,
+      "sydney_jobs": 46,
       "sydney_jobs_min": false
     },
     {
@@ -1625,14 +1625,14 @@ window.JOBS_DATA = {
       "type": "Enterprise SaaS",
       "careers_url": "https://www.salesforce.com/company/careers/",
       "tracked": true,
-      "city_jobs": null,
-      "city_jobs_min": false,
-      "count_unknown": true,
+      "city_jobs": 8,
+      "city_jobs_min": true,
+      "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": null,
-      "sydney_jobs_min": false
+      "sydney_jobs": 8,
+      "sydney_jobs_min": true
     },
     {
       "name": "SBS",
