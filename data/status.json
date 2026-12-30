@@ -43,10 +43,10 @@
     "name": "Airwallex",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 30,
+    "sydney_jobs": 31,
     "design_jobs": 2,
     "sydney_jobs_min": false,
-    "city_jobs": 30,
+    "city_jobs": 31,
     "city_jobs_min": false
   },
   "ashby:bjakcareer": {
@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 59
+    "consecutive_empty": 60
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 127
+    "consecutive_empty": 128
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 255
+    "consecutive_empty": 256
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 114
+    "consecutive_empty": 115
   },
   "lever:mable": {
     "name": "Mable",
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 59
+    "consecutive_empty": 60
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 145
+    "consecutive_empty": 146
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
