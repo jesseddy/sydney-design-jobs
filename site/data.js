@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-30T04:17:12Z",
+  "checked_at": "2026-12-30T05:17:11Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -78,13 +78,13 @@ window.JOBS_DATA = {
       "type": "Fintech",
       "careers_url": "https://www.airwallex.com/au/careers",
       "tracked": true,
-      "city_jobs": 31,
+      "city_jobs": 32,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 2,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 31,
+      "sydney_jobs": 32,
       "sydney_jobs_min": false
     },
     {
