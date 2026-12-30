@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2026-12-30T21:17:10Z",
+  "checked_at": "2026-12-30T22:17:16Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -715,13 +715,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 303,
+      "city_jobs": 301,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 303,
+      "sydney_jobs": 301,
       "sydney_jobs_min": false
     },
     {
