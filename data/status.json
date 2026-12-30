@@ -203,10 +203,10 @@
     "name": "Endeavour Group",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 46,
+    "sydney_jobs": 48,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "city_jobs": 46,
+    "city_jobs": 48,
     "city_jobs_min": false
   },
   "avature:careers.woolworthsgroup.com.au/en_GB/apply": {
@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 58
+    "consecutive_empty": 59
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 126
+    "consecutive_empty": 127
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 254
+    "consecutive_empty": 255
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 113
+    "consecutive_empty": 114
   },
   "lever:mable": {
     "name": "Mable",
@@ -667,9 +667,9 @@
     "name": "TPG Telecom",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 15,
+    "city_jobs": 14,
     "city_jobs_min": false,
-    "sydney_jobs": 15,
+    "sydney_jobs": 14,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -727,9 +727,9 @@
     "name": "Guzman y Gomez",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 305,
+    "city_jobs": 304,
     "city_jobs_min": false,
-    "sydney_jobs": 305,
+    "sydney_jobs": 304,
     "sydney_jobs_min": false,
     "design_jobs": 0
   },
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 58
+    "consecutive_empty": 59
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 144
+    "consecutive_empty": 145
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",
@@ -1029,10 +1029,10 @@
     "name": "Commonwealth Bank",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 24,
+    "sydney_jobs": 21,
     "design_jobs": 0,
     "sydney_jobs_min": true,
-    "city_jobs": 24,
+    "city_jobs": 21,
     "city_jobs_min": true
   },
   "workday:costar.wd1.myworkdayjobs.com/CoStarCareers": {
@@ -1129,11 +1129,11 @@
     "name": "Salesforce",
     "consecutive_failures": 0,
     "last_error": null,
-    "sydney_jobs": 8,
+    "sydney_jobs": null,
     "design_jobs": 0,
-    "sydney_jobs_min": true,
-    "city_jobs": 8,
-    "city_jobs_min": true
+    "sydney_jobs_min": false,
+    "city_jobs": null,
+    "city_jobs_min": false
   },
   "workday:tal.wd3.myworkdayjobs.com/TAL-current-opportunities": {
     "name": "TAL",
