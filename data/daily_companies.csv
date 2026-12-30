@@ -3341,7 +3341,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-30,Judo Bank,ok,7,,0
 2026-12-30,Karbon,ok,2,,0
 2026-12-30,Koala,ok,2,,0
-2026-12-30,Latitude Financial,ok,0,,0
+2026-12-30,Latitude Financial,failed,,,
 2026-12-30,LEAP Legal Software,ok,4,,0
 2026-12-30,Lendlease,ok,,,0
 2026-12-30,Lightspeed,ok,2,,1
@@ -3392,7 +3392,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-30,Stripe,ok,14,,0
 2026-12-30,Suncorp,ok,22,,0
 2026-12-30,TAL,ok,1,yes,0
-2026-12-30,Teachers Health,ok,2,,1
+2026-12-30,Teachers Health,ok,1,,1
 2026-12-30,TEG,ok,4,,0
 2026-12-30,Telstra,ok,0,yes,0
 2026-12-30,THE ICONIC,ok,7,,0
