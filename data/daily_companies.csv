@@ -3552,7 +3552,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,DiUS,ok,1,,0
 2027-01-01,Domain (CoStar),ok,8,,0
 2027-01-01,Dovetail,ok,0,,0
-2027-01-01,EatClub,ok,15,,1
+2027-01-01,EatClub,failed,,,
 2027-01-01,Employment Hero,ok,25,,0
 2027-01-01,Endeavour Group,ok,45,,0
 2027-01-01,Envato,ok,2,,0
