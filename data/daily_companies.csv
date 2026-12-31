@@ -3582,7 +3582,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Luxury Escapes,ok,0,,0
 2027-01-01,Lyka,ok,9,,2
 2027-01-01,Mable,ok,15,,0
-2027-01-01,Macquarie,ok,23,,5
+2027-01-01,Macquarie,ok,22,,5
 2027-01-01,Mantel Group,ok,26,,0
 2027-01-01,MECCA,ok,15,yes,0
 2027-01-01,Megaport,ok,8,,0
@@ -3640,4 +3640,4 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Xero,ok,20,,0
 2027-01-01,Zendesk,ok,,,0
 2027-01-01,Zip Co,ok,18,,0
-2027-01-01,Zurich,failed,,,
+2027-01-01,Zurich,ok,4,,0
