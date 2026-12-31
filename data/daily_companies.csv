@@ -3532,10 +3532,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Airwallex,ok,32,,2
 2027-01-01,AKQA,ok,6,,1
 2027-01-01,AMP,ok,14,,0
-2027-01-01,ANZ,ok,12,,0
+2027-01-01,ANZ,ok,9,,0
 2027-01-01,Archistar,ok,0,,0
 2027-01-01,Atlassian,ok,12,yes,2
-2027-01-01,Betashares,ok,7,,0
+2027-01-01,Betashares,failed,,,
 2027-01-01,BJAK,ok,50,,3
 2027-01-01,Blinq,ok,8,,1
 2027-01-01,Block (Afterpay / Square),ok,10,,0
@@ -3585,10 +3585,10 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Macquarie,ok,23,,5
 2027-01-01,Mantel Group,ok,26,,0
 2027-01-01,MECCA,ok,15,yes,0
-2027-01-01,Megaport,failed,,,
+2027-01-01,Megaport,ok,8,,0
 2027-01-01,MONEYME,ok,0,,0
 2027-01-01,MYOB,ok,8,,1
-2027-01-01,NAB,ok,21,,0
+2027-01-01,NAB,ok,25,,0
 2027-01-01,Neara,ok,15,,0
 2027-01-01,Nearmap,ok,0,,0
 2027-01-01,nib,ok,0,yes,0
@@ -3615,7 +3615,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,SBS,ok,3,,0
 2027-01-01,SEEK,ok,2,,0
 2027-01-01,Shippit,ok,0,,0
-2027-01-01,Silicon Quantum Computing,ok,13,,0
+2027-01-01,Silicon Quantum Computing,failed,,,
 2027-01-01,Sitemate,ok,2,,0
 2027-01-01,SiteMinder,ok,2,,0
 2027-01-01,Skip Loans,ok,1,,0
