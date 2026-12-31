@@ -3525,3 +3525,119 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2026-12-31,Zendesk,ok,,,0
 2026-12-31,Zip Co,ok,18,,0
 2026-12-31,Zurich,ok,4,,0
+2027-01-01,ABC,ok,23,,0
+2027-01-01,Accenture (AU),ok,,,0
+2027-01-01,AIA Australia,ok,1,yes,1
+2027-01-01,Airtasker,ok,4,,0
+2027-01-01,Airwallex,ok,32,,2
+2027-01-01,AKQA,ok,6,,1
+2027-01-01,AMP,ok,14,,0
+2027-01-01,ANZ,ok,12,,0
+2027-01-01,Archistar,ok,0,,0
+2027-01-01,Atlassian,ok,12,yes,2
+2027-01-01,Betashares,ok,7,,0
+2027-01-01,BJAK,ok,50,,3
+2027-01-01,Blinq,ok,8,,1
+2027-01-01,Block (Afterpay / Square),ok,10,,0
+2027-01-01,Brighte,ok,0,,0
+2027-01-01,Canva,ok,11,,1
+2027-01-01,Checkbox,ok,1,,0
+2027-01-01,Coates Group,ok,10,,1
+2027-01-01,Colonial First State,ok,7,,1
+2027-01-01,Commonwealth Bank,ok,20,yes,0
+2027-01-01,Constantinople,ok,7,,0
+2027-01-01,Culture Amp,ok,2,,0
+2027-01-01,Deloitte,ok,65,,1
+2027-01-01,Deputy,ok,1,,0
+2027-01-01,DiUS,ok,1,,0
+2027-01-01,Domain (CoStar),ok,8,,0
+2027-01-01,Dovetail,ok,0,,0
+2027-01-01,EatClub,ok,15,,1
+2027-01-01,Employment Hero,ok,25,,0
+2027-01-01,Endeavour Group,ok,45,,0
+2027-01-01,Envato,ok,2,,0
+2027-01-01,Eucalyptus,ok,18,,1
+2027-01-01,Fabric Group,ok,3,,1
+2027-01-01,Fitness Passport,ok,2,,0
+2027-01-01,Go1,ok,0,,0
+2027-01-01,Google (Sydney),ok,35,,0
+2027-01-01,Guzman y Gomez,ok,301,,0
+2027-01-01,Harrison.ai,ok,0,,0
+2027-01-01,HCF,ok,4,yes,0
+2027-01-01,Heidi Health,ok,4,,0
+2027-01-01,hipages,ok,7,,0
+2027-01-01,Hireup,ok,0,,0
+2027-01-01,IAG,ok,13,,1
+2027-01-01,Immutable,ok,0,,0
+2027-01-01,Iress,ok,4,yes,1
+2027-01-01,Judo Bank,ok,7,,0
+2027-01-01,Karbon,ok,2,,0
+2027-01-01,Koala,ok,2,,0
+2027-01-01,Latitude Financial,ok,0,,0
+2027-01-01,LEAP Legal Software,ok,4,,0
+2027-01-01,Lendlease,ok,,,0
+2027-01-01,Lightspeed,ok,2,,1
+2027-01-01,Linktree,ok,5,,2
+2027-01-01,Lorikeet,ok,5,,0
+2027-01-01,Luxury Escapes,ok,0,,0
+2027-01-01,Lyka,ok,9,,2
+2027-01-01,Mable,ok,15,,0
+2027-01-01,Macquarie,ok,22,,5
+2027-01-01,Mantel Group,ok,26,,0
+2027-01-01,MECCA,ok,15,yes,0
+2027-01-01,Megaport,ok,8,,0
+2027-01-01,MONEYME,ok,0,,0
+2027-01-01,MYOB,ok,8,,1
+2027-01-01,NAB,ok,21,,0
+2027-01-01,Neara,ok,15,,0
+2027-01-01,Nearmap,ok,0,,0
+2027-01-01,nib,ok,0,yes,0
+2027-01-01,Nine,ok,10,,1
+2027-01-01,Nuix,ok,9,,0
+2027-01-01,OpenAI Deploy Co.,ok,4,,0
+2027-01-01,Optus & amaysim (Singtel),ok,18,,0
+2027-01-01,PEXA,ok,0,,0
+2027-01-01,Procreate,ok,6,,1
+2027-01-01,Propeller Aero,ok,13,,0
+2027-01-01,Prospa,ok,8,,0
+2027-01-01,Q-CTRL,ok,9,,0
+2027-01-01,Qantas,ok,37,,1
+2027-01-01,Quantium,ok,11,,0
+2027-01-01,REA Group,ok,1,yes,0
+2027-01-01,Relevance AI,ok,1,,0
+2027-01-01,ResMed,ok,17,yes,0
+2027-01-01,Resonate,ok,5,,2
+2027-01-01,Riot Games,ok,11,,0
+2027-01-01,Rokt,ok,3,,0
+2027-01-01,SafetyCulture (Mitti),ok,5,,0
+2027-01-01,Safewill,ok,8,,0
+2027-01-01,Salesforce,ok,,,0
+2027-01-01,SBS,ok,3,,0
+2027-01-01,SEEK,ok,2,,0
+2027-01-01,Shippit,ok,0,,0
+2027-01-01,Silicon Quantum Computing,ok,13,,0
+2027-01-01,Sitemate,ok,2,,0
+2027-01-01,SiteMinder,ok,2,,0
+2027-01-01,Skip Loans,ok,1,,0
+2027-01-01,Sonder,ok,9,,0
+2027-01-01,Stake,ok,4,,0
+2027-01-01,Stripe,ok,14,,0
+2027-01-01,Suncorp,ok,22,,0
+2027-01-01,TAL,ok,1,yes,0
+2027-01-01,Teachers Health,ok,1,,1
+2027-01-01,TEG,ok,4,,0
+2027-01-01,Telstra,ok,0,yes,0
+2027-01-01,THE ICONIC,ok,7,,0
+2027-01-01,Thoughtworks,ok,0,,0
+2027-01-01,TPG Telecom,ok,13,,0
+2027-01-01,Tyro,ok,12,,0
+2027-01-01,Ubank,ok,5,,0
+2027-01-01,Versent,ok,,,0
+2027-01-01,Weel,ok,5,,1
+2027-01-01,Westpac,ok,17,,0
+2027-01-01,Woolworths Group,ok,7,,0
+2027-01-01,Workyard,ok,1,,1
+2027-01-01,Xero,ok,20,,0
+2027-01-01,Zendesk,ok,,,0
+2027-01-01,Zip Co,ok,18,,0
+2027-01-01,Zurich,failed,,,
