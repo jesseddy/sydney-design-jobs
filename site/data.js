@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "checked_at": "2027-01-01T10:17:09Z",
+  "checked_at": "2027-01-01T20:26:33Z",
   "city": {
     "id": "sydney",
     "name": "Sydney",
@@ -50,14 +50,14 @@ window.JOBS_DATA = {
       "type": "Insurance / Health",
       "careers_url": "https://aia.wd3.myworkdayjobs.com/external",
       "tracked": true,
-      "city_jobs": 1,
-      "city_jobs_min": true,
-      "count_unknown": false,
-      "design_jobs": 1,
+      "city_jobs": null,
+      "city_jobs_min": false,
+      "count_unknown": true,
+      "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 1,
-      "sydney_jobs_min": true
+      "sydney_jobs": null,
+      "sydney_jobs_min": false
     },
     {
       "name": "Airtasker",
@@ -715,13 +715,13 @@ window.JOBS_DATA = {
       "type": "Food / Hospitality",
       "careers_url": "https://www.guzmanygomez.com.au/careers/",
       "tracked": true,
-      "city_jobs": 301,
+      "city_jobs": 300,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 301,
+      "sydney_jobs": 300,
       "sydney_jobs_min": false
     },
     {
@@ -1457,13 +1457,13 @@ window.JOBS_DATA = {
       "type": "Airline",
       "careers_url": "https://jobs.smartrecruiters.com/QantasGroup",
       "tracked": true,
-      "city_jobs": 37,
+      "city_jobs": 35,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 1,
       "search_only": false,
       "caution": null,
-      "sydney_jobs": 37,
+      "sydney_jobs": 35,
       "sydney_jobs_min": false
     },
     {
@@ -2073,13 +2073,13 @@ window.JOBS_DATA = {
       "type": "Retail",
       "careers_url": "https://careers.woolworthsgroup.com.au",
       "tracked": true,
-      "city_jobs": 7,
+      "city_jobs": 6,
       "city_jobs_min": false,
       "count_unknown": false,
       "design_jobs": 0,
       "search_only": true,
       "caution": null,
-      "sydney_jobs": 7,
+      "sydney_jobs": 6,
       "sydney_jobs_min": false
     },
     {
@@ -2182,16 +2182,6 @@ window.JOBS_DATA = {
       "posted_at": "2026-12-22T02:49:04Z",
       "updated_at": null,
       "first_seen": "2026-12-22T05:17:11Z",
-      "seeded": false
-    },
-    {
-      "company": "AIA Australia",
-      "title": "CX & Service Design Manager",
-      "location": "Melbourne, AU-AIA Australia; Sydney, AU-AIA Australia",
-      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Melbourne-AU-AIA-Australia/CX---Service-Design-Manager_JR-68277-1",
-      "posted_at": "2026-12-18",
-      "updated_at": null,
-      "first_seen": "2026-12-18T08:17:09Z",
       "seeded": false
     },
     {
