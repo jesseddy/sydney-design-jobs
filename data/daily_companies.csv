@@ -3635,7 +3635,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Versent,ok,,,0
 2027-01-01,Weel,ok,5,,1
 2027-01-01,Westpac,ok,17,,0
-2027-01-01,Woolworths Group,ok,7,,0
+2027-01-01,Woolworths Group,failed,,,
 2027-01-01,Workyard,ok,1,,1
 2027-01-01,Xero,ok,20,,0
 2027-01-01,Zendesk,ok,,,0
