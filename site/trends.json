@@ -619,20 +619,20 @@
   {
    "date": "2027-01-01",
    "backfilled": false,
-   "open_design_roles": 38,
+   "open_design_roles": 37,
    "open_design_lead": 9,
    "open_design_staff": 4,
    "open_design_senior": 8,
-   "open_design_designer": 17,
+   "open_design_designer": 16,
    "new_design_roles": 0,
-   "closed_design_roles": 0,
-   "companies_hiring_designers": 27,
-   "median_days_design_open": 32.5,
+   "closed_design_roles": 1,
+   "companies_hiring_designers": 26,
+   "median_days_design_open": 34,
    "median_days_to_first_seen": null,
    "companies_tracked": 116,
    "companies_failing": 0,
-   "all_city_roles": 1015,
-   "design_share_of_city_pct": 3.74
+   "all_city_roles": 1014,
+   "design_share_of_city_pct": 3.65
   }
  ]
 }

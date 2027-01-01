@@ -368,7 +368,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 96
+    "consecutive_empty": 97
   },
   "greenhouse:hipagesgroup": {
     "name": "hipages",
@@ -469,7 +469,7 @@
     "sydney_jobs": 0,
     "sydney_jobs_min": false,
     "design_jobs": 0,
-    "consecutive_empty": 164
+    "consecutive_empty": 165
   },
   "jobadderwidget:AU5_lupbc3cbigbuvhwkwwanoak7uu@www.ubank.com.au/why-ubank/join-our-team": {
     "name": "Ubank",
@@ -485,11 +485,11 @@
     "name": "Teachers Health",
     "consecutive_failures": 0,
     "last_error": null,
-    "city_jobs": 1,
+    "city_jobs": 0,
     "city_jobs_min": false,
-    "sydney_jobs": 1,
+    "sydney_jobs": 0,
     "sydney_jobs_min": false,
-    "design_jobs": 1
+    "design_jobs": 0
   },
   "lever:blinq": {
     "name": "Blinq",
@@ -510,7 +510,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 292
+    "consecutive_empty": 293
   },
   "lever:coatesgroup": {
     "name": "Coates Group",
@@ -561,7 +561,7 @@
     "sydney_jobs_min": false,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 151
+    "consecutive_empty": 152
   },
   "lever:mable": {
     "name": "Mable",
@@ -742,7 +742,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 96
+    "consecutive_empty": 97
   },
   "smartrecruiters:Nearmap": {
     "name": "Nearmap",
@@ -893,7 +893,7 @@
     "design_jobs": 0,
     "city_jobs": 0,
     "city_jobs_min": false,
-    "consecutive_empty": 182
+    "consecutive_empty": 183
   },
   "teamtailor:koala-1743644840.teamtailor.com": {
     "name": "Koala",

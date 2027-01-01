@@ -3624,7 +3624,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Stripe,ok,14,,0
 2027-01-01,Suncorp,ok,22,,0
 2027-01-01,TAL,ok,1,yes,0
-2027-01-01,Teachers Health,ok,1,,1
+2027-01-01,Teachers Health,ok,0,,0
 2027-01-01,TEG,ok,4,,0
 2027-01-01,Telstra,ok,0,yes,0
 2027-01-01,THE ICONIC,ok,7,,0
