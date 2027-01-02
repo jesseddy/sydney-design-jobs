@@ -3643,7 +3643,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-01,Zurich,ok,3,,0
 2027-01-02,ABC,ok,23,,0
 2027-01-02,Accenture (AU),ok,,,0
-2027-01-02,AIA Australia,failed,,,
+2027-01-02,AIA Australia,ok,,,0
 2027-01-02,Airtasker,ok,4,,0
 2027-01-02,Airwallex,ok,32,,2
 2027-01-02,AKQA,ok,6,,1
@@ -3660,7 +3660,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Checkbox,ok,1,,0
 2027-01-02,Coates Group,ok,10,,1
 2027-01-02,Colonial First State,ok,7,,1
-2027-01-02,Commonwealth Bank,failed,,,
+2027-01-02,Commonwealth Bank,ok,20,yes,0
 2027-01-02,Constantinople,ok,7,,0
 2027-01-02,Culture Amp,ok,2,,0
 2027-01-02,Deloitte,ok,65,,1
@@ -3689,9 +3689,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Judo Bank,ok,7,,0
 2027-01-02,Karbon,ok,2,,0
 2027-01-02,Koala,ok,2,,0
-2027-01-02,Latitude Financial,failed,,,
+2027-01-02,Latitude Financial,ok,0,,0
 2027-01-02,LEAP Legal Software,ok,4,,0
-2027-01-02,Lendlease,failed,,,
+2027-01-02,Lendlease,ok,,,0
 2027-01-02,Lightspeed,ok,2,,1
 2027-01-02,Linktree,ok,5,,2
 2027-01-02,Lorikeet,ok,5,,0
@@ -3700,7 +3700,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Mable,ok,15,,0
 2027-01-02,Macquarie,ok,23,,5
 2027-01-02,Mantel Group,ok,26,,0
-2027-01-02,MECCA,failed,,,
+2027-01-02,MECCA,ok,15,yes,0
 2027-01-02,Megaport,ok,8,,0
 2027-01-02,MONEYME,ok,0,,0
 2027-01-02,MYOB,ok,8,,1
@@ -3719,9 +3719,9 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Q-CTRL,ok,9,,0
 2027-01-02,Qantas,ok,35,,1
 2027-01-02,Quantium,ok,11,,0
-2027-01-02,REA Group,failed,,,
+2027-01-02,REA Group,ok,1,yes,0
 2027-01-02,Relevance AI,ok,1,,0
-2027-01-02,ResMed,failed,,,
+2027-01-02,ResMed,ok,17,yes,0
 2027-01-02,Resonate,ok,5,,2
 2027-01-02,Riot Games,ok,11,,0
 2027-01-02,Rokt,ok,3,,0
@@ -3739,7 +3739,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Stake,ok,4,,0
 2027-01-02,Stripe,ok,14,,0
 2027-01-02,Suncorp,ok,22,,0
-2027-01-02,TAL,failed,,,
+2027-01-02,TAL,ok,1,yes,0
 2027-01-02,Teachers Health,ok,0,,0
 2027-01-02,TEG,ok,4,,0
 2027-01-02,Telstra,failed,,,
@@ -3748,7 +3748,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,TPG Telecom,ok,13,,0
 2027-01-02,Tyro,ok,12,,0
 2027-01-02,Ubank,ok,5,,0
-2027-01-02,Versent,failed,,,
+2027-01-02,Versent,ok,,,0
 2027-01-02,Weel,ok,5,,1
 2027-01-02,Westpac,ok,17,,0
 2027-01-02,Woolworths Group,ok,6,,0
