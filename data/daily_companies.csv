@@ -3670,7 +3670,7 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Dovetail,ok,0,,0
 2027-01-02,EatClub,ok,15,,1
 2027-01-02,Employment Hero,ok,25,,0
-2027-01-02,Endeavour Group,failed,,,
+2027-01-02,Endeavour Group,ok,45,,0
 2027-01-02,Envato,ok,2,,0
 2027-01-02,Eucalyptus,ok,18,,1
 2027-01-02,Fabric Group,ok,3,,1
@@ -3698,12 +3698,12 @@ date,company,status,all_sydney_roles,all_sydney_roles_is_minimum,open_design_rol
 2027-01-02,Luxury Escapes,ok,0,,0
 2027-01-02,Lyka,ok,9,,2
 2027-01-02,Mable,ok,15,,0
-2027-01-02,Macquarie,failed,,,
+2027-01-02,Macquarie,ok,23,,5
 2027-01-02,Mantel Group,ok,26,,0
 2027-01-02,MECCA,ok,15,yes,0
 2027-01-02,Megaport,ok,8,,0
 2027-01-02,MONEYME,ok,0,,0
-2027-01-02,MYOB,failed,,,
+2027-01-02,MYOB,ok,8,,1
 2027-01-02,NAB,ok,25,,0
 2027-01-02,Neara,ok,15,,0
 2027-01-02,Nearmap,ok,0,,0
